@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-11-28T17:39:15Z",
+  "generated_at_utc": "2026-11-29T17:58:23Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-08-30T17:39:15Z",
-    "through_utc": "2026-11-28T17:39:15Z",
+    "from_utc": "2026-08-31T17:58:23Z",
+    "through_utc": "2026-11-29T17:58:23Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3486,
-    "deduplicated_listen_count": 2010,
-    "duplicates_removed": 1476,
+    "raw_listen_count": 3502,
+    "deduplicated_listen_count": 2018,
+    "duplicates_removed": 1484,
     "oldest_listen_utc": "2026-09-01T18:40:11Z",
-    "newest_listen_utc": "2026-11-27T23:07:36Z"
+    "newest_listen_utc": "2026-11-28T19:50:40Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,77 +28,41 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 133,
-      "unique_artists": 29,
-      "unique_albums": 31,
+      "listen_count": 80,
+      "unique_artists": 18,
+      "unique_albums": 19,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Time Grove",
-          "listen_count": 23
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 22
+          "listen_count": 25
         },
         {
           "artist": "Buttering Trio",
           "listen_count": 16
         },
         {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "listen_count": 13
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "listen_count": 11
         },
         {
           "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "listen_count": 11
         },
         {
-          "artist": "Alon Aboutboul",
-          "listen_count": 10
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "listen_count": 4
-        },
-        {
-          "artist": "Anouar Brahem",
-          "listen_count": 3
-        },
-        {
-          "artist": "Diana Krall",
-          "listen_count": 3
-        },
-        {
-          "artist": "Joshua Redman",
-          "listen_count": 3
-        },
-        {
           "artist": "Nahokimama",
           "listen_count": 3
-        },
-        {
-          "artist": "Dan Mayo & Yehezkel Raz",
-          "listen_count": 2
-        },
-        {
-          "artist": "Jimi Prasad Orchestra",
-          "listen_count": 2
         },
         {
           "artist": "Rejoicer",
           "listen_count": 2
         },
         {
-          "artist": "Tatran & Eyal Talmudi",
-          "listen_count": 2
-        },
-        {
-          "artist": "Bacao Rhythm & Steel Band",
+          "artist": "Anouar Brahem",
           "listen_count": 1
         },
         {
-          "artist": "Dan Mayo / Yehezkel Raz",
+          "artist": "Bacao Rhythm & Steel Band",
           "listen_count": 1
         },
         {
@@ -140,37 +104,15 @@
         {
           "artist": "Xavier Belin / Baptiste Poulin",
           "listen_count": 1
-        },
-        {
-          "artist": "Yehezkel Raz / Claudio Constantini",
-          "listen_count": 1
-        },
-        {
-          "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
-          "listen_count": 1
         }
       ],
       "albums": [
         {
           "artist": "Time Grove",
           "album": "More Than One Thing",
-          "listen_count": 23,
+          "listen_count": 25,
           "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-23T20:40:40Z"
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "album": "Saved My Eyes From Tears",
-          "listen_count": 22,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-27T23:07:36Z"
-        },
-        {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "album": "The Audience",
-          "listen_count": 13,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-22T13:46:08Z"
+          "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
           "artist": "Buttering Trio",
@@ -180,18 +122,18 @@
           "last_listened_at_utc": "2026-11-22T23:41:52Z"
         },
         {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "album": "Saved My Eyes From Tears",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-11-27T23:07:36Z"
+        },
+        {
           "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "album": "New Moves",
           "listen_count": 11,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-11-24T21:38:26Z"
-        },
-        {
-          "artist": "Alon Aboutboul",
-          "album": "Footprints on Water",
-          "listen_count": 10,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-22T14:45:23Z"
         },
         {
           "artist": "Buttering Trio",
@@ -201,60 +143,11 @@
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
         },
         {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 3,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-23T18:29:14Z"
-        },
-        {
-          "artist": "Diana Krall",
-          "album": "The Girl In The Other Room",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-21T20:45:59Z"
-        },
-        {
-          "artist": "Joshua Redman",
-          "album": "If Ever You Would Leave Us (we play for Rollins)",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-22T13:55:09Z"
-        },
-        {
           "artist": "Nahokimama",
           "album": "Kyōdō, Pt. 2",
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-11-27T13:14:14Z"
-        },
-        {
-          "artist": "Dan Mayo & Yehezkel Raz",
-          "album": "Session 1",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T21:50:43Z"
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "album": "Sonolodge",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T19:00:08Z"
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "album": "Sonolodge II",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T21:29:01Z"
-        },
-        {
-          "artist": "Jimi Prasad Orchestra",
-          "album": "Help With Your Heart",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-22T14:07:34Z"
         },
         {
           "artist": "Rejoicer",
@@ -264,11 +157,11 @@
           "last_listened_at_utc": "2026-11-23T00:14:26Z"
         },
         {
-          "artist": "Tatran & Eyal Talmudi",
-          "album": "Two Days",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T19:44:28Z"
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-11-23T18:29:14Z"
         },
         {
           "artist": "Bacao Rhythm & Steel Band",
@@ -276,13 +169,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-22T23:50:57Z"
-        },
-        {
-          "artist": "Dan Mayo / Yehezkel Raz",
-          "album": "ZU",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-21T21:34:28Z"
         },
         {
           "artist": "Ingrid Laubrock's Sleepthief",
@@ -353,20 +239,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-24T20:33:52Z"
-        },
-        {
-          "artist": "Yehezkel Raz / Claudio Constantini",
-          "album": "Elsewhere",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-21T18:12:17Z"
-        },
-        {
-          "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
-          "album": "Immigrés",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T13:58:44Z"
         }
       ]
     },
@@ -393,16 +265,16 @@
           "listen_count": 36
         },
         {
+          "artist": "Time Grove",
+          "listen_count": 31
+        },
+        {
           "artist": "Bob Dylan",
           "listen_count": 28
         },
         {
           "artist": "Rejoicer & Eyal Talmudi",
           "listen_count": 28
-        },
-        {
-          "artist": "Time Grove",
-          "listen_count": 23
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -438,10 +310,6 @@
         },
         {
           "artist": "Alon Aboutboul",
-          "listen_count": 10
-        },
-        {
-          "artist": "Funkadelic",
           "listen_count": 10
         },
         {
@@ -550,6 +418,10 @@
         },
         {
           "artist": "Dan Mayo & Yehezkel Raz",
+          "listen_count": 2
+        },
+        {
+          "artist": "Funkadelic",
           "listen_count": 2
         },
         {
@@ -769,18 +641,18 @@
           "last_listened_at_utc": "2026-11-04T22:07:48Z"
         },
         {
+          "artist": "Time Grove",
+          "album": "More Than One Thing",
+          "listen_count": 31,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-11-28T19:50:40Z"
+        },
+        {
           "artist": "Rejoicer & Eyal Talmudi",
           "album": "The Audience",
           "listen_count": 28,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-11-22T13:46:08Z"
-        },
-        {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 23,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-23T20:40:40Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -893,13 +765,6 @@
           "listen_count": 10,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-11-22T14:45:23Z"
-        },
-        {
-          "artist": "Funkadelic",
-          "album": "Cosmic Slop",
-          "listen_count": 10,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-10-31T18:11:35Z"
         },
         {
           "artist": "Bob Dylan",
@@ -1117,6 +982,13 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-21T21:29:01Z"
+        },
+        {
+          "artist": "Funkadelic",
+          "album": "Cosmic Slop",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-10-31T18:11:35Z"
         },
         {
           "artist": "Jimi Prasad Orchestra",
@@ -1485,7 +1357,7 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2010,
+      "listen_count": 2018,
       "unique_artists": 285,
       "unique_albums": 339,
       "listens_without_album": 0,
@@ -1551,6 +1423,10 @@
           "listen_count": 31
         },
         {
+          "artist": "Time Grove",
+          "listen_count": 31
+        },
+        {
           "artist": "Rejoicer & Eyal Talmudi",
           "listen_count": 28
         },
@@ -1568,10 +1444,6 @@
         },
         {
           "artist": "Djo",
-          "listen_count": 23
-        },
-        {
-          "artist": "Time Grove",
           "listen_count": 23
         },
         {
@@ -2710,6 +2582,13 @@
           "last_listened_at_utc": "2026-10-28T21:03:10Z"
         },
         {
+          "artist": "Time Grove",
+          "album": "More Than One Thing",
+          "listen_count": 31,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-11-28T19:50:40Z"
+        },
+        {
           "artist": "Rejoicer & Eyal Talmudi",
           "album": "The Audience",
           "listen_count": 28,
@@ -2736,13 +2615,6 @@
           "listen_count": 24,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-09-16T12:42:46Z"
-        },
-        {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 23,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-23T20:40:40Z"
         },
         {
           "artist": "טונה",
@@ -5009,6 +4881,158 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1795895440,
+      "listened_at_utc": "2026-11-28T19:50:40Z",
+      "artist": "Time Grove",
+      "track": "Nezach",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "8b0a7b3d-4160-4df4-9834-3fc33dc40f87",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795895181,
+      "listened_at_utc": "2026-11-28T19:46:21Z",
+      "artist": "Time Grove",
+      "track": "Talek",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "39eadd4c-c12c-4f99-af6e-722d43c7f787",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795894971,
+      "listened_at_utc": "2026-11-28T19:42:51Z",
+      "artist": "Time Grove",
+      "track": "Sir Blunt",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "10fbe9fd-853d-4b1f-bdd4-821103ac5c9c",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795894812,
+      "listened_at_utc": "2026-11-28T19:40:12Z",
+      "artist": "Time Grove",
+      "track": "Piano Bubbles",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "fd7f2731-edda-4148-878b-eea8482b2f19",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795894563,
+      "listened_at_utc": "2026-11-28T19:36:03Z",
+      "artist": "Time Grove",
+      "track": "Indopia",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "22fedbf8-bca7-41df-b836-3e1896633f8a",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795894265,
+      "listened_at_utc": "2026-11-28T19:31:05Z",
+      "artist": "Time Grove",
+      "track": "Jungle Bourjois",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "43c3c797-2fa0-42fa-baa4-467f4eda5602",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795893981,
+      "listened_at_utc": "2026-11-28T19:26:21Z",
+      "artist": "Time Grove",
+      "track": "Second Attention",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "50fcec35-e846-43a6-b597-763fe0e533d7",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1795893871,
+      "listened_at_utc": "2026-11-28T19:24:31Z",
+      "artist": "Time Grove",
+      "track": "TG Theme",
+      "album": "More Than One Thing",
+      "musicbrainz": {
+        "artist_mbids": [
+          "75327924-74e1-404b-abef-93c45727964b"
+        ],
+        "recording_mbid": "37beefbb-0ee0-45b3-802f-34efa1a61a29",
+        "release_mbid": "549edfb1-ccb3-475d-bfca-ae9fd89b767b",
+        "release_group_mbid": "3b5e28a5-d63d-4272-a937-e886e07bc41c"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1795820856,
       "listened_at_utc": "2026-11-27T23:07:36Z",
