@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-03T11:44:42Z",
+  "generated_at_utc": "2026-12-04T18:08:25Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-04T11:44:42Z",
-    "through_utc": "2026-12-03T11:44:42Z",
+    "from_utc": "2026-09-05T18:08:25Z",
+    "through_utc": "2026-12-04T18:08:25Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3619,
-    "deduplicated_listen_count": 2027,
-    "duplicates_removed": 1592,
-    "oldest_listen_utc": "2026-09-04T20:03:56Z",
+    "raw_listen_count": 3604,
+    "deduplicated_listen_count": 2006,
+    "duplicates_removed": 1598,
+    "oldest_listen_utc": "2026-09-05T19:00:06Z",
     "newest_listen_utc": "2026-12-03T01:29:18Z"
   },
   "counting_notes": [
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 140,
-      "unique_artists": 30,
-      "unique_albums": 30,
+      "listen_count": 133,
+      "unique_artists": 28,
+      "unique_albums": 28,
       "listens_without_album": 0,
       "artists": [
         {
@@ -60,14 +60,6 @@
         {
           "artist": "Nitai Hershkovits",
           "listen_count": 7
-        },
-        {
-          "artist": "Buttering Trio",
-          "listen_count": 4
-        },
-        {
-          "artist": "Nahokimama",
-          "listen_count": 3
         },
         {
           "artist": "Brothers Of My Uncle",
@@ -203,20 +195,6 @@
           "listen_count": 7,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-01T21:16:05Z"
-        },
-        {
-          "artist": "Buttering Trio",
-          "album": "Threesome",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-11-27T13:27:49Z"
-        },
-        {
-          "artist": "Nahokimama",
-          "album": "Kyōdō, Pt. 2",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-27T13:14:14Z"
         },
         {
           "artist": "Brothers Of My Uncle",
@@ -368,9 +346,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 627,
-      "unique_artists": 95,
-      "unique_albums": 104,
+      "listen_count": 580,
+      "unique_artists": 91,
+      "unique_albums": 100,
       "listens_without_album": 0,
       "artists": [
         {
@@ -380,10 +358,6 @@
         {
           "artist": "Rejoicer",
           "listen_count": 47
-        },
-        {
-          "artist": "Morphine",
-          "listen_count": 44
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -418,6 +392,10 @@
           "listen_count": 19
         },
         {
+          "artist": "Morphine",
+          "listen_count": 19
+        },
+        {
           "artist": "Buttering Trio",
           "listen_count": 16
         },
@@ -446,15 +424,7 @@
           "listen_count": 8
         },
         {
-          "artist": "Arooj Aftab",
-          "listen_count": 8
-        },
-        {
           "artist": "Grace Jones",
-          "listen_count": 8
-        },
-        {
-          "artist": "Little Simz",
           "listen_count": 8
         },
         {
@@ -480,10 +450,6 @@
         {
           "artist": "Cassandra Jenkins",
           "listen_count": 6
-        },
-        {
-          "artist": "Charlie Hunter Quartet",
-          "listen_count": 5
         },
         {
           "artist": "the olllam",
@@ -714,10 +680,6 @@
           "listen_count": 1
         },
         {
-          "artist": "The Blue Nile",
-          "listen_count": 1
-        },
-        {
           "artist": "The Breathing Effect",
           "listen_count": 1
         },
@@ -761,13 +723,6 @@
           "listen_count": 46,
           "unique_tracks": 23,
           "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
-          "artist": "Morphine",
-          "album": "Cure for Pain (Deluxe Edition)",
-          "listen_count": 44,
-          "unique_tracks": 20,
-          "last_listened_at_utc": "2026-11-04T22:07:48Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -824,6 +779,13 @@
           "listen_count": 19,
           "unique_tracks": 19,
           "last_listened_at_utc": "2026-11-13T02:39:43Z"
+        },
+        {
+          "artist": "Morphine",
+          "album": "Cure for Pain (Deluxe Edition)",
+          "listen_count": 19,
+          "unique_tracks": 19,
+          "last_listened_at_utc": "2026-11-04T22:07:48Z"
         },
         {
           "artist": "Amir Bresler",
@@ -917,25 +879,11 @@
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
-          "artist": "Arooj Aftab",
-          "album": "Vulture Prince (Deluxe Edition)",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-03T18:58:23Z"
-        },
-        {
           "artist": "Grace Jones",
           "album": "Nightclubbing",
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-12T20:36:30Z"
-        },
-        {
-          "artist": "Little Simz",
-          "album": "GREY Area",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-04T14:30:27Z"
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -978,13 +926,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-11-06T21:51:08Z"
-        },
-        {
-          "artist": "Charlie Hunter Quartet",
-          "album": "Songs From The Analog Playground",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-11-03T19:23:20Z"
         },
         {
           "artist": "the olllam",
@@ -1414,13 +1355,6 @@
           "last_listened_at_utc": "2026-11-11T22:23:54Z"
         },
         {
-          "artist": "The Blue Nile",
-          "album": "Hats (Deluxe Version)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-04T02:46:41Z"
-        },
-        {
           "artist": "The Breathing Effect",
           "album": "Eli & Harry",
           "listen_count": 1,
@@ -1486,14 +1420,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2027,
-      "unique_artists": 300,
-      "unique_albums": 352,
+      "listen_count": 2006,
+      "unique_artists": 299,
+      "unique_albums": 350,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "טונה",
-          "listen_count": 127
+          "listen_count": 110
         },
         {
           "artist": "Bob Dylan",
@@ -1600,10 +1534,6 @@
           "listen_count": 18
         },
         {
-          "artist": "Sagol 59",
-          "listen_count": 17
-        },
-        {
           "artist": "Buttering Trio",
           "listen_count": 16
         },
@@ -1629,6 +1559,10 @@
         },
         {
           "artist": "Haggai Cohen-Milo",
+          "listen_count": 14
+        },
+        {
+          "artist": "Sagol 59",
           "listen_count": 14
         },
         {
@@ -2672,10 +2606,6 @@
           "listen_count": 1
         },
         {
-          "artist": "טדי נגוסה",
-          "listen_count": 1
-        },
-        {
           "artist": "פלד",
           "listen_count": 1
         },
@@ -2694,13 +2624,6 @@
       ],
       "albums": [
         {
-          "artist": "טונה",
-          "album": "מזרח פרוע",
-          "listen_count": 50,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-10-30T19:08:12Z"
-        },
-        {
           "artist": "Amir Bresler",
           "album": "See What Happens",
           "listen_count": 46,
@@ -2713,6 +2636,13 @@
           "listen_count": 46,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-11-23T18:29:14Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "מזרח פרוע",
+          "listen_count": 45,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-10-30T19:08:12Z"
         },
         {
           "artist": "Morphine",
@@ -2855,13 +2785,6 @@
           "last_listened_at_utc": "2026-11-17T21:20:59Z"
         },
         {
-          "artist": "טונה",
-          "album": "ועכשיו לחלק האינטרגלקטי",
-          "listen_count": 20,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-09-13T16:16:38Z"
-        },
-        {
           "artist": "Bob Dylan",
           "album": "The Rolling Thunder Revue 1976: Fort Collins Colorado, May 23rd (Live at Hughes Stadium, Colorado State University, Fort Collins, CO - May 23, 1976)",
           "listen_count": 19,
@@ -2874,13 +2797,6 @@
           "listen_count": 19,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-11-06T21:01:54Z"
-        },
-        {
-          "artist": "טונה",
-          "album": "קיסריה אנפלאגד 2022",
-          "listen_count": 19,
-          "unique_tracks": 18,
-          "last_listened_at_utc": "2026-10-19T23:05:51Z"
         },
         {
           "artist": "Amir Bresler",
@@ -2937,6 +2853,13 @@
           "listen_count": 15,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-09T23:39:47Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "ועכשיו לחלק האינטרגלקטי",
+          "listen_count": 15,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-09-13T16:16:38Z"
         },
         {
           "artist": "שב״ק ס׳",
@@ -3077,6 +3000,13 @@
           "listen_count": 12,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-09-29T19:43:36Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "קיסריה אנפלאגד 2022",
+          "listen_count": 12,
+          "unique_tracks": 12,
+          "last_listened_at_utc": "2026-10-19T23:05:51Z"
         },
         {
           "artist": "Bullion",
@@ -3728,13 +3658,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-09-06T22:46:12Z"
-        },
-        {
-          "artist": "Sagol 59",
-          "album": "Make Room",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-05T17:27:42Z"
         },
         {
           "artist": "Sissoko Segal Parisien Peirani",
@@ -5116,13 +5039,6 @@
           "last_listened_at_utc": "2026-09-13T19:45:57Z"
         },
         {
-          "artist": "טדי נגוסה",
-          "album": "מה רציתם",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-05T17:11:35Z"
-        },
-        {
           "artist": "נצ׳י נצ׳",
           "album": "בור ועם הארץ",
           "listen_count": 1,
@@ -5176,7 +5092,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5194,7 +5111,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5212,7 +5130,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5230,7 +5149,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5248,7 +5168,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5266,7 +5187,8 @@
         "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -41871,388 +41793,6 @@
         "recording_mbid": "912ce8e1-96c3-4ecc-96ba-605bc84e3289",
         "release_mbid": "cf60774d-c7ab-4543-92b6-336ed560f145",
         "release_group_mbid": "d2a91dd3-cb71-40b0-81ca-ad4bee8d25eb"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788630376,
-      "listened_at_utc": "2026-09-05T17:46:16Z",
-      "artist": "טונה",
-      "track": "אורות גבוהים",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "2178d2bb-423d-4ee8-8f64-0f8d978596da"
-        ],
-        "recording_mbid": "89116e68-7747-4aed-b3a8-e545d9fed62b",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788630038,
-      "listened_at_utc": "2026-09-05T17:40:38Z",
-      "artist": "טונה",
-      "track": "כנפיים",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "ab8f2a0f-f4b0-44df-b48c-b6dc0e787b13",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788629903,
-      "listened_at_utc": "2026-09-05T17:38:23Z",
-      "artist": "טונה",
-      "track": "לא מהם",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "8e7d160b-c5f8-4345-86aa-d7204095020a",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788629653,
-      "listened_at_utc": "2026-09-05T17:34:13Z",
-      "artist": "טונה",
-      "track": "אוח",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "e5c46317-e89f-4471-bc63-b8dcc81288c7"
-        ],
-        "recording_mbid": "4d7abd49-0065-4bed-915f-e67a0fdc8fa0",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788629435,
-      "listened_at_utc": "2026-09-05T17:30:35Z",
-      "artist": "טונה",
-      "track": "אין בינינו חלל",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "67f73d53-02bf-4cff-99b8-0193a0686bea",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788629262,
-      "listened_at_utc": "2026-09-05T17:27:42Z",
-      "artist": "Sagol 59",
-      "track": "Leeches",
-      "album": "Make Room",
-      "musicbrainz": {
-        "artist_mbids": [
-          "8238ac21-e5eb-4127-b018-2e752c964bad"
-        ],
-        "recording_mbid": "9aad3bf8-631c-48bf-bb2a-d309c3ec3cdd",
-        "release_mbid": "2482bcf5-dbf9-44c8-ab4c-2a3f8bef3e46",
-        "release_group_mbid": "b7c2bea7-5b73-4534-a7e9-0c6fa436b829"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788629010,
-      "listened_at_utc": "2026-09-05T17:23:30Z",
-      "artist": "Sagol 59",
-      "track": "Make Room",
-      "album": "Make Room",
-      "musicbrainz": {
-        "artist_mbids": [
-          "8238ac21-e5eb-4127-b018-2e752c964bad"
-        ],
-        "recording_mbid": "e3bf1368-f00e-4263-a4b6-cb4fcf2dd90c",
-        "release_mbid": "2482bcf5-dbf9-44c8-ab4c-2a3f8bef3e46",
-        "release_group_mbid": "b7c2bea7-5b73-4534-a7e9-0c6fa436b829"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788628952,
-      "listened_at_utc": "2026-09-05T17:22:32Z",
-      "artist": "Sagol 59",
-      "track": "Intro",
-      "album": "Make Room",
-      "musicbrainz": {
-        "artist_mbids": [
-          "8238ac21-e5eb-4127-b018-2e752c964bad"
-        ],
-        "recording_mbid": "de7f9247-9ed4-4723-9aac-03a64cbb77ad",
-        "release_mbid": "2482bcf5-dbf9-44c8-ab4c-2a3f8bef3e46",
-        "release_group_mbid": "b7c2bea7-5b73-4534-a7e9-0c6fa436b829"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788628295,
-      "listened_at_utc": "2026-09-05T17:11:35Z",
-      "artist": "טדי נגוסה",
-      "track": "הפרעות קשב (ווליום 2)",
-      "album": "מה רציתם",
-      "musicbrainz": {
-        "artist_mbids": [
-          "01a0e070-c304-49ff-b1c6-62ba3d11e592"
-        ],
-        "recording_mbid": "460cc547-24f4-4a0b-8bce-9a396706ee0c",
-        "release_mbid": "955f00b5-913d-4e8f-aadb-0bb9f0ece09b",
-        "release_group_mbid": "c2ff8396-e03d-4906-b622-aa7a9c452144"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788554860,
-      "listened_at_utc": "2026-09-04T20:47:40Z",
-      "artist": "טונה",
-      "track": "בסיבוב (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "2218a6f4-9a5a-4c10-a355-ebdb68c2835d",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788554635,
-      "listened_at_utc": "2026-09-04T20:43:55Z",
-      "artist": "טונה",
-      "track": "יודעת לסובב (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "b6fa4b3f-2dc3-45ab-a746-b901d76328a8",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788554421,
-      "listened_at_utc": "2026-09-04T20:40:21Z",
-      "artist": "טונה",
-      "track": "היי בייב (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "8a6f4d62-8bbe-4a8d-bddb-7dd904d89f63",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788554171,
-      "listened_at_utc": "2026-09-04T20:36:11Z",
-      "artist": "טונה",
-      "track": "רוק 30 (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "2e383919-41d7-484f-9b6c-8feef36b056c",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788553768,
-      "listened_at_utc": "2026-09-04T20:29:28Z",
-      "artist": "טונה",
-      "track": "כנפיים (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "d34ea4b5-b8d6-4a88-adda-894bdc1cd133",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788553586,
-      "listened_at_utc": "2026-09-04T20:26:26Z",
-      "artist": "טונה",
-      "track": "לא מהם (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "3083f6c2-642b-4698-9169-b3a003622c24",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788553341,
-      "listened_at_utc": "2026-09-04T20:22:21Z",
-      "artist": "טונה",
-      "track": "נשאר בחיים (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "eb4018f7-08df-4d04-b6bf-f4bfa9f093d2",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788553134,
-      "listened_at_utc": "2026-09-04T20:18:54Z",
-      "artist": "טונה",
-      "track": "הטוב, הרע ואחותך",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "5dfde28d-8e46-43f8-bb33-2f593ee8c9f1"
-        ],
-        "recording_mbid": "506dd03a-6348-441f-ba69-53ad1e47405e",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788552860,
-      "listened_at_utc": "2026-09-04T20:14:20Z",
-      "artist": "טונה",
-      "track": "אפטרפארק",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "d181a419-c261-4d50-8d66-e78c0ba0b610",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788552609,
-      "listened_at_utc": "2026-09-04T20:10:09Z",
-      "artist": "טונה",
-      "track": "אחד לסבתא",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "5d36b911-df14-4e8a-b885-fcf80fefc5c9",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788552406,
-      "listened_at_utc": "2026-09-04T20:06:46Z",
-      "artist": "טונה",
-      "track": "עומס לב",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "feeb07b4-4cfd-4c47-b985-dc864805f84d"
-        ],
-        "recording_mbid": "cd384bda-762b-49d9-95db-c6936ff9dc15",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788552236,
-      "listened_at_utc": "2026-09-04T20:03:56Z",
-      "artist": "טונה",
-      "track": "טרנטונה",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "f9fb14a3-a456-4043-92dc-f6d014fe6c07",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
