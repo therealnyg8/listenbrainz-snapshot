@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-04T18:08:25Z",
+  "generated_at_utc": "2026-12-05T18:11:03Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-05T18:08:25Z",
-    "through_utc": "2026-12-04T18:08:25Z",
+    "from_utc": "2026-09-06T18:11:03Z",
+    "through_utc": "2026-12-05T18:11:03Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3604,
-    "deduplicated_listen_count": 2006,
+    "raw_listen_count": 3579,
+    "deduplicated_listen_count": 1981,
     "duplicates_removed": 1598,
-    "oldest_listen_utc": "2026-09-05T19:00:06Z",
-    "newest_listen_utc": "2026-12-03T01:29:18Z"
+    "oldest_listen_utc": "2026-09-06T19:21:47Z",
+    "newest_listen_utc": "2026-12-05T18:01:05Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,18 +28,14 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 133,
-      "unique_artists": 28,
-      "unique_albums": 28,
+      "listen_count": 130,
+      "unique_artists": 30,
+      "unique_albums": 30,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
           "listen_count": 32
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 22
         },
         {
           "artist": "Yoni Mayraz",
@@ -54,6 +50,10 @@
           "listen_count": 12
         },
         {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "listen_count": 11
+        },
+        {
           "artist": "Time Grove",
           "listen_count": 8
         },
@@ -62,7 +62,15 @@
           "listen_count": 7
         },
         {
+          "artist": "Van Lupo",
+          "listen_count": 6
+        },
+        {
           "artist": "Brothers Of My Uncle",
+          "listen_count": 2
+        },
+        {
+          "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
         },
         {
@@ -155,13 +163,6 @@
           "last_listened_at_utc": "2026-12-03T01:29:18Z"
         },
         {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "album": "Saved My Eyes From Tears",
-          "listen_count": 22,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-02T01:37:10Z"
-        },
-        {
           "artist": "Yoni Mayraz",
           "album": "Dogs Bark Babies Cry",
           "listen_count": 16,
@@ -183,6 +184,13 @@
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
         },
         {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "album": "Saved My Eyes From Tears",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-02T01:37:10Z"
+        },
+        {
           "artist": "Time Grove",
           "album": "More Than One Thing",
           "listen_count": 8,
@@ -197,11 +205,25 @@
           "last_listened_at_utc": "2026-12-01T21:16:05Z"
         },
         {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-05T18:01:05Z"
+        },
+        {
           "artist": "Brothers Of My Uncle",
           "album": "Saucy Experiments",
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-02T00:02:59Z"
+        },
+        {
+          "artist": "Tohru Aizawa Quartet",
+          "album": "Tachibana",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -346,9 +368,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 580,
-      "unique_artists": 91,
-      "unique_albums": 100,
+      "listen_count": 551,
+      "unique_artists": 90,
+      "unique_albums": 99,
       "listens_without_album": 0,
       "artists": [
         {
@@ -380,19 +402,11 @@
           "listen_count": 28
         },
         {
-          "artist": "Diana Krall",
-          "listen_count": 24
-        },
-        {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 23
         },
         {
           "artist": "Anouar Brahem",
-          "listen_count": 19
-        },
-        {
-          "artist": "Morphine",
           "listen_count": 19
         },
         {
@@ -406,6 +420,10 @@
         {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
+        },
+        {
+          "artist": "Diana Krall",
+          "listen_count": 13
         },
         {
           "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
@@ -452,20 +470,16 @@
           "listen_count": 6
         },
         {
+          "artist": "Van Lupo",
+          "listen_count": 6
+        },
+        {
           "artist": "the olllam",
           "listen_count": 5
         },
         {
           "artist": "Eyal Talmudi",
           "listen_count": 4
-        },
-        {
-          "artist": "Thelonious Monk Septet",
-          "listen_count": 4
-        },
-        {
-          "artist": "Japan",
-          "listen_count": 3
         },
         {
           "artist": "Joshua Redman",
@@ -482,10 +496,6 @@
         {
           "artist": "Soul Coughing",
           "listen_count": 3
-        },
-        {
-          "artist": "Beth Orton",
-          "listen_count": 2
         },
         {
           "artist": "Brothers Of My Uncle",
@@ -513,6 +523,14 @@
         },
         {
           "artist": "Tatran & Eyal Talmudi",
+          "listen_count": 2
+        },
+        {
+          "artist": "Thelonious Monk Septet",
+          "listen_count": 2
+        },
+        {
+          "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
         },
         {
@@ -781,13 +799,6 @@
           "last_listened_at_utc": "2026-11-13T02:39:43Z"
         },
         {
-          "artist": "Morphine",
-          "album": "Cure for Pain (Deluxe Edition)",
-          "listen_count": 19,
-          "unique_tracks": 19,
-          "last_listened_at_utc": "2026-11-04T22:07:48Z"
-        },
-        {
           "artist": "Amir Bresler",
           "album": "Tide & Time",
           "listen_count": 16,
@@ -800,13 +811,6 @@
           "listen_count": 16,
           "unique_tracks": 16,
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
-        },
-        {
-          "artist": "Diana Krall",
-          "album": "The Girl In The Other Room",
-          "listen_count": 15,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-21T20:45:59Z"
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -928,6 +932,13 @@
           "last_listened_at_utc": "2026-11-06T21:51:08Z"
         },
         {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-05T18:01:05Z"
+        },
+        {
           "artist": "the olllam",
           "album": "elllegy",
           "listen_count": 5,
@@ -942,18 +953,11 @@
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
         },
         {
-          "artist": "Thelonious Monk Septet",
-          "album": "Monk's Music",
+          "artist": "Diana Krall",
+          "album": "The Girl In The Other Room",
           "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-11-05T18:23:13Z"
-        },
-        {
-          "artist": "Japan",
-          "album": "Tin Drum",
-          "listen_count": 3,
           "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-05T17:43:40Z"
+          "last_listened_at_utc": "2026-11-21T20:45:59Z"
         },
         {
           "artist": "Joshua Redman",
@@ -989,13 +993,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-15T20:08:25Z"
-        },
-        {
-          "artist": "Beth Orton",
-          "album": "Weather Alive",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-05T17:56:14Z"
         },
         {
           "artist": "Brothers Of My Uncle",
@@ -1066,6 +1063,20 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-21T19:44:28Z"
+        },
+        {
+          "artist": "Thelonious Monk Septet",
+          "album": "Monk's Music",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-11-05T18:23:13Z"
+        },
+        {
+          "artist": "Tohru Aizawa Quartet",
+          "album": "Tachibana",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -1420,9 +1431,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2006,
-      "unique_artists": 299,
-      "unique_albums": 350,
+      "listen_count": 1981,
+      "unique_artists": 298,
+      "unique_albums": 349,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1458,10 +1469,6 @@
           "listen_count": 43
         },
         {
-          "artist": "Tsuyoshi Yamamoto Trio",
-          "listen_count": 42
-        },
-        {
           "artist": "Parquet Courts",
           "listen_count": 38
         },
@@ -1495,6 +1502,10 @@
         },
         {
           "artist": "Time Grove",
+          "listen_count": 31
+        },
+        {
+          "artist": "Tsuyoshi Yamamoto Trio",
           "listen_count": 31
         },
         {
@@ -1544,14 +1555,6 @@
         {
           "artist": "Yoni Mayraz",
           "listen_count": 16
-        },
-        {
-          "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-          "listen_count": 15
-        },
-        {
-          "artist": "Kenny Burrell",
-          "listen_count": 15
         },
         {
           "artist": "שב״ק ס׳",
@@ -1670,6 +1673,10 @@
           "listen_count": 9
         },
         {
+          "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
+          "listen_count": 9
+        },
+        {
           "artist": "Destroyer",
           "listen_count": 9
         },
@@ -1691,6 +1698,10 @@
         },
         {
           "artist": "JID",
+          "listen_count": 8
+        },
+        {
+          "artist": "Kenny Burrell",
           "listen_count": 8
         },
         {
@@ -1766,10 +1777,6 @@
           "listen_count": 6
         },
         {
-          "artist": "Isao Suzuki Trio / quartet",
-          "listen_count": 6
-        },
-        {
           "artist": "Julian Lage",
           "listen_count": 6
         },
@@ -1783,6 +1790,10 @@
         },
         {
           "artist": "Shabaka",
+          "listen_count": 6
+        },
+        {
+          "artist": "Van Lupo",
           "listen_count": 6
         },
         {
@@ -1986,10 +1997,6 @@
           "listen_count": 2
         },
         {
-          "artist": "Cory Wong & Joshua Redman",
-          "listen_count": 2
-        },
-        {
           "artist": "Dan Mayo & Yehezkel Raz",
           "listen_count": 2
         },
@@ -2058,6 +2065,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Tohru Aizawa Quartet",
+          "listen_count": 2
+        },
+        {
           "artist": "Young Fathers",
           "listen_count": 2
         },
@@ -2111,10 +2122,6 @@
         },
         {
           "artist": "Benjamín Gísli Trio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Bill Evans Trio Featuring Scott LaFaro",
           "listen_count": 1
         },
         {
@@ -2792,13 +2799,6 @@
           "last_listened_at_utc": "2026-11-13T02:39:43Z"
         },
         {
-          "artist": "Tsuyoshi Yamamoto Trio",
-          "album": "Midnight Sugar",
-          "listen_count": 19,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-11-06T21:01:54Z"
-        },
-        {
           "artist": "Amir Bresler",
           "album": "Tide & Time",
           "listen_count": 16,
@@ -2813,25 +2813,11 @@
           "last_listened_at_utc": "2026-10-11T12:27:39Z"
         },
         {
-          "artist": "Tsuyoshi Yamamoto Trio",
-          "album": "Misty",
-          "listen_count": 16,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-10-09T22:27:08Z"
-        },
-        {
           "artist": "Yoni Mayraz",
           "album": "Dogs Bark Babies Cry",
           "listen_count": 16,
           "unique_tracks": 16,
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
-        },
-        {
-          "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-          "album": "Waltz for Debby [1962]",
-          "listen_count": 15,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-10-20T21:55:07Z"
         },
         {
           "artist": "Diana Krall",
@@ -2841,18 +2827,18 @@
           "last_listened_at_utc": "2026-11-21T20:45:59Z"
         },
         {
-          "artist": "Kenny Burrell",
-          "album": "Midnight Blue",
-          "listen_count": 15,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-10-10T17:09:44Z"
-        },
-        {
           "artist": "Sonny Rollins",
           "album": "Saxophone Colossus",
           "listen_count": 15,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-09T23:39:47Z"
+        },
+        {
+          "artist": "Tsuyoshi Yamamoto Trio",
+          "album": "Midnight Sugar",
+          "listen_count": 15,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-11-06T21:01:54Z"
         },
         {
           "artist": "טונה",
@@ -3128,6 +3114,13 @@
           "last_listened_at_utc": "2026-10-12T18:41:03Z"
         },
         {
+          "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
+          "album": "Waltz for Debby [1962]",
+          "listen_count": 9,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-10-20T21:55:07Z"
+        },
+        {
           "artist": "Bob Dylan",
           "album": "Slow Train Coming",
           "listen_count": 9,
@@ -3156,6 +3149,13 @@
           "last_listened_at_utc": "2026-10-10T19:10:57Z"
         },
         {
+          "artist": "Tsuyoshi Yamamoto Trio",
+          "album": "Misty",
+          "listen_count": 9,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-10-09T22:27:08Z"
+        },
+        {
           "artist": "Arooj Aftab",
           "album": "Vulture Prince (Deluxe Edition)",
           "listen_count": 8,
@@ -3182,6 +3182,13 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-10-19T13:50:18Z"
+        },
+        {
+          "artist": "Kenny Burrell",
+          "album": "Midnight Blue",
+          "listen_count": 8,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-10-10T17:09:44Z"
         },
         {
           "artist": "Little Simz",
@@ -3331,13 +3338,6 @@
           "last_listened_at_utc": "2026-09-27T23:08:27Z"
         },
         {
-          "artist": "Isao Suzuki Trio / quartet",
-          "album": "Blow Up",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-09-05T20:40:45Z"
-        },
-        {
           "artist": "Michael Kiwanuka",
           "album": "Love & Hate",
           "listen_count": 6,
@@ -3364,6 +3364,13 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-08T22:34:12Z"
+        },
+        {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-05T18:01:05Z"
         },
         {
           "artist": "אורי שוחט",
@@ -3793,13 +3800,6 @@
           "last_listened_at_utc": "2026-09-29T12:36:48Z"
         },
         {
-          "artist": "Cory Wong & Joshua Redman",
-          "album": "On A Random Tuesday : Live At The Blue Note",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-09-05T22:22:21Z"
-        },
-        {
           "artist": "Dan Mayo & Yehezkel Raz",
           "album": "Session 1",
           "listen_count": 2,
@@ -3940,6 +3940,13 @@
           "last_listened_at_utc": "2026-11-21T19:44:28Z"
         },
         {
+          "artist": "Tohru Aizawa Quartet",
+          "album": "Tachibana",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-05T14:05:19Z"
+        },
+        {
           "artist": "Young Fathers",
           "album": "Heavy Heavy",
           "listen_count": 2,
@@ -4064,13 +4071,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-09-27T21:48:44Z"
-        },
-        {
-          "artist": "Bill Evans Trio Featuring Scott LaFaro",
-          "album": "Sunday At The Village Vanguard",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-05T22:00:10Z"
         },
         {
           "artist": "Bob Dylan",
@@ -5077,6 +5077,108 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1796493665,
+      "listened_at_utc": "2026-12-05T18:01:05Z",
+      "artist": "Van Lupo",
+      "track": "Mad Girl's Love Song",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796493472,
+      "listened_at_utc": "2026-12-05T17:57:52Z",
+      "artist": "Van Lupo",
+      "track": "End of Fall",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796493202,
+      "listened_at_utc": "2026-12-05T17:53:22Z",
+      "artist": "Van Lupo",
+      "track": "Time and Tide",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796492926,
+      "listened_at_utc": "2026-12-05T17:48:46Z",
+      "artist": "Van Lupo",
+      "track": "Two Drops",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796492814,
+      "listened_at_utc": "2026-12-05T17:46:54Z",
+      "artist": "Van Lupo",
+      "track": "Ephemeral",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796492615,
+      "listened_at_utc": "2026-12-05T17:43:35Z",
+      "artist": "Van Lupo",
+      "track": "You Know It's Coming",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796479519,
+      "listened_at_utc": "2026-12-05T14:05:19Z",
+      "artist": "Tohru Aizawa Quartet",
+      "track": "Sacrament",
+      "album": "Tachibana",
+      "musicbrainz": {
+        "artist_mbids": [
+          "fbc54af4-5efc-48c3-a99d-f0f30b088b4d"
+        ],
+        "recording_mbid": "2b2f778f-c071-4765-9240-d18136148fc4",
+        "release_mbid": "8c561958-b6c4-47d2-bfc1-6a6d30638f39",
+        "release_group_mbid": "9fd323b9-8f56-4375-bbdc-b2681cec7e1f"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796478908,
+      "listened_at_utc": "2026-12-05T13:55:08Z",
+      "artist": "Tohru Aizawa Quartet",
+      "track": "Philosopher's Stone",
+      "album": "Tachibana",
+      "musicbrainz": {
+        "artist_mbids": [
+          "fbc54af4-5efc-48c3-a99d-f0f30b088b4d"
+        ],
+        "recording_mbid": "d889a2e4-7d5a-43d6-ab51-0b535e69a788",
+        "release_mbid": "8c561958-b6c4-47d2-bfc1-6a6d30638f39",
+        "release_group_mbid": "9fd323b9-8f56-4375-bbdc-b2681cec7e1f"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
     {
       "listened_at": 1796261358,
       "listened_at_utc": "2026-12-03T01:29:18Z",
@@ -41298,501 +41400,6 @@
         "recording_mbid": "89d6c421-7af5-4572-bcd9-cc4072a72695",
         "release_mbid": "585a6d72-773d-4169-9549-8bbf60e79519",
         "release_group_mbid": "21a7cbe6-6682-4b47-b9a0-27a49106725b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788646941,
-      "listened_at_utc": "2026-09-05T22:22:21Z",
-      "artist": "Cory Wong & Joshua Redman",
-      "track": "Brixton Underground (live)",
-      "album": "On A Random Tuesday : Live At The Blue Note",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ead26d19-20b3-49ac-92e9-3d8a25ca9462",
-          "b00a17c3-72b2-4e39-96f9-770ba6cf4573"
-        ],
-        "recording_mbid": "989eaa97-520c-47e5-8fb9-7a18b40c6186"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788646409,
-      "listened_at_utc": "2026-09-05T22:13:29Z",
-      "artist": "Cory Wong & Joshua Redman",
-      "track": "Bogatell (feat. Taylor Eigsti) (Live)",
-      "album": "On A Random Tuesday : Live At The Blue Note",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788645610,
-      "listened_at_utc": "2026-09-05T22:00:10Z",
-      "artist": "Bill Evans Trio Featuring Scott LaFaro",
-      "track": "Alice in Wonderland [Take 2]",
-      "album": "Sunday At The Village Vanguard",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788645220,
-      "listened_at_utc": "2026-09-05T21:53:40Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "Milestones (Live At The Village Vanguard / 1961)",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788644926,
-      "listened_at_utc": "2026-09-05T21:48:46Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "Some Other Time (Live At The Village Vanguard / 1961)",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788644495,
-      "listened_at_utc": "2026-09-05T21:41:35Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "My Romance [Take 1]",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788644041,
-      "listened_at_utc": "2026-09-05T21:34:01Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "Detour Ahead [Take 2]",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788643632,
-      "listened_at_utc": "2026-09-05T21:27:12Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "Waltz For Debby [Take 2]",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788643337,
-      "listened_at_utc": "2026-09-05T21:22:17Z",
-      "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
-      "track": "My Foolish Heart (Live At The Village Vanguard / 1961)",
-      "album": "Waltz for Debby [1962]",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788642952,
-      "listened_at_utc": "2026-09-05T21:15:52Z",
-      "artist": "Kenny Burrell",
-      "track": "Saturday Night Blues",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "d0c368e5-cbc6-460c-9939-6269f6b40657",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788642687,
-      "listened_at_utc": "2026-09-05T21:11:27Z",
-      "artist": "Kenny Burrell",
-      "track": "Gee Baby, Ain't I Good to You",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "587bd4b2-8a27-4ff9-a9af-103b4ba4fe2f",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788642340,
-      "listened_at_utc": "2026-09-05T21:05:40Z",
-      "artist": "Kenny Burrell",
-      "track": "Wavy Gravy",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "c86e9b1b-c1df-4e9f-b1ba-6a63cc47e5a1",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788642101,
-      "listened_at_utc": "2026-09-05T21:01:41Z",
-      "artist": "Kenny Burrell",
-      "track": "Midnight Blue",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "74446c0c-b0b1-41a7-b8b2-b45c5280ada6",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788641937,
-      "listened_at_utc": "2026-09-05T20:58:57Z",
-      "artist": "Kenny Burrell",
-      "track": "Soul Lament",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "093d65c7-f710-4d94-9d87-95f9ca74715c",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788641520,
-      "listened_at_utc": "2026-09-05T20:52:00Z",
-      "artist": "Kenny Burrell",
-      "track": "Mule",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "087b63ca-8ec9-4a66-a1c4-aaacac967ae4",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788641193,
-      "listened_at_utc": "2026-09-05T20:46:33Z",
-      "artist": "Kenny Burrell",
-      "track": "Chitlins Con Carne",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "7d95973e-988e-4ea0-b60b-f0be468555f2",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788640845,
-      "listened_at_utc": "2026-09-05T20:40:45Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "Low Flight",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788640545,
-      "listened_at_utc": "2026-09-05T20:35:45Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "I Can't Get Started",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788640211,
-      "listened_at_utc": "2026-09-05T20:30:11Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "Like It Is",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788639762,
-      "listened_at_utc": "2026-09-05T20:22:42Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "Blow Up",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788639418,
-      "listened_at_utc": "2026-09-05T20:16:58Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "Everything Happens To Me",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788639121,
-      "listened_at_utc": "2026-09-05T20:12:01Z",
-      "artist": "Isao Suzuki Trio / quartet",
-      "track": "Aqua Marine",
-      "album": "Blow Up",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788638840,
-      "listened_at_utc": "2026-09-05T20:07:20Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Angel Eyes",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "4d0bd560-0c46-48db-bb0e-d268943c5fe3",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788638457,
-      "listened_at_utc": "2026-09-05T20:00:57Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "I Didn't Know What Time it Was",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "1e3c21b5-ab72-463e-a183-dc63073724ca",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788638094,
-      "listened_at_utc": "2026-09-05T19:54:54Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Smoke Gets In Your Eyes",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "0dcc9ba2-99e4-4625-a376-0d2c26cb62bd",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788637730,
-      "listened_at_utc": "2026-09-05T19:48:50Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Honey Suckle Rose",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "f9ffccee-cef4-4558-a235-6316ee8a4a5a",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788637360,
-      "listened_at_utc": "2026-09-05T19:42:40Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Yesterdays",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "d39426a7-3163-452e-bca3-6fda890220ea",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788636882,
-      "listened_at_utc": "2026-09-05T19:34:42Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Blues",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "7afc020f-b963-49f8-b10a-f3b40b45ecdd",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788636446,
-      "listened_at_utc": "2026-09-05T19:27:26Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Misty",
-      "album": "Misty",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "9949c10d-1eeb-4abe-ab43-19cae32dfceb",
-        "release_mbid": "e18fbebe-e08a-4d87-be4d-ff2be241f14a",
-        "release_group_mbid": "a4d201ab-bf93-3682-81ef-ddc706b60e5b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788636081,
-      "listened_at_utc": "2026-09-05T19:21:21Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "Sweet Georgia Blues",
-      "album": "Midnight Sugar",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "1f8fd35c-5b00-49ef-95bb-9b2cc559d677",
-        "release_mbid": "cf60774d-c7ab-4543-92b6-336ed560f145",
-        "release_group_mbid": "d2a91dd3-cb71-40b0-81ca-ad4bee8d25eb"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788635646,
-      "listened_at_utc": "2026-09-05T19:14:06Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "It Could Happen To You",
-      "album": "Midnight Sugar",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "b0a5b7e6-7fb3-40d5-b34e-afc74683be54",
-        "release_mbid": "cf60774d-c7ab-4543-92b6-336ed560f145",
-        "release_group_mbid": "d2a91dd3-cb71-40b0-81ca-ad4bee8d25eb"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788635246,
-      "listened_at_utc": "2026-09-05T19:07:26Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "The Nearness Of You",
-      "album": "Midnight Sugar",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "5828a61f-99dd-4bc5-84f3-102c0f498591",
-        "release_mbid": "cf60774d-c7ab-4543-92b6-336ed560f145",
-        "release_group_mbid": "d2a91dd3-cb71-40b0-81ca-ad4bee8d25eb"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788634806,
-      "listened_at_utc": "2026-09-05T19:00:06Z",
-      "artist": "Tsuyoshi Yamamoto Trio",
-      "track": "I'm a Fool to Want You",
-      "album": "Midnight Sugar",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5"
-        ],
-        "recording_mbid": "912ce8e1-96c3-4ecc-96ba-605bc84e3289",
-        "release_mbid": "cf60774d-c7ab-4543-92b6-336ed560f145",
-        "release_group_mbid": "d2a91dd3-cb71-40b0-81ca-ad4bee8d25eb"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
