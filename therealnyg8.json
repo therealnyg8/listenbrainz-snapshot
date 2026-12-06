@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-05T18:11:03Z",
+  "generated_at_utc": "2026-12-06T17:59:47Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-06T18:11:03Z",
-    "through_utc": "2026-12-05T18:11:03Z",
+    "from_utc": "2026-09-07T17:59:47Z",
+    "through_utc": "2026-12-06T17:59:47Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3579,
-    "deduplicated_listen_count": 1981,
-    "duplicates_removed": 1598,
-    "oldest_listen_utc": "2026-09-06T19:21:47Z",
-    "newest_listen_utc": "2026-12-05T18:01:05Z"
+    "raw_listen_count": 3620,
+    "deduplicated_listen_count": 1987,
+    "duplicates_removed": 1633,
+    "oldest_listen_utc": "2026-09-07T18:34:21Z",
+    "newest_listen_utc": "2026-12-06T17:49:16Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,14 +28,14 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 130,
-      "unique_artists": 30,
-      "unique_albums": 30,
+      "listen_count": 162,
+      "unique_artists": 34,
+      "unique_albums": 34,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 32
+          "listen_count": 45
         },
         {
           "artist": "Yoni Mayraz",
@@ -54,19 +54,27 @@
           "listen_count": 11
         },
         {
-          "artist": "Time Grove",
-          "listen_count": 8
+          "artist": "Michael Bublé",
+          "listen_count": 11
+        },
+        {
+          "artist": "Van Lupo",
+          "listen_count": 11
+        },
+        {
+          "artist": "Marcin Wasilewski Trio",
+          "listen_count": 7
         },
         {
           "artist": "Nitai Hershkovits",
           "listen_count": 7
         },
         {
-          "artist": "Van Lupo",
-          "listen_count": 6
+          "artist": "Brothers Of My Uncle",
+          "listen_count": 2
         },
         {
-          "artist": "Brothers Of My Uncle",
+          "artist": "Oscar Peterson",
           "listen_count": 2
         },
         {
@@ -103,6 +111,10 @@
         },
         {
           "artist": "David Enhco",
+          "listen_count": 1
+        },
+        {
+          "artist": "Dino Saluzzi",
           "listen_count": 1
         },
         {
@@ -150,6 +162,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Trio Tapestry",
+          "listen_count": 1
+        },
+        {
           "artist": "Tuomo & Markus/Verneri Pohjola",
           "listen_count": 1
         }
@@ -158,9 +174,9 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 32,
+          "listen_count": 45,
           "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-03T01:29:18Z"
+          "last_listened_at_utc": "2026-12-05T20:09:11Z"
         },
         {
           "artist": "Yoni Mayraz",
@@ -191,11 +207,25 @@
           "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-28T19:50:40Z"
+          "artist": "Michael Bublé",
+          "album": "Christmas (Deluxe 10th Anniversary Edition)",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-06T13:51:11Z"
+        },
+        {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-05T18:18:14Z"
+        },
+        {
+          "artist": "Marcin Wasilewski Trio",
+          "album": "En attendant",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-05T18:56:31Z"
         },
         {
           "artist": "Nitai Hershkovits",
@@ -205,18 +235,18 @@
           "last_listened_at_utc": "2026-12-01T21:16:05Z"
         },
         {
-          "artist": "Van Lupo",
-          "album": "Devices for Profit or Escape",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-05T18:01:05Z"
-        },
-        {
           "artist": "Brothers Of My Uncle",
           "album": "Saucy Experiments",
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-02T00:02:59Z"
+        },
+        {
+          "artist": "Oscar Peterson",
+          "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-06T17:49:16Z"
         },
         {
           "artist": "Tohru Aizawa Quartet",
@@ -280,6 +310,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:37:38Z"
+        },
+        {
+          "artist": "Dino Saluzzi",
+          "album": "Cité De La Musique",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:03:21Z"
         },
         {
           "artist": "Erik von Spreckelsen / Marek Konarski",
@@ -359,6 +396,13 @@
           "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
+          "artist": "Trio Tapestry",
+          "album": "Garden of Expression",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:09:17Z"
+        },
+        {
           "artist": "Tuomo & Markus/Verneri Pohjola",
           "album": "Music for Roads",
           "listen_count": 1,
@@ -368,9 +412,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 551,
-      "unique_artists": 90,
-      "unique_albums": 99,
+      "listen_count": 573,
+      "unique_artists": 93,
+      "unique_albums": 101,
       "listens_without_album": 0,
       "artists": [
         {
@@ -382,12 +426,12 @@
           "listen_count": 47
         },
         {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 33
+          "artist": "Duo Brothers",
+          "listen_count": 45
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 32
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "listen_count": 33
         },
         {
           "artist": "Time Grove",
@@ -422,15 +466,19 @@
           "listen_count": 14
         },
         {
-          "artist": "Diana Krall",
-          "listen_count": 13
-        },
-        {
           "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
           "listen_count": 12
         },
         {
+          "artist": "Michael Bublé",
+          "listen_count": 11
+        },
+        {
           "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
+          "listen_count": 11
+        },
+        {
+          "artist": "Van Lupo",
           "listen_count": 11
         },
         {
@@ -458,6 +506,10 @@
           "listen_count": 7
         },
         {
+          "artist": "Marcin Wasilewski Trio",
+          "listen_count": 7
+        },
+        {
           "artist": "Mikiko Sato",
           "listen_count": 7
         },
@@ -470,12 +522,8 @@
           "listen_count": 6
         },
         {
-          "artist": "Van Lupo",
-          "listen_count": 6
-        },
-        {
-          "artist": "the olllam",
-          "listen_count": 5
+          "artist": "Diana Krall",
+          "listen_count": 4
         },
         {
           "artist": "Eyal Talmudi",
@@ -491,10 +539,6 @@
         },
         {
           "artist": "Nahokimama",
-          "listen_count": 3
-        },
-        {
-          "artist": "Soul Coughing",
           "listen_count": 3
         },
         {
@@ -514,6 +558,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Oscar Peterson",
+          "listen_count": 2
+        },
+        {
           "artist": "Peter Somuah",
           "listen_count": 2
         },
@@ -523,10 +571,6 @@
         },
         {
           "artist": "Tatran & Eyal Talmudi",
-          "listen_count": 2
-        },
-        {
-          "artist": "Thelonious Monk Septet",
           "listen_count": 2
         },
         {
@@ -575,6 +619,10 @@
         },
         {
           "artist": "David Enhco",
+          "listen_count": 1
+        },
+        {
+          "artist": "Dino Saluzzi",
           "listen_count": 1
         },
         {
@@ -686,6 +734,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Soul Coughing",
+          "listen_count": 1
+        },
+        {
           "artist": "Stephan Crump",
           "listen_count": 1
         },
@@ -711,6 +763,10 @@
         },
         {
           "artist": "Totalement Sublime",
+          "listen_count": 1
+        },
+        {
+          "artist": "Trio Tapestry",
           "listen_count": 1
         },
         {
@@ -743,18 +799,18 @@
           "last_listened_at_utc": "2026-11-17T20:04:51Z"
         },
         {
+          "artist": "Duo Brothers",
+          "album": "Duo Brothers",
+          "listen_count": 45,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-12-05T20:09:11Z"
+        },
+        {
           "artist": "Eyal Talmudi/ Roy Chen",
           "album": "Saved My Eyes From Tears",
           "listen_count": 33,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-02T01:37:10Z"
-        },
-        {
-          "artist": "Duo Brothers",
-          "album": "Duo Brothers",
-          "listen_count": 32,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-03T01:29:18Z"
         },
         {
           "artist": "Time Grove",
@@ -848,11 +904,25 @@
           "last_listened_at_utc": "2026-11-11T00:47:35Z"
         },
         {
+          "artist": "Michael Bublé",
+          "album": "Christmas (Deluxe 10th Anniversary Edition)",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-06T13:51:11Z"
+        },
+        {
           "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "album": "New Moves",
           "listen_count": 11,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-11-24T21:38:26Z"
+        },
+        {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
           "artist": "Alon Aboutboul",
@@ -867,13 +937,6 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-11-12T22:03:00Z"
-        },
-        {
-          "artist": "Diana Krall",
-          "album": "Live in Paris",
-          "listen_count": 9,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-11-05T23:15:52Z"
         },
         {
           "artist": "Ahmad Jamal Trio",
@@ -911,6 +974,13 @@
           "last_listened_at_utc": "2026-11-11T01:43:26Z"
         },
         {
+          "artist": "Marcin Wasilewski Trio",
+          "album": "En attendant",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-05T18:56:31Z"
+        },
+        {
           "artist": "Mikiko Sato",
           "album": "Mikiko's World",
           "listen_count": 7,
@@ -930,20 +1000,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-11-06T21:51:08Z"
-        },
-        {
-          "artist": "Van Lupo",
-          "album": "Devices for Profit or Escape",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-05T18:01:05Z"
-        },
-        {
-          "artist": "the olllam",
-          "album": "elllegy",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-11-05T19:47:52Z"
         },
         {
           "artist": "Buttering Trio",
@@ -979,13 +1035,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-11-27T13:14:14Z"
-        },
-        {
-          "artist": "Soul Coughing",
-          "album": "Ruby Vroom (30th Anniversary Edition)",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-06T19:25:07Z"
         },
         {
           "artist": "Amir Bresler",
@@ -1037,6 +1086,13 @@
           "last_listened_at_utc": "2026-11-08T01:40:51Z"
         },
         {
+          "artist": "Oscar Peterson",
+          "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-06T17:49:16Z"
+        },
+        {
           "artist": "Peter Somuah",
           "album": "Outer Space",
           "listen_count": 2,
@@ -1063,13 +1119,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-21T19:44:28Z"
-        },
-        {
-          "artist": "Thelonious Monk Septet",
-          "album": "Monk's Music",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-05T18:23:13Z"
         },
         {
           "artist": "Tohru Aizawa Quartet",
@@ -1154,6 +1203,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:37:38Z"
+        },
+        {
+          "artist": "Dino Saluzzi",
+          "album": "Cité De La Musique",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:03:21Z"
         },
         {
           "artist": "Enzo Orefice Trio",
@@ -1345,6 +1401,13 @@
           "last_listened_at_utc": "2026-11-11T22:07:38Z"
         },
         {
+          "artist": "Soul Coughing",
+          "album": "Ruby Vroom (30th Anniversary Edition)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-11-06T19:25:07Z"
+        },
+        {
           "artist": "Stephan Crump",
           "album": "Passerine",
           "listen_count": 1,
@@ -1394,6 +1457,13 @@
           "last_listened_at_utc": "2026-11-16T00:08:46Z"
         },
         {
+          "artist": "Trio Tapestry",
+          "album": "Garden of Expression",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:09:17Z"
+        },
+        {
           "artist": "Tuomo & Markus/Verneri Pohjola",
           "album": "Music for Roads",
           "listen_count": 1,
@@ -1431,14 +1501,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1981,
-      "unique_artists": 298,
+      "listen_count": 1987,
+      "unique_artists": 300,
       "unique_albums": 349,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "טונה",
-          "listen_count": 110
+          "listen_count": 106
         },
         {
           "artist": "Bob Dylan",
@@ -1457,6 +1527,10 @@
           "listen_count": 46
         },
         {
+          "artist": "Duo Brothers",
+          "listen_count": 45
+        },
+        {
           "artist": "Haruomi Hosono",
           "listen_count": 44
         },
@@ -1471,10 +1545,6 @@
         {
           "artist": "Parquet Courts",
           "listen_count": 38
-        },
-        {
-          "artist": "רביד פלוטניק",
-          "listen_count": 37
         },
         {
           "artist": "Cameron Winter",
@@ -1493,8 +1563,8 @@
           "listen_count": 33
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 32
+          "artist": "רביד פלוטניק",
+          "listen_count": 33
         },
         {
           "artist": "Miles Davis",
@@ -1557,10 +1627,6 @@
           "listen_count": 16
         },
         {
-          "artist": "שב״ק ס׳",
-          "listen_count": 15
-        },
-        {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
         },
@@ -1582,10 +1648,6 @@
         },
         {
           "artist": "Cortex",
-          "listen_count": 13
-        },
-        {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
           "listen_count": 13
         },
         {
@@ -1621,6 +1683,10 @@
           "listen_count": 12
         },
         {
+          "artist": "שב״ק ס׳",
+          "listen_count": 12
+        },
+        {
           "artist": "Bullion",
           "listen_count": 11
         },
@@ -1633,6 +1699,10 @@
           "listen_count": 11
         },
         {
+          "artist": "Michael Bublé",
+          "listen_count": 11
+        },
+        {
           "artist": "Mikiko Sato",
           "listen_count": 11
         },
@@ -1642,6 +1712,10 @@
         },
         {
           "artist": "The Zombies",
+          "listen_count": 11
+        },
+        {
+          "artist": "Van Lupo",
           "listen_count": 11
         },
         {
@@ -1705,10 +1779,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Olivia Rodrigo",
-          "listen_count": 8
-        },
-        {
           "artist": "Songs: Ohia",
           "listen_count": 8
         },
@@ -1741,6 +1811,10 @@
           "listen_count": 7
         },
         {
+          "artist": "Marcin Wasilewski Trio",
+          "listen_count": 7
+        },
+        {
           "artist": "Nitai Hershkovits",
           "listen_count": 7
         },
@@ -1750,10 +1824,6 @@
         },
         {
           "artist": "Vampire Weekend",
-          "listen_count": 7
-        },
-        {
-          "artist": "מוקי",
           "listen_count": 7
         },
         {
@@ -1793,10 +1863,6 @@
           "listen_count": 6
         },
         {
-          "artist": "Van Lupo",
-          "listen_count": 6
-        },
-        {
           "artist": "אורי שוחט",
           "listen_count": 6
         },
@@ -1814,6 +1880,10 @@
         },
         {
           "artist": "Charlie Hunter Quartet",
+          "listen_count": 5
+        },
+        {
+          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
           "listen_count": 5
         },
         {
@@ -1850,6 +1920,10 @@
         },
         {
           "artist": "Liraz",
+          "listen_count": 4
+        },
+        {
+          "artist": "Olivia Rodrigo",
           "listen_count": 4
         },
         {
@@ -2041,6 +2115,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Oscar Peterson",
+          "listen_count": 2
+        },
+        {
           "artist": "Pearl & The Oysters",
           "listen_count": 2
         },
@@ -2074,14 +2152,6 @@
         },
         {
           "artist": "shame",
-          "listen_count": 2
-        },
-        {
-          "artist": "ברי סחרוף",
-          "listen_count": 2
-        },
-        {
-          "artist": "נייג׳ל האדמו׳׳ר",
           "listen_count": 2
         },
         {
@@ -2178,6 +2248,10 @@
         },
         {
           "artist": "Deerhunter",
+          "listen_count": 1
+        },
+        {
+          "artist": "Dino Saluzzi",
           "listen_count": 1
         },
         {
@@ -2561,6 +2635,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Trio Tapestry",
+          "listen_count": 1
+        },
+        {
           "artist": "Tuomo & Markus/Verneri Pohjola",
           "listen_count": 1
         },
@@ -2645,11 +2723,11 @@
           "last_listened_at_utc": "2026-11-23T18:29:14Z"
         },
         {
-          "artist": "טונה",
-          "album": "מזרח פרוע",
+          "artist": "Duo Brothers",
+          "album": "Duo Brothers",
           "listen_count": 45,
           "unique_tracks": 13,
-          "last_listened_at_utc": "2026-10-30T19:08:12Z"
+          "last_listened_at_utc": "2026-12-05T20:09:11Z"
         },
         {
           "artist": "Morphine",
@@ -2664,6 +2742,13 @@
           "listen_count": 43,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "מזרח פרוע",
+          "listen_count": 43,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-10-30T19:08:12Z"
         },
         {
           "artist": "Parquet Courts",
@@ -2694,13 +2779,6 @@
           "last_listened_at_utc": "2026-10-17T19:26:59Z"
         },
         {
-          "artist": "Duo Brothers",
-          "album": "Duo Brothers",
-          "listen_count": 32,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-03T01:29:18Z"
-        },
-        {
           "artist": "Mac DeMarco",
           "album": "Seaplane Dog",
           "listen_count": 32,
@@ -2729,13 +2807,6 @@
           "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
-          "artist": "רביד פלוטניק",
-          "album": "הדרך לשביל הזהב",
-          "listen_count": 26,
-          "unique_tracks": 12,
-          "last_listened_at_utc": "2026-10-19T23:56:00Z"
-        },
-        {
           "artist": "Fine",
           "album": "Jazz dreams",
           "listen_count": 25,
@@ -2755,6 +2826,13 @@
           "listen_count": 23,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
+        },
+        {
+          "artist": "רביד פלוטניק",
+          "album": "הדרך לשביל הזהב",
+          "listen_count": 22,
+          "unique_tracks": 12,
+          "last_listened_at_utc": "2026-10-19T23:56:00Z"
         },
         {
           "artist": "Diana Krall",
@@ -2841,20 +2919,6 @@
           "last_listened_at_utc": "2026-11-06T21:01:54Z"
         },
         {
-          "artist": "טונה",
-          "album": "ועכשיו לחלק האינטרגלקטי",
-          "listen_count": 15,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-09-13T16:16:38Z"
-        },
-        {
-          "artist": "שב״ק ס׳",
-          "album": "שבק ס",
-          "listen_count": 15,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-10-17T19:44:12Z"
-        },
-        {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
           "listen_count": 14,
@@ -2897,13 +2961,6 @@
           "last_listened_at_utc": "2026-10-25T12:58:33Z"
         },
         {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-          "album": "Pacific",
-          "listen_count": 13,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-09-25T20:37:14Z"
-        },
-        {
           "artist": "Rejoicer",
           "album": "While You Are There",
           "listen_count": 13,
@@ -2923,6 +2980,13 @@
           "listen_count": 13,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-10-22T17:49:41Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "ועכשיו לחלק האינטרגלקטי",
+          "listen_count": 13,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-09-13T16:16:38Z"
         },
         {
           "artist": "נצ׳י נצ׳",
@@ -2995,6 +3059,13 @@
           "last_listened_at_utc": "2026-10-19T23:05:51Z"
         },
         {
+          "artist": "שב״ק ס׳",
+          "album": "שבק ס",
+          "listen_count": 12,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-10-17T19:44:12Z"
+        },
+        {
           "artist": "Bullion",
           "album": "Nearly",
           "listen_count": 11,
@@ -3014,6 +3085,13 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-10-11T21:49:10Z"
+        },
+        {
+          "artist": "Michael Bublé",
+          "album": "Christmas (Deluxe 10th Anniversary Edition)",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-06T13:51:11Z"
         },
         {
           "artist": "Michael Kiwanuka",
@@ -3042,6 +3120,13 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-10-26T23:29:34Z"
+        },
+        {
+          "artist": "Van Lupo",
+          "album": "Devices for Profit or Escape",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
           "artist": "Alon Aboutboul",
@@ -3261,6 +3346,13 @@
           "last_listened_at_utc": "2026-11-11T01:43:26Z"
         },
         {
+          "artist": "Marcin Wasilewski Trio",
+          "album": "En attendant",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-05T18:56:31Z"
+        },
+        {
           "artist": "Nitai Hershkovits",
           "album": "I Asked You a Question",
           "listen_count": 7,
@@ -3287,13 +3379,6 @@
           "listen_count": 7,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-10-15T23:35:26Z"
-        },
-        {
-          "artist": "מוקי",
-          "album": "Shema Israel (Album)",
-          "listen_count": 7,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-09-06T22:00:39Z"
         },
         {
           "artist": "BADBADNOTGOOD",
@@ -3366,13 +3451,6 @@
           "last_listened_at_utc": "2026-10-08T22:34:12Z"
         },
         {
-          "artist": "Van Lupo",
-          "album": "Devices for Profit or Escape",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-05T18:01:05Z"
-        },
-        {
           "artist": "אורי שוחט",
           "album": "שוחטודה",
           "listen_count": 6,
@@ -3427,6 +3505,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-09-19T18:41:41Z"
+        },
+        {
+          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
+          "album": "Pacific",
+          "listen_count": 5,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-09-25T20:37:14Z"
         },
         {
           "artist": "J Dilla",
@@ -3660,13 +3745,6 @@
           "last_listened_at_utc": "2026-10-13T20:48:09Z"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "album": "you seem pretty sad for a girl so in love",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-06T22:46:12Z"
-        },
-        {
           "artist": "Sissoko Segal Parisien Peirani",
           "album": "Les Égarés",
           "listen_count": 3,
@@ -3891,6 +3969,13 @@
           "last_listened_at_utc": "2026-10-23T21:47:59Z"
         },
         {
+          "artist": "Oscar Peterson",
+          "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-06T17:49:16Z"
+        },
+        {
           "artist": "Pearl & The Oysters",
           "album": "Hosono House Revisited",
           "listen_count": 2,
@@ -3959,20 +4044,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-24T13:38:13Z"
-        },
-        {
-          "artist": "ברי סחרוף",
-          "album": "נגיעות",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-09-07T13:24:21Z"
-        },
-        {
-          "artist": "נייג׳ל האדמו׳׳ר",
-          "album": "Hummus Metamtem",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-09-06T22:16:56Z"
         },
         {
           "artist": "ハリー細野 & Tin Pan Alley",
@@ -4190,6 +4261,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-21T20:26:57Z"
+        },
+        {
+          "artist": "Dino Saluzzi",
+          "album": "Cité De La Musique",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:03:21Z"
         },
         {
           "artist": "Dizzy Gillespie",
@@ -4612,13 +4690,6 @@
           "last_listened_at_utc": "2026-10-04T22:25:29Z"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "album": "GUTS",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-06T22:49:55Z"
-        },
-        {
           "artist": "Ori Shochat",
           "album": "Always Ready",
           "listen_count": 1,
@@ -4941,6 +5012,13 @@
           "last_listened_at_utc": "2026-10-12T18:43:37Z"
         },
         {
+          "artist": "Trio Tapestry",
+          "album": "Garden of Expression",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-05T19:09:17Z"
+        },
+        {
           "artist": "Tuomo & Markus/Verneri Pohjola",
           "album": "Music for Roads",
           "listen_count": 1,
@@ -5078,6 +5156,713 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1796579356,
+      "listened_at_utc": "2026-12-06T17:49:16Z",
+      "artist": "Oscar Peterson",
+      "track": "Perdido (Live)",
+      "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "ed801bdd-f057-41c0-94fb-76cb5676cd59"
+        ],
+        "release_mbid": "353da3a7-b5a6-4b92-aae8-16454e7fc3cb"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796579034,
+      "listened_at_utc": "2026-12-06T17:43:54Z",
+      "artist": "Oscar Peterson",
+      "track": "Someone to Watch Over Me (Live)",
+      "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "ed801bdd-f057-41c0-94fb-76cb5676cd59"
+        ],
+        "release_mbid": "353da3a7-b5a6-4b92-aae8-16454e7fc3cb"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796565071,
+      "listened_at_utc": "2026-12-06T13:51:11Z",
+      "artist": "Michael Bublé",
+      "track": "Blue Christmas",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "68dde61c-7ee8-4e00-a5f5-433640f51aab",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796564835,
+      "listened_at_utc": "2026-12-06T13:47:15Z",
+      "artist": "Michael Bublé",
+      "track": "Silent Night",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "99d64330-74db-4b64-9f6d-9bf54b4af3cc",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796564646,
+      "listened_at_utc": "2026-12-06T13:44:06Z",
+      "artist": "Michael Bublé",
+      "track": "Christmas (Baby Please Come Home)",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "2be6f294-6fc0-4a62-8f64-d3635f837177",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796564413,
+      "listened_at_utc": "2026-12-06T13:40:13Z",
+      "artist": "Michael Bublé",
+      "track": "Have Yourself a Merry Little Christmas",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "bd006c2c-b816-4fb9-9aa8-ea6a70fba866",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796564181,
+      "listened_at_utc": "2026-12-06T13:36:21Z",
+      "artist": "Michael Bublé",
+      "track": "Santa Baby",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "1a28c011-376f-4d4b-9898-47edebca072a",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796564059,
+      "listened_at_utc": "2026-12-06T13:34:19Z",
+      "artist": "Michael Bublé",
+      "track": "Holly Jolly Christmas",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "7b6df730-c2ab-4645-b644-945a8e279841",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796563885,
+      "listened_at_utc": "2026-12-06T13:31:25Z",
+      "artist": "Michael Bublé",
+      "track": "All I Want for Christmas Is You",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "47fad166-40aa-490d-8b16-c753982f50a0",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796563667,
+      "listened_at_utc": "2026-12-06T13:27:47Z",
+      "artist": "Michael Bublé",
+      "track": "White Christmas (with Shania Twain)",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "f040c1d4-d24a-4259-9beb-4c4249bf2a7e",
+        "release_mbid": "cad9b13c-387b-4ec8-a974-c391b3fff935",
+        "release_group_mbid": "06d984b6-d02a-30a6-a239-99b6702de04f"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796563505,
+      "listened_at_utc": "2026-12-06T13:25:05Z",
+      "artist": "Michael Bublé",
+      "track": "Jingle Bells (feat. The Puppini Sisters)",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e",
+          "c17d3b64-57f1-4e28-8a85-2c02bfc0bc05"
+        ],
+        "release_mbid": "57df6e54-1775-4fcd-856e-ecd764c458d9"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796563333,
+      "listened_at_utc": "2026-12-06T13:22:13Z",
+      "artist": "Michael Bublé",
+      "track": "Santa Claus Is Coming to Town",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "e14f9f84-bc4e-4c0f-90ce-a10a5e183749",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796563125,
+      "listened_at_utc": "2026-12-06T13:18:45Z",
+      "artist": "Michael Bublé",
+      "track": "It's Beginning to Look a Lot like Christmas",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "611700cf-27f0-4dc9-ae80-c513a767853e"
+        ],
+        "recording_mbid": "0889ab16-b4bb-44be-8a29-7fb311e75e24",
+        "release_mbid": "1931b6f1-2940-461f-931f-e2c0adaa755f",
+        "release_group_mbid": "dd8ce39e-9a37-4905-a7d0-41ad6b05f9a7"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796501351,
+      "listened_at_utc": "2026-12-05T20:09:11Z",
+      "artist": "Duo Brothers",
+      "track": "For Maya",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "c441f272-dba3-4312-87f5-e17c1e3e3228",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796501134,
+      "listened_at_utc": "2026-12-05T20:05:34Z",
+      "artist": "Duo Brothers",
+      "track": "Hipi Hop",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "95f8f20e-1129-4a98-8e36-89bda0cefaec",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796500876,
+      "listened_at_utc": "2026-12-05T20:01:16Z",
+      "artist": "Duo Brothers",
+      "track": "Electric Forest",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "9dda3c81-c7ae-4240-98da-d80b2c1761c3",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796500606,
+      "listened_at_utc": "2026-12-05T19:56:46Z",
+      "artist": "Duo Brothers",
+      "track": "Lonely Ships",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "0d380cd0-a858-4c45-ada1-2ac51a10ee32",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796500402,
+      "listened_at_utc": "2026-12-05T19:53:22Z",
+      "artist": "Duo Brothers",
+      "track": "Ehud Major",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "31a5751c-71e2-49ae-98b6-c20d2803bc83",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796500099,
+      "listened_at_utc": "2026-12-05T19:48:19Z",
+      "artist": "Duo Brothers",
+      "track": "Duo Brothers",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "47dd5276-a663-43f5-985a-16538ac6b326",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796499866,
+      "listened_at_utc": "2026-12-05T19:44:26Z",
+      "artist": "Duo Brothers",
+      "track": "Has No Name",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "67d47296-34fe-4b50-9fda-bba9d16ae8e1",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796499660,
+      "listened_at_utc": "2026-12-05T19:41:00Z",
+      "artist": "Duo Brothers",
+      "track": "Epic Start",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "ed667ac4-29a4-4b18-b015-faec805a04a6",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796499434,
+      "listened_at_utc": "2026-12-05T19:37:14Z",
+      "artist": "Duo Brothers",
+      "track": "Hishrey",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "4e7a7a3c-6526-4afe-b3db-4a64fefcbc41",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796499195,
+      "listened_at_utc": "2026-12-05T19:33:15Z",
+      "artist": "Duo Brothers",
+      "track": "Explore the World",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "f8e2f268-5b55-4e36-8bf1-7a54cfd52a2b",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796498915,
+      "listened_at_utc": "2026-12-05T19:28:35Z",
+      "artist": "Duo Brothers",
+      "track": "Planet FAE",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "03e25286-a32a-4d99-96e8-26e73914e35e",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796498674,
+      "listened_at_utc": "2026-12-05T19:24:34Z",
+      "artist": "Duo Brothers",
+      "track": "One Note",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "c3cefd0c-48bb-4d52-a894-5c3ed9bcbd39",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796498349,
+      "listened_at_utc": "2026-12-05T19:19:09Z",
+      "artist": "Duo Brothers",
+      "track": "Dopefully",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "122789ae-c9b9-4730-8504-663f4c0521c0",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796497757,
+      "listened_at_utc": "2026-12-05T19:09:17Z",
+      "artist": "Trio Tapestry",
+      "track": "Night Creatures",
+      "album": "Garden of Expression",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bf4d88-ef05-4599-9bea-5e3651fc382c"
+        ],
+        "recording_mbid": "59f7a56f-b13a-4b86-945f-0a004619e7b1",
+        "release_mbid": "91eaf2cf-be3c-4915-8c84-f4f1390d929a",
+        "release_group_mbid": "2547509a-1501-48fe-810d-96ee09dd783b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796497401,
+      "listened_at_utc": "2026-12-05T19:03:21Z",
+      "artist": "Dino Saluzzi",
+      "track": "Cité De La Musique",
+      "album": "Cité De La Musique",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d03f81f3-17b2-490d-8ba9-13c6c82b99d4"
+        ],
+        "recording_mbid": "b16542a7-00c1-41ae-aa03-521473b613a1",
+        "release_mbid": "ee6cc6a5-319a-4c5a-b47c-9e62d5c100e2",
+        "release_group_mbid": "ac30359a-0bc0-3905-b897-3c180b79a07d"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796496991,
+      "listened_at_utc": "2026-12-05T18:56:31Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "In Motion, Part III",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "release_mbid": "579c94be-e14b-47ca-bf32-2055e967db90",
+        "recording_mbid": "f75d87a5-a160-4193-ab39-59a73a301ab7",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796496648,
+      "listened_at_utc": "2026-12-05T18:50:48Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "Riders On The Storm",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "recording_mbid": "195c381c-c692-40f8-ba3b-6b369a4719f3",
+        "release_mbid": "cf890093-75b0-41f3-81c8-6833f4dea664",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796496295,
+      "listened_at_utc": "2026-12-05T18:44:55Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "Glimmer Of Hope",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "recording_mbid": "063ce299-55eb-4d82-8a22-ac5fa7383d4a",
+        "release_mbid": "cf890093-75b0-41f3-81c8-6833f4dea664",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796495880,
+      "listened_at_utc": "2026-12-05T18:38:00Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "In Motion, Part II",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "release_mbid": "579c94be-e14b-47ca-bf32-2055e967db90",
+        "recording_mbid": "f75d87a5-a160-4193-ab39-59a73a301ab7",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796495583,
+      "listened_at_utc": "2026-12-05T18:33:03Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "Vashkar",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "recording_mbid": "7e9265bd-53b2-40bb-85cc-6b85f56bf173",
+        "release_mbid": "cf890093-75b0-41f3-81c8-6833f4dea664",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796495146,
+      "listened_at_utc": "2026-12-05T18:25:46Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "Variation 25 (From J.S. Bach: Goldberg Variations, BWV 988)",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "recording_mbid": "cbe6f68d-479b-49c2-af89-90f18c811387",
+        "release_mbid": "cf890093-75b0-41f3-81c8-6833f4dea664",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796494817,
+      "listened_at_utc": "2026-12-05T18:20:17Z",
+      "artist": "Marcin Wasilewski Trio",
+      "track": "In Motion, Part I",
+      "album": "En attendant",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e1ae74e0-200d-48cc-8cd1-ef005a480c6f"
+        ],
+        "release_mbid": "579c94be-e14b-47ca-bf32-2055e967db90",
+        "recording_mbid": "f75d87a5-a160-4193-ab39-59a73a301ab7",
+        "release_group_mbid": "5e3dcbdf-099c-45a7-8817-71d1ae49c449"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796494694,
+      "listened_at_utc": "2026-12-05T18:18:14Z",
+      "artist": "Van Lupo",
+      "track": "Oh My",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796494589,
+      "listened_at_utc": "2026-12-05T18:16:29Z",
+      "artist": "Van Lupo",
+      "track": "Pagliacci",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796494318,
+      "listened_at_utc": "2026-12-05T18:11:58Z",
+      "artist": "Van Lupo",
+      "track": "Eenie Meenie Miney Moe",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796494085,
+      "listened_at_utc": "2026-12-05T18:08:05Z",
+      "artist": "Van Lupo",
+      "track": "Lullaby",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796493889,
+      "listened_at_utc": "2026-12-05T18:04:49Z",
+      "artist": "Van Lupo",
+      "track": "Ophelia",
+      "album": "Devices for Profit or Escape",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1796493665,
       "listened_at_utc": "2026-12-05T18:01:05Z",
       "artist": "Van Lupo",
@@ -5085,7 +5870,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5096,7 +5882,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5107,7 +5894,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5118,7 +5906,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5129,7 +5918,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5140,7 +5930,8 @@
       "album": "Devices for Profit or Escape",
       "musicbrainz": {},
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5158,7 +5949,8 @@
         "release_group_mbid": "9fd323b9-8f56-4375-bbdc-b2681cec7e1f"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5176,7 +5968,8 @@
         "release_group_mbid": "9fd323b9-8f56-4375-bbdc-b2681cec7e1f"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -40860,546 +41653,6 @@
         "recording_mbid": "afa5ce76-c0d6-46c7-9f67-d1bd95b0d132",
         "release_mbid": "866591b9-22c5-3d29-81f2-772af41db9d3",
         "release_group_mbid": "619677cb-b2fd-3b22-bc6a-8d7c157d77f1"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788787461,
-      "listened_at_utc": "2026-09-07T13:24:21Z",
-      "artist": "ברי סחרוף",
-      "track": "מנהרת הזמן",
-      "album": "נגיעות",
-      "musicbrainz": {
-        "artist_mbids": [
-          "01f94ec3-536a-4461-9621-82628247cd06"
-        ],
-        "recording_mbid": "e3797c54-58f5-4014-8b88-36042169fd10",
-        "release_mbid": "d8c52cad-adf6-44c4-97d4-53a5891adafb",
-        "release_group_mbid": "6a48982b-5c0b-399d-8834-394a5ffd4213"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788787243,
-      "listened_at_utc": "2026-09-07T13:20:43Z",
-      "artist": "ברי סחרוף",
-      "track": "ככה זה (לאהוב אותך)",
-      "album": "נגיעות",
-      "musicbrainz": {
-        "artist_mbids": [
-          "01f94ec3-536a-4461-9621-82628247cd06"
-        ],
-        "recording_mbid": "fba9d817-88be-44bf-8ba8-46e0d221daaa",
-        "release_mbid": "d8c52cad-adf6-44c4-97d4-53a5891adafb",
-        "release_group_mbid": "6a48982b-5c0b-399d-8834-394a5ffd4213"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788786389,
-      "listened_at_utc": "2026-09-07T13:06:29Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Cosmic Surfin'",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788786059,
-      "listened_at_utc": "2026-09-07T13:00:59Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Kiska",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788785810,
-      "listened_at_utc": "2026-09-07T12:56:50Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Noa Noa",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788785595,
-      "listened_at_utc": "2026-09-07T12:53:15Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Passion Flower",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788785413,
-      "listened_at_utc": "2026-09-07T12:50:13Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Slack Key Rumba",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788784838,
-      "listened_at_utc": "2026-09-07T12:40:38Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Nostalgia of Island",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788784613,
-      "listened_at_utc": "2026-09-07T12:36:53Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Coral Reef",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788784370,
-      "listened_at_utc": "2026-09-07T12:32:50Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Saigono Rakuen",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788734995,
-      "listened_at_utc": "2026-09-06T22:49:55Z",
-      "artist": "Olivia Rodrigo",
-      "track": "vampire",
-      "album": "GUTS",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
-        ],
-        "recording_mbid": "0c846a8e-debd-4a63-bb93-6c57f5178b45",
-        "release_mbid": "55f46849-c7bb-4337-b45b-ce71e0540544",
-        "release_group_mbid": "83920a38-e749-4bbf-a7f6-8aaf77cb9475"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788734772,
-      "listened_at_utc": "2026-09-06T22:46:12Z",
-      "artist": "Olivia Rodrigo",
-      "track": "honeybee",
-      "album": "you seem pretty sad for a girl so in love",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
-        ],
-        "recording_mbid": "b954fae4-e690-4d76-9c71-2d96a2c557c7",
-        "release_mbid": "89072e5f-a8c3-41e2-946c-e80806183290",
-        "release_group_mbid": "4c4eee61-da1e-4115-8eb9-07e5b671fefe"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788734563,
-      "listened_at_utc": "2026-09-06T22:42:43Z",
-      "artist": "Olivia Rodrigo",
-      "track": "stupid song",
-      "album": "you seem pretty sad for a girl so in love",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
-        ],
-        "recording_mbid": "6f0d85f5-dbe0-4c53-820c-dc23402af982",
-        "release_mbid": "89072e5f-a8c3-41e2-946c-e80806183290",
-        "release_group_mbid": "4c4eee61-da1e-4115-8eb9-07e5b671fefe"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788734338,
-      "listened_at_utc": "2026-09-06T22:38:58Z",
-      "artist": "Olivia Rodrigo",
-      "track": "drop dead",
-      "album": "you seem pretty sad for a girl so in love",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
-        ],
-        "recording_mbid": "dae76a66-5ea8-43c2-856d-cce2aa7fbe49",
-        "release_mbid": "e00ab5cc-1b09-4ac5-acde-5a63abe603e1",
-        "release_group_mbid": "6084af50-a1ab-42fe-9a27-fb67f517c02a"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788733896,
-      "listened_at_utc": "2026-09-06T22:31:36Z",
-      "artist": "שב״ק ס׳",
-      "track": "מכופף הבננות",
-      "album": "שבק ס",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5efcb54f-be7f-4596-999c-a5eeb7e6dded"
-        ],
-        "recording_mbid": "ab427805-4a8c-4cdc-94ed-d8d804bab2e6",
-        "release_mbid": "e0b8327e-9f81-44c8-a999-f03b08602068",
-        "release_group_mbid": "0171d054-a947-43c4-90fe-f09430c421d5"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788733494,
-      "listened_at_utc": "2026-09-06T22:24:54Z",
-      "artist": "שב״ק ס׳",
-      "track": "אסאסנים",
-      "album": "שבק ס",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5efcb54f-be7f-4596-999c-a5eeb7e6dded"
-        ],
-        "recording_mbid": "71aeed21-a60e-456e-93a0-209dfc274cab",
-        "release_mbid": "e0b8327e-9f81-44c8-a999-f03b08602068",
-        "release_group_mbid": "0171d054-a947-43c4-90fe-f09430c421d5"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788733323,
-      "listened_at_utc": "2026-09-06T22:22:03Z",
-      "artist": "שב״ק ס׳",
-      "track": "אימפריה",
-      "album": "שבק ס",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5efcb54f-be7f-4596-999c-a5eeb7e6dded"
-        ],
-        "recording_mbid": "56b71408-1065-4865-9038-2bf40a2e0045",
-        "release_mbid": "e0b8327e-9f81-44c8-a999-f03b08602068",
-        "release_group_mbid": "0171d054-a947-43c4-90fe-f09430c421d5"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788733016,
-      "listened_at_utc": "2026-09-06T22:16:56Z",
-      "artist": "נייג׳ל האדמו׳׳ר",
-      "track": "לסובב את הגוף",
-      "album": "Hummus Metamtem",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788732813,
-      "listened_at_utc": "2026-09-06T22:13:33Z",
-      "artist": "נייג׳ל האדמו׳׳ר",
-      "track": "חומוס מטמטם",
-      "album": "Hummus Metamtem",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788732575,
-      "listened_at_utc": "2026-09-06T22:09:35Z",
-      "artist": "טונה",
-      "track": "אוח",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "e5c46317-e89f-4471-bc63-b8dcc81288c7"
-        ],
-        "recording_mbid": "4d7abd49-0065-4bed-915f-e67a0fdc8fa0",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788732357,
-      "listened_at_utc": "2026-09-06T22:05:57Z",
-      "artist": "טונה",
-      "track": "אין בינינו חלל",
-      "album": "ועכשיו לחלק האינטרגלקטי",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "67f73d53-02bf-4cff-99b8-0193a0686bea",
-        "release_mbid": "8dbcdbf3-74bf-4c9e-81d4-1c86301b0cc6",
-        "release_group_mbid": "91583488-a484-4442-9427-d7efc75dd40e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788732039,
-      "listened_at_utc": "2026-09-06T22:00:39Z",
-      "artist": "מוקי",
-      "track": "איפה הבנות",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788731838,
-      "listened_at_utc": "2026-09-06T21:57:18Z",
-      "artist": "מוקי",
-      "track": "מקצה לקצה",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "7d3bf49c-858c-447b-b61f-a317b0982e5d",
-        "release_mbid": "f3bfc2cc-2f26-4feb-84c9-02074a4e5ffc",
-        "release_group_mbid": "057e091c-be9e-32fd-8b31-692d2d623a32"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788731564,
-      "listened_at_utc": "2026-09-06T21:52:44Z",
-      "artist": "מוקי",
-      "track": "האדמה בוכה",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "e4229620-cc59-4162-b8ae-d1bafb77b427",
-        "release_mbid": "0a56cafe-65fb-4ac3-bff2-d7d14fbd5490",
-        "release_group_mbid": "ef0d7945-7bda-40f3-bdd2-f74762c20f20"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788731343,
-      "listened_at_utc": "2026-09-06T21:49:03Z",
-      "artist": "מוקי",
-      "track": "באתי ממך",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "a5e21a4e-b5b5-4bdc-9498-ab9a63a69e4b",
-        "release_mbid": "f3bfc2cc-2f26-4feb-84c9-02074a4e5ffc",
-        "release_group_mbid": "057e091c-be9e-32fd-8b31-692d2d623a32"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788731147,
-      "listened_at_utc": "2026-09-06T21:45:47Z",
-      "artist": "מוקי",
-      "track": "לא רואה ממטר",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "ca1fe045-f51d-4ca6-8cb8-18bf77b4862f",
-        "release_mbid": "0a56cafe-65fb-4ac3-bff2-d7d14fbd5490",
-        "release_group_mbid": "ef0d7945-7bda-40f3-bdd2-f74762c20f20"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788730944,
-      "listened_at_utc": "2026-09-06T21:42:24Z",
-      "artist": "מוקי",
-      "track": "מדברים על שלום",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "97a3f1b0-fe40-46e8-9441-b24d46753d5a",
-        "release_mbid": "0a56cafe-65fb-4ac3-bff2-d7d14fbd5490",
-        "release_group_mbid": "ef0d7945-7bda-40f3-bdd2-f74762c20f20"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788730769,
-      "listened_at_utc": "2026-09-06T21:39:29Z",
-      "artist": "מוקי",
-      "track": "מי אמר אני?",
-      "album": "Shema Israel (Album)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6d6b22bc-042c-4d14-b832-359b280d2160"
-        ],
-        "recording_mbid": "25fb286f-2434-404c-ad0b-77ede5a9d780",
-        "release_mbid": "f3bfc2cc-2f26-4feb-84c9-02074a4e5ffc",
-        "release_group_mbid": "057e091c-be9e-32fd-8b31-692d2d623a32"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788730611,
-      "listened_at_utc": "2026-09-06T21:36:51Z",
-      "artist": "טונה",
-      "track": "שובו של מרדכי",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "efb391b6-85a5-45d8-a11a-980aeefeb1ce",
-          "01a0e070-c304-49ff-b1c6-62ba3d11e592"
-        ],
-        "recording_mbid": "4b4caac8-b65d-4fe5-8035-23bb3a542a76",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788730449,
-      "listened_at_utc": "2026-09-06T21:34:09Z",
-      "artist": "טונה",
-      "track": "כל הכוכבים",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "83e76432-8835-4d62-b0b9-121e2cee01be",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788730023,
-      "listened_at_utc": "2026-09-06T21:27:03Z",
-      "artist": "רביד פלוטניק",
-      "track": "יש לך אותי",
-      "album": "הדרך לשביל הזהב",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274",
-          "f7b24bb3-d97c-421f-8a50-6b2dd23deecf"
-        ],
-        "recording_mbid": "8bf09281-f25e-4dc7-a377-8e0450f4867a",
-        "release_mbid": "585a6d72-773d-4169-9549-8bbf60e79519",
-        "release_group_mbid": "21a7cbe6-6682-4b47-b9a0-27a49106725b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788729756,
-      "listened_at_utc": "2026-09-06T21:22:36Z",
-      "artist": "רביד פלוטניק",
-      "track": "תהום",
-      "album": "הדרך לשביל הזהב",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "902530b5-0d5c-4e3e-a43c-ee8050a83bca",
-        "release_mbid": "585a6d72-773d-4169-9549-8bbf60e79519",
-        "release_group_mbid": "21a7cbe6-6682-4b47-b9a0-27a49106725b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788729692,
-      "listened_at_utc": "2026-09-06T21:21:32Z",
-      "artist": "רביד פלוטניק",
-      "track": "לא הצלחתי לישון הלילה",
-      "album": "הדרך לשביל הזהב",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b36eec32-2091-4821-933b-c97ec62c2c22"
-        ],
-        "recording_mbid": "6eeeb839-04f9-4e95-8a0b-2bace48040a1",
-        "release_mbid": "585a6d72-773d-4169-9549-8bbf60e79519",
-        "release_group_mbid": "21a7cbe6-6682-4b47-b9a0-27a49106725b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788722507,
-      "listened_at_utc": "2026-09-06T19:21:47Z",
-      "artist": "רביד פלוטניק",
-      "track": "עת הלבנה",
-      "album": "הדרך לשביל הזהב",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274",
-          "a05e54ea-5160-4bb4-b489-5107a1ded670"
-        ],
-        "recording_mbid": "89d6c421-7af5-4572-bcd9-cc4072a72695",
-        "release_mbid": "585a6d72-773d-4169-9549-8bbf60e79519",
-        "release_group_mbid": "21a7cbe6-6682-4b47-b9a0-27a49106725b"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
