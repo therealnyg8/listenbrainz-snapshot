@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-07T23:01:31Z",
+  "generated_at_utc": "2026-12-08T21:27:25Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-08T23:01:31Z",
-    "through_utc": "2026-12-07T23:01:31Z",
+    "from_utc": "2026-09-09T21:27:25Z",
+    "through_utc": "2026-12-08T21:27:25Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3729,
-    "deduplicated_listen_count": 2018,
-    "duplicates_removed": 1711,
-    "oldest_listen_utc": "2026-09-09T00:04:02Z",
-    "newest_listen_utc": "2026-12-07T00:21:20Z"
+    "raw_listen_count": 3762,
+    "deduplicated_listen_count": 2033,
+    "duplicates_removed": 1729,
+    "oldest_listen_utc": "2026-09-10T12:36:43Z",
+    "newest_listen_utc": "2026-12-08T21:16:23Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,26 +28,18 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 194,
-      "unique_artists": 61,
-      "unique_albums": 63,
+      "listen_count": 189,
+      "unique_artists": 49,
+      "unique_albums": 51,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 33
+          "listen_count": 45
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
           "listen_count": 16
-        },
-        {
-          "artist": "Haggai Cohen-Milo",
-          "listen_count": 13
-        },
-        {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "listen_count": 12
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -62,16 +54,24 @@
           "listen_count": 11
         },
         {
+          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
+          "listen_count": 10
+        },
+        {
           "artist": "Oscar Peterson",
           "listen_count": 9
+        },
+        {
+          "artist": "Shalosh",
+          "listen_count": 8
         },
         {
           "artist": "Marcin Wasilewski Trio",
           "listen_count": 7
         },
         {
-          "artist": "Nitai Hershkovits",
-          "listen_count": 7
+          "artist": "Thelonious Monk Septet",
+          "listen_count": 6
         },
         {
           "artist": "Anouar Brahem",
@@ -80,6 +80,10 @@
         {
           "artist": "Sunao Wada Quintet + 1",
           "listen_count": 5
+        },
+        {
+          "artist": "中村照夫",
+          "listen_count": 4
         },
         {
           "artist": "Takeshi Inomata",
@@ -98,15 +102,7 @@
           "listen_count": 2
         },
         {
-          "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
-          "listen_count": 1
-        },
-        {
           "artist": "Alina Bzhezhinska & HipHarpCollective",
-          "listen_count": 1
-        },
-        {
-          "artist": "Amir Bresler",
           "listen_count": 1
         },
         {
@@ -154,19 +150,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Cornelius Claudio Kreusch",
-          "listen_count": 1
-        },
-        {
-          "artist": "David Enhco",
-          "listen_count": 1
-        },
-        {
           "artist": "Dino Saluzzi",
-          "listen_count": 1
-        },
-        {
-          "artist": "Erik von Spreckelsen / Marek Konarski",
           "listen_count": 1
         },
         {
@@ -175,10 +159,6 @@
         },
         {
           "artist": "Gary Burton Quartet",
-          "listen_count": 1
-        },
-        {
-          "artist": "Haggai Cohen-Milo, Ziv Ravitz & Jeremy Hababou",
           "listen_count": 1
         },
         {
@@ -206,10 +186,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Laurent Coulondre",
-          "listen_count": 1
-        },
-        {
           "artist": "Lisa Hilton",
           "listen_count": 1
         },
@@ -219,18 +195,6 @@
         },
         {
           "artist": "Mari Nakamoto",
-          "listen_count": 1
-        },
-        {
-          "artist": "María Grand",
-          "listen_count": 1
-        },
-        {
-          "artist": "Masako Ohta, Matthias Lindermayr",
-          "listen_count": 1
-        },
-        {
-          "artist": "Matthias Lindermayr",
           "listen_count": 1
         },
         {
@@ -246,15 +210,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Peter Somuah",
-          "listen_count": 1
-        },
-        {
           "artist": "Studio Rio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Sultan Stevenson",
           "listen_count": 1
         },
         {
@@ -270,10 +226,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Tuomo & Markus/Verneri Pohjola",
-          "listen_count": 1
-        },
-        {
           "artist": "Wes Montgomery",
           "listen_count": 1
         }
@@ -282,23 +234,9 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 33,
+          "listen_count": 45,
           "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-07T00:21:20Z"
-        },
-        {
-          "artist": "Haggai Cohen-Milo",
-          "album": "Penguin",
-          "listen_count": 13,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-01T20:52:01Z"
-        },
-        {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "album": "Life & Fire",
-          "listen_count": 12,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-02T02:26:28Z"
+          "last_listened_at_utc": "2026-12-08T01:56:16Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -322,6 +260,13 @@
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
+          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
+          "album": "Life & Fire",
+          "listen_count": 10,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-12-02T02:26:28Z"
+        },
+        {
           "artist": "Tsuyoshi Yamamoto Trio",
           "album": "Falling in Love with Love",
           "listen_count": 10,
@@ -336,6 +281,13 @@
           "last_listened_at_utc": "2026-12-06T18:22:43Z"
         },
         {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-12-08T21:16:23Z"
+        },
+        {
           "artist": "Marcin Wasilewski Trio",
           "album": "En attendant",
           "listen_count": 7,
@@ -343,11 +295,11 @@
           "last_listened_at_utc": "2026-12-05T18:56:31Z"
         },
         {
-          "artist": "Nitai Hershkovits",
-          "album": "I Asked You a Question",
-          "listen_count": 7,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-01T21:16:05Z"
+          "artist": "Thelonious Monk Septet",
+          "album": "Monk's Music",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-08T02:33:33Z"
         },
         {
           "artist": "Anouar Brahem",
@@ -369,6 +321,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-06T23:04:14Z"
+        },
+        {
+          "artist": "中村照夫",
+          "album": "Unicorn",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-08T18:42:16Z"
         },
         {
           "artist": "Takeshi Inomata",
@@ -399,25 +358,11 @@
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
-          "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
-          "album": "Surprise !",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:54:45Z"
-        },
-        {
           "artist": "Alina Bzhezhinska & HipHarpCollective",
           "album": "Reflections",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-02T00:05:10Z"
-        },
-        {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:47:50Z"
         },
         {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
@@ -497,32 +442,11 @@
           "last_listened_at_utc": "2026-12-06T23:43:05Z"
         },
         {
-          "artist": "Cornelius Claudio Kreusch",
-          "album": "1994",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:59:45Z"
-        },
-        {
-          "artist": "David Enhco",
-          "album": "Horizons (feat. Roberto Negro, Florent Nisse & Gautier Garrigue)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:37:38Z"
-        },
-        {
           "artist": "Dino Saluzzi",
           "album": "Cité De La Musique",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-05T19:03:21Z"
-        },
-        {
-          "artist": "Erik von Spreckelsen / Marek Konarski",
-          "album": "Friendship",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:06:46Z"
         },
         {
           "artist": "Etta Cameron / Nikolaj Hess",
@@ -537,13 +461,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-07T00:09:58Z"
-        },
-        {
-          "artist": "Haggai Cohen-Milo, Ziv Ravitz & Jeremy Hababou",
-          "album": "Run Away",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:11:30Z"
         },
         {
           "artist": "Hank Jones / The Great Jazz Trio",
@@ -588,13 +505,6 @@
           "last_listened_at_utc": "2026-12-06T21:58:23Z"
         },
         {
-          "artist": "Laurent Coulondre",
-          "album": "Meva Festa",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:28:04Z"
-        },
-        {
           "artist": "Lisa Hilton",
           "album": "Naturally",
           "listen_count": 1,
@@ -614,27 +524,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:44:17Z"
-        },
-        {
-          "artist": "María Grand",
-          "album": "Both Sides",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:03:16Z"
-        },
-        {
-          "artist": "Masako Ohta, Matthias Lindermayr",
-          "album": "MMMMH",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:52:20Z"
-        },
-        {
-          "artist": "Matthias Lindermayr",
-          "album": "New Born",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:18:04Z"
         },
         {
           "artist": "Mengamo Trio",
@@ -658,25 +547,11 @@
           "last_listened_at_utc": "2026-12-02T02:37:38Z"
         },
         {
-          "artist": "Peter Somuah",
-          "album": "Outer Space",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:22:26Z"
-        },
-        {
           "artist": "Studio Rio",
           "album": "Studio Rio Presents: The Brazil Connection (Studio Rio Version)",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T22:03:29Z"
-        },
-        {
-          "artist": "Sultan Stevenson",
-          "album": "Faithful One",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
           "artist": "Thomas Dutronc",
@@ -707,13 +582,6 @@
           "last_listened_at_utc": "2026-12-06T23:54:38Z"
         },
         {
-          "artist": "Tuomo & Markus/Verneri Pohjola",
-          "album": "Music for Roads",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:40:09Z"
-        },
-        {
           "artist": "Wes Montgomery",
           "album": "Tequila (Expanded Edition)",
           "listen_count": 1,
@@ -723,7 +591,7 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 619,
+      "listen_count": 633,
       "unique_artists": 118,
       "unique_albums": 128,
       "listens_without_album": 0,
@@ -733,12 +601,12 @@
           "listen_count": 64
         },
         {
-          "artist": "Rejoicer",
-          "listen_count": 47
+          "artist": "Duo Brothers",
+          "listen_count": 58
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 46
+          "artist": "Rejoicer",
+          "listen_count": 47
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -781,10 +649,6 @@
           "listen_count": 14
         },
         {
-          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
-          "listen_count": 12
-        },
-        {
           "artist": "Michael Bublé",
           "listen_count": 11
         },
@@ -813,6 +677,14 @@
           "listen_count": 8
         },
         {
+          "artist": "Shalosh",
+          "listen_count": 8
+        },
+        {
+          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
+          "listen_count": 8
+        },
+        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -829,12 +701,12 @@
           "listen_count": 7
         },
         {
-          "artist": "Mikiko Sato",
+          "artist": "Nitai Hershkovits",
           "listen_count": 7
         },
         {
-          "artist": "Nitai Hershkovits",
-          "listen_count": 7
+          "artist": "Thelonious Monk Septet",
+          "listen_count": 6
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -845,15 +717,15 @@
           "listen_count": 4
         },
         {
+          "artist": "中村照夫",
+          "listen_count": 4
+        },
+        {
           "artist": "Diana Krall",
           "listen_count": 3
         },
         {
           "artist": "Joshua Redman",
-          "listen_count": 3
-        },
-        {
-          "artist": "Kimiko Kasai & Kosuke Mine Quartet",
           "listen_count": 3
         },
         {
@@ -878,10 +750,6 @@
         },
         {
           "artist": "Jimi Prasad Orchestra",
-          "listen_count": 2
-        },
-        {
-          "artist": "Julian Lage",
           "listen_count": 2
         },
         {
@@ -1203,18 +1071,18 @@
       ],
       "albums": [
         {
+          "artist": "Duo Brothers",
+          "album": "Duo Brothers",
+          "listen_count": 58,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-12-08T01:56:16Z"
+        },
+        {
           "artist": "Amir Bresler",
           "album": "See What Happens",
           "listen_count": 46,
           "unique_tracks": 23,
           "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
-          "artist": "Duo Brothers",
-          "album": "Duo Brothers",
-          "listen_count": 46,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-07T00:21:20Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -1308,13 +1176,6 @@
           "last_listened_at_utc": "2026-11-16T00:04:20Z"
         },
         {
-          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
-          "album": "Getz/Gilberto",
-          "listen_count": 12,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-11T00:47:35Z"
-        },
-        {
           "artist": "Michael Bublé",
           "album": "Christmas (Deluxe 10th Anniversary Edition)",
           "listen_count": 11,
@@ -1378,6 +1239,20 @@
           "last_listened_at_utc": "2026-11-12T20:36:30Z"
         },
         {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-12-08T21:16:23Z"
+        },
+        {
+          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
+          "album": "Getz/Gilberto",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-11-11T00:47:35Z"
+        },
+        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "album": "Elsewhere",
           "listen_count": 8,
@@ -1406,18 +1281,18 @@
           "last_listened_at_utc": "2026-12-05T18:56:31Z"
         },
         {
-          "artist": "Mikiko Sato",
-          "album": "Mikiko's World",
-          "listen_count": 7,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-11-07T23:30:58Z"
-        },
-        {
           "artist": "Nitai Hershkovits",
           "album": "I Asked You a Question",
           "listen_count": 7,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-01T21:16:05Z"
+        },
+        {
+          "artist": "Thelonious Monk Septet",
+          "album": "Monk's Music",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-08T02:33:33Z"
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -1441,6 +1316,13 @@
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
         },
         {
+          "artist": "中村照夫",
+          "album": "Unicorn",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
           "artist": "Diana Krall",
           "album": "The Girl In The Other Room",
           "listen_count": 3,
@@ -1453,13 +1335,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-11-22T13:55:09Z"
-        },
-        {
-          "artist": "Kimiko Kasai & Kosuke Mine Quartet",
-          "album": "Yellow Carcass in the Blue Sky",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-07T23:45:36Z"
         },
         {
           "artist": "Nahokimama",
@@ -1523,13 +1398,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-22T14:07:34Z"
-        },
-        {
-          "artist": "Julian Lage",
-          "album": "Scenes From Above",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-08T01:40:51Z"
         },
         {
           "artist": "Peter Somuah",
@@ -2101,14 +1969,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2018,
-      "unique_artists": 325,
+      "listen_count": 2033,
+      "unique_artists": 326,
       "unique_albums": 374,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "טונה",
-          "listen_count": 101
+          "listen_count": 89
         },
         {
           "artist": "Bob Dylan",
@@ -2119,16 +1987,16 @@
           "listen_count": 64
         },
         {
+          "artist": "Duo Brothers",
+          "listen_count": 58
+        },
+        {
           "artist": "Anouar Brahem",
           "listen_count": 51
         },
         {
           "artist": "Rejoicer",
           "listen_count": 47
-        },
-        {
-          "artist": "Duo Brothers",
-          "listen_count": 46
         },
         {
           "artist": "Haruomi Hosono",
@@ -2203,16 +2071,16 @@
           "listen_count": 20
         },
         {
-          "artist": "רביד פלוטניק",
-          "listen_count": 20
-        },
-        {
           "artist": "Fontaines D.C.",
           "listen_count": 19
         },
         {
           "artist": "Michael Kiwanuka",
           "listen_count": 18
+        },
+        {
+          "artist": "רביד פלוטניק",
+          "listen_count": 17
         },
         {
           "artist": "Buttering Trio",
@@ -2343,6 +2211,10 @@
           "listen_count": 10
         },
         {
+          "artist": "Thelonious Monk Septet",
+          "listen_count": 10
+        },
+        {
           "artist": "Ballaké Sissoko & Vincent Segal",
           "listen_count": 9
         },
@@ -2380,6 +2252,10 @@
         },
         {
           "artist": "Kenny Burrell",
+          "listen_count": 8
+        },
+        {
+          "artist": "Shalosh",
           "listen_count": 8
         },
         {
@@ -2471,6 +2347,10 @@
           "listen_count": 6
         },
         {
+          "artist": "中村照夫",
+          "listen_count": 6
+        },
+        {
           "artist": "Anouar Brahem, Dave Holland, Jack DeJohnette, Django Bates",
           "listen_count": 5
         },
@@ -2544,10 +2424,6 @@
         },
         {
           "artist": "Taeko Onuki",
-          "listen_count": 4
-        },
-        {
-          "artist": "Thelonious Monk Septet",
           "listen_count": 4
         },
         {
@@ -2764,10 +2640,6 @@
         },
         {
           "artist": "ハリー細野 & Tin Pan Alley",
-          "listen_count": 2
-        },
-        {
-          "artist": "中村照夫",
           "listen_count": 2
         },
         {
@@ -3409,6 +3281,13 @@
       ],
       "albums": [
         {
+          "artist": "Duo Brothers",
+          "album": "Duo Brothers",
+          "listen_count": 58,
+          "unique_tracks": 13,
+          "last_listened_at_utc": "2026-12-08T01:56:16Z"
+        },
+        {
           "artist": "Anouar Brahem",
           "album": "The Astounding Eyes Of Rita",
           "listen_count": 51,
@@ -3421,13 +3300,6 @@
           "listen_count": 46,
           "unique_tracks": 23,
           "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
-          "artist": "Duo Brothers",
-          "album": "Duo Brothers",
-          "listen_count": 46,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-07T00:21:20Z"
         },
         {
           "artist": "Morphine",
@@ -3738,13 +3610,6 @@
           "last_listened_at_utc": "2026-09-29T19:43:36Z"
         },
         {
-          "artist": "טונה",
-          "album": "קיסריה אנפלאגד 2022",
-          "listen_count": 12,
-          "unique_tracks": 12,
-          "last_listened_at_utc": "2026-10-19T23:05:51Z"
-        },
-        {
           "artist": "שב״ק ס׳",
           "album": "שבק ס",
           "listen_count": 12,
@@ -3878,6 +3743,13 @@
           "last_listened_at_utc": "2026-10-22T13:26:52Z"
         },
         {
+          "artist": "Thelonious Monk Septet",
+          "album": "Monk's Music",
+          "listen_count": 10,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-08T02:33:33Z"
+        },
+        {
           "artist": "Tsuyoshi Yamamoto Trio",
           "album": "Falling in Love with Love",
           "listen_count": 10,
@@ -3934,13 +3806,6 @@
           "last_listened_at_utc": "2026-10-10T19:10:57Z"
         },
         {
-          "artist": "טונה",
-          "album": "רובים ותלתלים",
-          "listen_count": 9,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-09-13T15:27:19Z"
-        },
-        {
           "artist": "רביד פלוטניק",
           "album": "הדרך לשביל הזהב",
           "listen_count": 9,
@@ -3990,6 +3855,13 @@
           "last_listened_at_utc": "2026-11-04T14:30:27Z"
         },
         {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-12-08T21:16:23Z"
+        },
+        {
           "artist": "Songs: Ohia",
           "album": "The Magnolia Electric Co.",
           "listen_count": 8,
@@ -4002,6 +3874,13 @@
           "listen_count": 8,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-11-21T18:12:17Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "רובים ותלתלים",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-09-13T15:27:19Z"
         },
         {
           "artist": "רביד פלוטניק",
@@ -4172,6 +4051,13 @@
           "last_listened_at_utc": "2026-10-22T21:08:20Z"
         },
         {
+          "artist": "中村照夫",
+          "album": "Unicorn",
+          "listen_count": 6,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
           "artist": "Anouar Brahem, Dave Holland, Jack DeJohnette, Django Bates",
           "album": "Blue Maqams",
           "listen_count": 5,
@@ -4310,13 +4196,6 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-10-31T16:09:54Z"
-        },
-        {
-          "artist": "Thelonious Monk Septet",
-          "album": "Monk's Music",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-11-05T18:23:13Z"
         },
         {
           "artist": "Tinashe",
@@ -4534,13 +4413,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-09-22T12:44:22Z"
-        },
-        {
-          "artist": "רביד פלוטניק",
-          "album": "תוך כדי תנועה",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-09T12:45:02Z"
         },
         {
           "artist": "Amir Bresler",
@@ -4772,13 +4644,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-09-19T19:50:03Z"
-        },
-        {
-          "artist": "中村照夫",
-          "album": "Unicorn",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-10-21T22:14:32Z"
         },
         {
           "artist": "Ahmad Jamal",
@@ -5999,6 +5864,13 @@
           "last_listened_at_utc": "2026-09-13T19:45:57Z"
         },
         {
+          "artist": "טונה",
+          "album": "קיסריה אנפלאגד 2022",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-10-19T23:05:51Z"
+        },
+        {
           "artist": "נצ׳י נצ׳",
           "album": "בור ועם הארץ",
           "listen_count": 1,
@@ -6030,6 +5902,564 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1796764583,
+      "listened_at_utc": "2026-12-08T21:16:23Z",
+      "artist": "Shalosh",
+      "track": "Lullabye",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "0b683e50-3714-40af-9cd9-38e270637656",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796764361,
+      "listened_at_utc": "2026-12-08T21:12:41Z",
+      "artist": "Shalosh",
+      "track": "Tune for Mr. Ahmad Jamal",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "ce2652fc-2bca-4c89-bb98-cbbc95e6c81a",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796764014,
+      "listened_at_utc": "2026-12-08T21:06:54Z",
+      "artist": "Shalosh",
+      "track": "Sinan and His Never Ending War Against the Bureaucracy Robots",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "f0416275-fc5c-44cd-b3c3-bac3ae8a5e02",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796762990,
+      "listened_at_utc": "2026-12-08T20:49:50Z",
+      "artist": "Shalosh",
+      "track": "The Impossible Love Story of Jackie and Hanan",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "fd2aadfb-10d7-462f-99f1-3cddb093fa95",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796762647,
+      "listened_at_utc": "2026-12-08T20:44:07Z",
+      "artist": "Shalosh",
+      "track": "You'll Never Walk Alone",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "3129e923-7a27-4db1-8eb9-e21d398ca898",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796762149,
+      "listened_at_utc": "2026-12-08T20:35:49Z",
+      "artist": "Shalosh",
+      "track": "Meditation",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "9b96eb2d-4343-49b1-905c-2dd770426785",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796757687,
+      "listened_at_utc": "2026-12-08T19:21:27Z",
+      "artist": "Shalosh",
+      "track": "Children of the 90's",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "39902efb-d96a-4eff-abe0-71b1e09d6bed",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796757213,
+      "listened_at_utc": "2026-12-08T19:13:33Z",
+      "artist": "Shalosh",
+      "track": "After the War",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "84622b61-d92c-42b5-b563-87a223bba26d",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796755336,
+      "listened_at_utc": "2026-12-08T18:42:16Z",
+      "artist": "中村照夫",
+      "track": "Umma Be Me",
+      "album": "Unicorn",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05d7c76c-1762-40cf-8413-7cb492c21d38"
+        ],
+        "recording_mbid": "7cf30996-df21-463f-b170-aa2a4990a3fe",
+        "release_mbid": "a5453f9f-1d33-407f-9bf7-5478bc893a60",
+        "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796754993,
+      "listened_at_utc": "2026-12-08T18:36:33Z",
+      "artist": "中村照夫",
+      "track": "Some Other Blues",
+      "album": "Unicorn",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05d7c76c-1762-40cf-8413-7cb492c21d38"
+        ],
+        "recording_mbid": "7f80d352-2c3b-478e-9732-a72e34bf2421",
+        "release_mbid": "a5453f9f-1d33-407f-9bf7-5478bc893a60",
+        "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796754537,
+      "listened_at_utc": "2026-12-08T18:28:57Z",
+      "artist": "中村照夫",
+      "track": "Understanding",
+      "album": "Unicorn",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05d7c76c-1762-40cf-8413-7cb492c21d38"
+        ],
+        "recording_mbid": "69afc18f-9aa9-492c-a124-7c670957dfba",
+        "release_mbid": "a5453f9f-1d33-407f-9bf7-5478bc893a60",
+        "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796754222,
+      "listened_at_utc": "2026-12-08T18:23:42Z",
+      "artist": "中村照夫",
+      "track": "Unicorn Lady",
+      "album": "Unicorn",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05d7c76c-1762-40cf-8413-7cb492c21d38"
+        ],
+        "recording_mbid": "279f8f47-fadf-45d1-a141-30a2a4bb2ca8",
+        "release_mbid": "a5453f9f-1d33-407f-9bf7-5478bc893a60",
+        "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796697213,
+      "listened_at_utc": "2026-12-08T02:33:33Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Crepescule with Nellie",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "release_mbid": "9cbc244a-7404-41c6-a254-7f449824c84b",
+        "recording_mbid": "5910f1c4-fad9-4705-8d1c-e207846ef2f9",
+        "release_group_mbid": "c3157114-a736-3e8a-9bc6-af28e5a7375e"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796696566,
+      "listened_at_utc": "2026-12-08T02:22:46Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Epistrophy",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "recording_mbid": "25e14c8f-1b7d-4881-8bbb-812485f0da54",
+        "release_mbid": "86dad246-dc8f-4f91-a50e-7c6151865ded",
+        "release_group_mbid": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796696258,
+      "listened_at_utc": "2026-12-08T02:17:38Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Off Minor (take 5)",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "recording_mbid": "7400af67-33ee-4f4a-8afd-2e80c08d2a37",
+        "release_mbid": "4b83e116-e53d-47cc-a217-4a447856b4f5",
+        "release_group_mbid": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796695934,
+      "listened_at_utc": "2026-12-08T02:12:14Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Ruby, My Dear",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "recording_mbid": "e5ac79f4-3215-48d2-9296-ec92757ab718",
+        "release_mbid": "4b83e116-e53d-47cc-a217-4a447856b4f5",
+        "release_group_mbid": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796695254,
+      "listened_at_utc": "2026-12-08T02:00:54Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Well, You Needn't",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "recording_mbid": "29563239-f0f1-41d8-84c6-f94c75c89d3a",
+        "release_mbid": "86dad246-dc8f-4f91-a50e-7c6151865ded",
+        "release_group_mbid": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796695202,
+      "listened_at_utc": "2026-12-08T02:00:02Z",
+      "artist": "Thelonious Monk Septet",
+      "track": "Abide with Me",
+      "album": "Monk's Music",
+      "musicbrainz": {
+        "artist_mbids": [
+          "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8"
+        ],
+        "recording_mbid": "30e0f76e-b0e3-45c3-8c19-3963e5b19e2f",
+        "release_mbid": "86dad246-dc8f-4f91-a50e-7c6151865ded",
+        "release_group_mbid": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796694976,
+      "listened_at_utc": "2026-12-08T01:56:16Z",
+      "artist": "Duo Brothers",
+      "track": "For Maya",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "c441f272-dba3-4312-87f5-e17c1e3e3228",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796694760,
+      "listened_at_utc": "2026-12-08T01:52:40Z",
+      "artist": "Duo Brothers",
+      "track": "Hipi Hop",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "95f8f20e-1129-4a98-8e36-89bda0cefaec",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796694501,
+      "listened_at_utc": "2026-12-08T01:48:21Z",
+      "artist": "Duo Brothers",
+      "track": "Electric Forest",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "9dda3c81-c7ae-4240-98da-d80b2c1761c3",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796694231,
+      "listened_at_utc": "2026-12-08T01:43:51Z",
+      "artist": "Duo Brothers",
+      "track": "Lonely Ships",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "0d380cd0-a858-4c45-ada1-2ac51a10ee32",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796694027,
+      "listened_at_utc": "2026-12-08T01:40:27Z",
+      "artist": "Duo Brothers",
+      "track": "Ehud Major",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "31a5751c-71e2-49ae-98b6-c20d2803bc83",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796693725,
+      "listened_at_utc": "2026-12-08T01:35:25Z",
+      "artist": "Duo Brothers",
+      "track": "Duo Brothers",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "47dd5276-a663-43f5-985a-16538ac6b326",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796693491,
+      "listened_at_utc": "2026-12-08T01:31:31Z",
+      "artist": "Duo Brothers",
+      "track": "Has No Name",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "67d47296-34fe-4b50-9fda-bba9d16ae8e1",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796693285,
+      "listened_at_utc": "2026-12-08T01:28:05Z",
+      "artist": "Duo Brothers",
+      "track": "Epic Start",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "ed667ac4-29a4-4b18-b015-faec805a04a6",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796693059,
+      "listened_at_utc": "2026-12-08T01:24:19Z",
+      "artist": "Duo Brothers",
+      "track": "Hishrey",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "4e7a7a3c-6526-4afe-b3db-4a64fefcbc41",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796692820,
+      "listened_at_utc": "2026-12-08T01:20:20Z",
+      "artist": "Duo Brothers",
+      "track": "Explore the World",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "f8e2f268-5b55-4e36-8bf1-7a54cfd52a2b",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796692540,
+      "listened_at_utc": "2026-12-08T01:15:40Z",
+      "artist": "Duo Brothers",
+      "track": "Planet FAE",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "03e25286-a32a-4d99-96e8-26e73914e35e",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796692299,
+      "listened_at_utc": "2026-12-08T01:11:39Z",
+      "artist": "Duo Brothers",
+      "track": "One Note",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "c3cefd0c-48bb-4d52-a894-5c3ed9bcbd39",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1796602880,
       "listened_at_utc": "2026-12-07T00:21:20Z",
@@ -42965,213 +43395,6 @@
       "track": "הייפ",
       "album": "ימים ארוכים",
       "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788957902,
-      "listened_at_utc": "2026-09-09T12:45:02Z",
-      "artist": "רביד פלוטניק",
-      "track": "קוקוריקו (אל תדליקו אותי)",
-      "album": "תוך כדי תנועה",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "41caeba0-ae0e-488a-8a67-ba4bf2f13d53",
-        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
-        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788957689,
-      "listened_at_utc": "2026-09-09T12:41:29Z",
-      "artist": "רביד פלוטניק",
-      "track": "קורבן",
-      "album": "תוך כדי תנועה",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788957485,
-      "listened_at_utc": "2026-09-09T12:38:05Z",
-      "artist": "רביד פלוטניק",
-      "track": "גולם",
-      "album": "תוך כדי תנועה",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "ad147b8f-aaae-4205-a6fa-80c1f925571d",
-        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
-        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788957207,
-      "listened_at_utc": "2026-09-09T12:33:27Z",
-      "artist": "טונה",
-      "track": "ממי את יודעת איך",
-      "album": "רובים ותלתלים",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788915161,
-      "listened_at_utc": "2026-09-09T00:52:41Z",
-      "artist": "טונה",
-      "track": "שימי (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788914850,
-      "listened_at_utc": "2026-09-09T00:47:30Z",
-      "artist": "טונה",
-      "track": "אפטרפארק (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "82a5c533-91a4-472d-a269-69f9e006ed98",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788914564,
-      "listened_at_utc": "2026-09-09T00:42:44Z",
-      "artist": "טונה",
-      "track": "אחד לסבתא (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788914281,
-      "listened_at_utc": "2026-09-09T00:38:01Z",
-      "artist": "טונה",
-      "track": "סהרה (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788913995,
-      "listened_at_utc": "2026-09-09T00:33:15Z",
-      "artist": "טונה",
-      "track": "אחרי האהבה (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788913629,
-      "listened_at_utc": "2026-09-09T00:27:09Z",
-      "artist": "טונה",
-      "track": "גם זה יעבור (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "d5cc6fb1-d833-44d9-b1b6-6257de219460",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788913326,
-      "listened_at_utc": "2026-09-09T00:22:06Z",
-      "artist": "טונה",
-      "track": "מרפקים (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "749e8005-b1e4-4dc6-9be5-aa26c24c60c7",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788913071,
-      "listened_at_utc": "2026-09-09T00:17:51Z",
-      "artist": "טונה",
-      "track": "אורות גבוהים (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788912851,
-      "listened_at_utc": "2026-09-09T00:14:11Z",
-      "artist": "טונה",
-      "track": "בון וויאג' (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788912549,
-      "listened_at_utc": "2026-09-09T00:09:09Z",
-      "artist": "טונה",
-      "track": "דברים הולכים להשתנות (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1788912242,
-      "listened_at_utc": "2026-09-09T00:04:02Z",
-      "artist": "טונה",
-      "track": "סחרחורת (קיסריה אנפלאגד)",
-      "album": "קיסריה אנפלאגד 2022",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "16f43463-6a06-47ca-a40d-b7e837efe79f",
-        "release_mbid": "47d7e47c-167f-4ef9-98c5-dae827e00c50",
-        "release_group_mbid": "d601b439-3879-4d53-8a65-df9c8f7ca94b"
-      },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
       ]
