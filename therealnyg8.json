@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-08T21:27:25Z",
+  "generated_at_utc": "2026-12-10T00:12:27Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-09T21:27:25Z",
-    "through_utc": "2026-12-08T21:27:25Z",
+    "from_utc": "2026-09-11T00:12:27Z",
+    "through_utc": "2026-12-10T00:12:27Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3762,
-    "deduplicated_listen_count": 2033,
-    "duplicates_removed": 1729,
-    "oldest_listen_utc": "2026-09-10T12:36:43Z",
-    "newest_listen_utc": "2026-12-08T21:16:23Z"
+    "raw_listen_count": 3782,
+    "deduplicated_listen_count": 2041,
+    "duplicates_removed": 1741,
+    "oldest_listen_utc": "2026-09-11T12:43:33Z",
+    "newest_listen_utc": "2026-12-09T22:02:56Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,22 +28,18 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 189,
-      "unique_artists": 49,
-      "unique_albums": 51,
+      "listen_count": 162,
+      "unique_artists": 43,
+      "unique_albums": 45,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 45
+          "listen_count": 32
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
           "listen_count": 16
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 11
         },
         {
           "artist": "Michael Bublé",
@@ -54,8 +50,8 @@
           "listen_count": 11
         },
         {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "listen_count": 10
+          "artist": "Yaron Herman Trio",
+          "listen_count": 11
         },
         {
           "artist": "Oscar Peterson",
@@ -63,7 +59,7 @@
         },
         {
           "artist": "Shalosh",
-          "listen_count": 8
+          "listen_count": 9
         },
         {
           "artist": "Marcin Wasilewski Trio",
@@ -102,10 +98,6 @@
           "listen_count": 2
         },
         {
-          "artist": "Alina Bzhezhinska & HipHarpCollective",
-          "listen_count": 1
-        },
-        {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
           "listen_count": 1
         },
@@ -114,19 +106,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Avishai Cohen & Gothenburg Symphony Orchestra",
-          "listen_count": 1
-        },
-        {
-          "artist": "Benjamín Gísli Trio",
-          "listen_count": 1
-        },
-        {
           "artist": "Bertrand Renaudin",
-          "listen_count": 1
-        },
-        {
-          "artist": "Brothers Of My Uncle",
           "listen_count": 1
         },
         {
@@ -143,6 +123,10 @@
         },
         {
           "artist": "Carmen McRae",
+          "listen_count": 1
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
           "listen_count": 1
         },
         {
@@ -198,15 +182,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Mengamo Trio",
-          "listen_count": 1
-        },
-        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
-          "listen_count": 1
-        },
-        {
-          "artist": "Nils Kugelmann",
           "listen_count": 1
         },
         {
@@ -234,16 +210,9 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 45,
+          "listen_count": 32,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-12-08T01:56:16Z"
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "album": "Saved My Eyes From Tears",
-          "listen_count": 11,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
           "artist": "Michael Bublé",
@@ -260,11 +229,11 @@
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "album": "Life & Fire",
-          "listen_count": 10,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-02T02:26:28Z"
+          "artist": "Yaron Herman Trio",
+          "album": "Muse",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-09T22:02:56Z"
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -283,9 +252,9 @@
         {
           "artist": "Shalosh",
           "album": "Onwards and Upwards",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-12-08T21:16:23Z"
+          "listen_count": 9,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-12-09T20:57:35Z"
         },
         {
           "artist": "Marcin Wasilewski Trio",
@@ -358,13 +327,6 @@
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
-          "artist": "Alina Bzhezhinska & HipHarpCollective",
-          "album": "Reflections",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T00:05:10Z"
-        },
-        {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
           "album": "Live At Jamboree, Barcelona",
           "listen_count": 1,
@@ -379,32 +341,11 @@
           "last_listened_at_utc": "2026-12-06T23:27:49Z"
         },
         {
-          "artist": "Avishai Cohen & Gothenburg Symphony Orchestra",
-          "album": "Two Roses",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T02:40:26Z"
-        },
-        {
-          "artist": "Benjamín Gísli Trio",
-          "album": "Line Of Thought",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T02:32:32Z"
-        },
-        {
           "artist": "Bertrand Renaudin",
           "album": "Douö",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:53:53Z"
-        },
-        {
-          "artist": "Brothers Of My Uncle",
-          "album": "Saucy Experiments",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T00:02:59Z"
         },
         {
           "artist": "Bruce Katz Band",
@@ -433,6 +374,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:48:35Z"
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
+          "album": "\"M\"",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-09T21:05:43Z"
         },
         {
           "artist": "Clark Terry • Freddie Hubbard • Dizzy Gillespie plus Oscar Peterson",
@@ -526,25 +474,11 @@
           "last_listened_at_utc": "2026-12-06T21:44:17Z"
         },
         {
-          "artist": "Mengamo Trio",
-          "album": "Chat Bizarre",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T02:46:58Z"
-        },
-        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "album": "Free Syllables (Live)",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-07T00:03:30Z"
-        },
-        {
-          "artist": "Nils Kugelmann",
-          "album": "I Know Why",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-02T02:37:38Z"
         },
         {
           "artist": "Studio Rio",
@@ -591,9 +525,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 633,
-      "unique_artists": 118,
-      "unique_albums": 128,
+      "listen_count": 646,
+      "unique_artists": 120,
+      "unique_albums": 130,
       "listens_without_album": 0,
       "artists": [
         {
@@ -661,6 +595,10 @@
           "listen_count": 11
         },
         {
+          "artist": "Yaron Herman Trio",
+          "listen_count": 11
+        },
+        {
           "artist": "Alon Aboutboul",
           "listen_count": 10
         },
@@ -669,15 +607,15 @@
           "listen_count": 9
         },
         {
+          "artist": "Shalosh",
+          "listen_count": 9
+        },
+        {
           "artist": "Ahmad Jamal Trio",
           "listen_count": 8
         },
         {
           "artist": "Grace Jones",
-          "listen_count": 8
-        },
-        {
-          "artist": "Shalosh",
           "listen_count": 8
         },
         {
@@ -826,6 +764,10 @@
         },
         {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
+          "listen_count": 1
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
           "listen_count": 1
         },
         {
@@ -1197,6 +1139,13 @@
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
+          "artist": "Yaron Herman Trio",
+          "album": "Muse",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-09T22:02:56Z"
+        },
+        {
           "artist": "Alon Aboutboul",
           "album": "Footprints on Water",
           "listen_count": 10,
@@ -1225,6 +1174,13 @@
           "last_listened_at_utc": "2026-12-06T18:22:43Z"
         },
         {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 9,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-12-09T20:57:35Z"
+        },
+        {
           "artist": "Ahmad Jamal Trio",
           "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
           "listen_count": 8,
@@ -1237,13 +1193,6 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-12T20:36:30Z"
-        },
-        {
-          "artist": "Shalosh",
-          "album": "Onwards and Upwards",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-12-08T21:16:23Z"
         },
         {
           "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
@@ -1538,6 +1487,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-30T00:25:47Z"
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
+          "album": "\"M\"",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-09T21:05:43Z"
         },
         {
           "artist": "Clark Terry • Freddie Hubbard • Dizzy Gillespie plus Oscar Peterson",
@@ -1969,14 +1925,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2033,
-      "unique_artists": 326,
-      "unique_albums": 374,
+      "listen_count": 2041,
+      "unique_artists": 327,
+      "unique_albums": 375,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "טונה",
-          "listen_count": 89
+          "listen_count": 87
         },
         {
           "artist": "Bob Dylan",
@@ -2187,6 +2143,10 @@
           "listen_count": 11
         },
         {
+          "artist": "Yaron Herman Trio",
+          "listen_count": 11
+        },
+        {
           "artist": "Alon Aboutboul",
           "listen_count": 10
         },
@@ -2235,6 +2195,10 @@
           "listen_count": 9
         },
         {
+          "artist": "Shalosh",
+          "listen_count": 9
+        },
+        {
           "artist": "Arooj Aftab",
           "listen_count": 8
         },
@@ -2252,10 +2216,6 @@
         },
         {
           "artist": "Kenny Burrell",
-          "listen_count": 8
-        },
-        {
-          "artist": "Shalosh",
           "listen_count": 8
         },
         {
@@ -2523,10 +2483,6 @@
           "listen_count": 3
         },
         {
-          "artist": "כהן@מושון",
-          "listen_count": 3
-        },
-        {
           "artist": "מיכאל סוויסה וסלימפים",
           "listen_count": 3
         },
@@ -2720,6 +2676,10 @@
         },
         {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
+          "listen_count": 1
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
           "listen_count": 1
         },
         {
@@ -3318,7 +3278,7 @@
         {
           "artist": "טונה",
           "album": "מזרח פרוע",
-          "listen_count": 43,
+          "listen_count": 41,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-10-30T19:08:12Z"
         },
@@ -3680,6 +3640,13 @@
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
         },
         {
+          "artist": "Yaron Herman Trio",
+          "album": "Muse",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-09T22:02:56Z"
+        },
+        {
           "artist": "Alon Aboutboul",
           "album": "Footprints on Water",
           "listen_count": 10,
@@ -3799,6 +3766,13 @@
           "last_listened_at_utc": "2026-12-06T18:22:43Z"
         },
         {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 9,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-12-09T20:57:35Z"
+        },
+        {
           "artist": "Sonny Rollins",
           "album": "Way Out West",
           "listen_count": 9,
@@ -3853,13 +3827,6 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-04T14:30:27Z"
-        },
-        {
-          "artist": "Shalosh",
-          "album": "Onwards and Upwards",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-12-08T21:16:23Z"
         },
         {
           "artist": "Songs: Ohia",
@@ -4401,13 +4368,6 @@
           "last_listened_at_utc": "2026-10-09T12:33:53Z"
         },
         {
-          "artist": "כהן@מושון",
-          "album": "ימים ארוכים",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-10T12:42:39Z"
-        },
-        {
           "artist": "מיכאל סוויסה וסלימפים",
           "album": "עזים על עצים",
           "listen_count": 3,
@@ -4833,6 +4793,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-30T00:25:47Z"
+        },
+        {
+          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
+          "album": "\"M\"",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-09T21:05:43Z"
         },
         {
           "artist": "Christian McBride",
@@ -5903,6 +5870,243 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1796853776,
+      "listened_at_utc": "2026-12-09T22:02:56Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Rina Ballé",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "424561ae-b1d6-4a38-8ea4-c8777e159d93",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796853632,
+      "listened_at_utc": "2026-12-09T22:00:32Z",
+      "artist": "Yaron Herman Trio",
+      "track": "And the Rain",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "4d264a63-1b3d-4aaa-b087-e95c6466db23",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796853265,
+      "listened_at_utc": "2026-12-09T21:54:25Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Twins",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "7682b8c9-6145-429f-bc07-ab7f1b042ff7",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796852980,
+      "listened_at_utc": "2026-12-09T21:49:40Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Lu Yehi",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "9af9f642-a75f-443b-8f92-63bb434d9b11",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796852713,
+      "listened_at_utc": "2026-12-09T21:45:13Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Joya",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "cdbf0f3d-ddba-48c4-9529-0d356ced54a0",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796852327,
+      "listened_at_utc": "2026-12-09T21:38:47Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Isobel",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "9c28ab48-1353-4ea2-a01d-1ca7e6bb41af",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796851935,
+      "listened_at_utc": "2026-12-09T21:32:15Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Perpetua",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "eb5a73d9-24ce-4666-893e-65f8d214e729",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796851538,
+      "listened_at_utc": "2026-12-09T21:25:38Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Lamidbar",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "a1dc99d3-1df0-42bc-8f7d-74321720235d",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796851223,
+      "listened_at_utc": "2026-12-09T21:20:23Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Vertigo",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "c0b7a475-d42d-4d35-96d9-0519bc0fabe1",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796851032,
+      "listened_at_utc": "2026-12-09T21:17:12Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Con Alma",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "05ae1f14-3307-465e-a167-a2b77ae4913b",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796850831,
+      "listened_at_utc": "2026-12-09T21:13:51Z",
+      "artist": "Yaron Herman Trio",
+      "track": "Muse",
+      "album": "Muse",
+      "musicbrainz": {
+        "artist_mbids": [
+          "50bb373d-78c6-42a6-b40f-e5fb4b2c5535"
+        ],
+        "recording_mbid": "4d14fb48-7343-4829-9c02-7df64bccf9bc",
+        "release_mbid": "a14f9b49-979b-432b-9b3c-9e711f4c3710",
+        "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796850343,
+      "listened_at_utc": "2026-12-09T21:05:43Z",
+      "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
+      "track": "Jerry",
+      "album": "\"M\"",
+      "musicbrainz": {
+        "artist_mbids": [
+          "55f797aa-c01c-4ee1-b287-ec17fd6c7020",
+          "2ee76a87-c885-41a9-a63f-de8eaa793b3b",
+          "f89a5ac2-911a-4344-adc0-108f96aff529",
+          "06b9e113-10e9-4393-9418-56083ccdeb92"
+        ],
+        "recording_mbid": "0f4df884-0ca9-43d7-9c0e-4b2fe61e832f",
+        "release_mbid": "ed79e1a0-cbfe-4862-adb8-cbbdfc82b2fb",
+        "release_group_mbid": "9b9662b5-9fdd-4ce6-9674-da2dfd89b20e"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1796849855,
+      "listened_at_utc": "2026-12-09T20:57:35Z",
+      "artist": "Shalosh",
+      "track": "Onwards and Upwards",
+      "album": "Onwards and Upwards",
+      "musicbrainz": {
+        "artist_mbids": [
+          "670bcf6e-6307-4b1f-8360-5cd09d8fa297"
+        ],
+        "recording_mbid": "552a822a-0128-48f1-8f2a-5f640fe0f29c",
+        "release_mbid": "997e929f-5c10-4d9e-b784-b0e1e34e3151",
+        "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
       "listened_at": 1796764583,
       "listened_at_utc": "2026-12-08T21:16:23Z",
       "artist": "Shalosh",
@@ -5917,7 +6121,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5935,7 +6140,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5953,7 +6159,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5971,7 +6178,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5989,7 +6197,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6007,7 +6216,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6025,7 +6235,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6043,7 +6254,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6061,7 +6273,8 @@
         "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6079,7 +6292,8 @@
         "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6097,7 +6311,8 @@
         "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6115,7 +6330,8 @@
         "release_group_mbid": "6b9653af-864c-4767-ad97-430ae0d7f054"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -33239,8 +33455,8 @@
         "artist_mbids": [
           "f3b8e107-abe8-4743-b6a3-4a4ee995e71f"
         ],
-        "release_mbid": "ca698173-cff6-4532-880a-2b0b704bd44f",
-        "recording_mbid": "f6d2479e-6cfe-4123-9f8e-be256e9c6352",
+        "recording_mbid": "e5797855-e690-424d-83a1-176b80473518",
+        "release_mbid": "92ec71bf-740d-31a4-84fe-911b316271ba",
         "release_group_mbid": "c31a5e2b-0bf8-32e0-8aeb-ef4ba9973932"
       },
       "submission_clients": [
@@ -43310,91 +43526,6 @@
         "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
         "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
       },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789074730,
-      "listened_at_utc": "2026-09-10T21:12:10Z",
-      "artist": "טונה",
-      "track": "שובו של מרדכי",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "efb391b6-85a5-45d8-a11a-980aeefeb1ce",
-          "01a0e070-c304-49ff-b1c6-62ba3d11e592"
-        ],
-        "recording_mbid": "4b4caac8-b65d-4fe5-8035-23bb3a542a76",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789074460,
-      "listened_at_utc": "2026-09-10T21:07:40Z",
-      "artist": "טונה",
-      "track": "כל הכוכבים",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "83e76432-8835-4d62-b0b9-121e2cee01be",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789044159,
-      "listened_at_utc": "2026-09-10T12:42:39Z",
-      "artist": "כהן@מושון",
-      "track": "שחרר אותי",
-      "album": "ימים ארוכים",
-      "musicbrainz": {
-        "artist_mbids": [
-          "112d7304-341e-49f7-b7de-02cab1971abe"
-        ],
-        "recording_mbid": "d624c43f-b326-47e3-8d58-8a548cbbeeaf",
-        "release_mbid": "779a8d95-22f0-4a7d-858a-3639f0f6fc6c",
-        "release_group_mbid": "3ecb2162-2585-444f-94ca-91345117d5e7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789043954,
-      "listened_at_utc": "2026-09-10T12:39:14Z",
-      "artist": "כהן@מושון",
-      "track": "פריק שואו",
-      "album": "ימים ארוכים",
-      "musicbrainz": {
-        "artist_mbids": [
-          "112d7304-341e-49f7-b7de-02cab1971abe"
-        ],
-        "recording_mbid": "2bcf23db-536d-4f4a-aec1-423a4a2ed8f3",
-        "release_mbid": "779a8d95-22f0-4a7d-858a-3639f0f6fc6c",
-        "release_group_mbid": "3ecb2162-2585-444f-94ca-91345117d5e7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789043803,
-      "listened_at_utc": "2026-09-10T12:36:43Z",
-      "artist": "כהן@מושון",
-      "track": "הייפ",
-      "album": "ימים ארוכים",
-      "musicbrainz": {},
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
       ]
