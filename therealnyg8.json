@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-10T00:12:27Z",
+  "generated_at_utc": "2026-12-11T02:44:19Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-11T00:12:27Z",
-    "through_utc": "2026-12-10T00:12:27Z",
+    "from_utc": "2026-09-12T02:44:19Z",
+    "through_utc": "2026-12-11T02:44:19Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3782,
-    "deduplicated_listen_count": 2041,
-    "duplicates_removed": 1741,
-    "oldest_listen_utc": "2026-09-11T12:43:33Z",
-    "newest_listen_utc": "2026-12-09T22:02:56Z"
+    "raw_listen_count": 3811,
+    "deduplicated_listen_count": 2044,
+    "duplicates_removed": 1767,
+    "oldest_listen_utc": "2026-09-12T12:14:16Z",
+    "newest_listen_utc": "2026-12-10T02:32:05Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,14 +28,14 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 162,
-      "unique_artists": 43,
-      "unique_albums": 45,
+      "listen_count": 170,
+      "unique_artists": 46,
+      "unique_albums": 48,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 32
+          "listen_count": 26
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -66,11 +66,19 @@
           "listen_count": 7
         },
         {
+          "artist": "Bill Evans Trio",
+          "listen_count": 6
+        },
+        {
           "artist": "Thelonious Monk Septet",
           "listen_count": 6
         },
         {
           "artist": "Anouar Brahem",
+          "listen_count": 5
+        },
+        {
+          "artist": "Dudu Tassa & Jonny Greenwood",
           "listen_count": 5
         },
         {
@@ -80,6 +88,10 @@
         {
           "artist": "中村照夫",
           "listen_count": 4
+        },
+        {
+          "artist": "Bobo Stenson Trio",
+          "listen_count": 3
         },
         {
           "artist": "Takeshi Inomata",
@@ -210,7 +222,7 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 32,
+          "listen_count": 26,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-12-08T01:56:16Z"
         },
@@ -264,6 +276,13 @@
           "last_listened_at_utc": "2026-12-05T18:56:31Z"
         },
         {
+          "artist": "Bill Evans Trio",
+          "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-10T01:29:37Z"
+        },
+        {
           "artist": "Thelonious Monk Septet",
           "album": "Monk's Music",
           "listen_count": 6,
@@ -276,6 +295,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-06T19:12:31Z"
+        },
+        {
+          "artist": "Dudu Tassa & Jonny Greenwood",
+          "album": "Jarak Qaribak: Jalsa",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-10T02:15:13Z"
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -297,6 +323,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
+          "artist": "Bobo Stenson Trio",
+          "album": "Cantando",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-10T02:32:05Z"
         },
         {
           "artist": "Takeshi Inomata",
@@ -525,9 +558,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 646,
-      "unique_artists": 120,
-      "unique_albums": 130,
+      "listen_count": 642,
+      "unique_artists": 118,
+      "unique_albums": 128,
       "listens_without_album": 0,
       "artists": [
         {
@@ -619,19 +652,11 @@
           "listen_count": 8
         },
         {
-          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
-          "listen_count": 8
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
         {
           "artist": "Dan Mayo / Yehezkel Raz",
-          "listen_count": 7
-        },
-        {
-          "artist": "John Coltrane",
           "listen_count": 7
         },
         {
@@ -643,8 +668,16 @@
           "listen_count": 7
         },
         {
+          "artist": "Bill Evans Trio",
+          "listen_count": 6
+        },
+        {
           "artist": "Thelonious Monk Septet",
           "listen_count": 6
+        },
+        {
+          "artist": "Dudu Tassa & Jonny Greenwood",
+          "listen_count": 5
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -657,6 +690,10 @@
         {
           "artist": "中村照夫",
           "listen_count": 4
+        },
+        {
+          "artist": "Bobo Stenson Trio",
+          "listen_count": 3
         },
         {
           "artist": "Diana Krall",
@@ -732,10 +769,6 @@
         },
         {
           "artist": "Bacao Rhythm & Steel Band",
-          "listen_count": 1
-        },
-        {
-          "artist": "Ben Sidran / Johnny Griffin / Jimmy Woode / Ben Riley",
           "listen_count": 1
         },
         {
@@ -899,10 +932,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Miles Davis Quintet",
-          "listen_count": 1
-        },
-        {
           "artist": "Mitchum Yacoub",
           "listen_count": 1
         },
@@ -940,10 +969,6 @@
         },
         {
           "artist": "Salvatore Bonafede Quintet",
-          "listen_count": 1
-        },
-        {
-          "artist": "Stephan Crump",
           "listen_count": 1
         },
         {
@@ -1195,13 +1220,6 @@
           "last_listened_at_utc": "2026-11-12T20:36:30Z"
         },
         {
-          "artist": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
-          "album": "Getz/Gilberto",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-11T00:47:35Z"
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "album": "Elsewhere",
           "listen_count": 8,
@@ -1214,13 +1232,6 @@
           "listen_count": 7,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-11-21T21:34:28Z"
-        },
-        {
-          "artist": "John Coltrane",
-          "album": "Blue Train",
-          "listen_count": 7,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-11-11T01:43:26Z"
         },
         {
           "artist": "Marcin Wasilewski Trio",
@@ -1237,11 +1248,25 @@
           "last_listened_at_utc": "2026-12-01T21:16:05Z"
         },
         {
+          "artist": "Bill Evans Trio",
+          "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-10T01:29:37Z"
+        },
+        {
           "artist": "Thelonious Monk Septet",
           "album": "Monk's Music",
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-08T02:33:33Z"
+        },
+        {
+          "artist": "Dudu Tassa & Jonny Greenwood",
+          "album": "Jarak Qaribak: Jalsa",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-10T02:15:13Z"
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -1270,6 +1295,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
+          "artist": "Bobo Stenson Trio",
+          "album": "Cantando",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-10T02:32:05Z"
         },
         {
           "artist": "Diana Krall",
@@ -1431,13 +1463,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-22T23:50:57Z"
-        },
-        {
-          "artist": "Ben Sidran / Johnny Griffin / Jimmy Woode / Ben Riley",
-          "album": "Have you met... Barcelona?",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T02:01:08Z"
         },
         {
           "artist": "Benjamín Gísli Trio",
@@ -1720,13 +1745,6 @@
           "last_listened_at_utc": "2026-12-02T02:46:58Z"
         },
         {
-          "artist": "Miles Davis Quintet",
-          "album": "Cookin' With The Miles Davis Quintet",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T01:50:46Z"
-        },
-        {
           "artist": "Mitchum Yacoub",
           "album": "Living High in the Brass Empire",
           "listen_count": 1,
@@ -1795,13 +1813,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-11T22:07:38Z"
-        },
-        {
-          "artist": "Stephan Crump",
-          "album": "Passerine",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T02:04:19Z"
         },
         {
           "artist": "Studio Rio",
@@ -1925,14 +1936,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2041,
-      "unique_artists": 327,
-      "unique_albums": 375,
+      "listen_count": 2044,
+      "unique_artists": 329,
+      "unique_albums": 376,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "טונה",
-          "listen_count": 87
+          "listen_count": 77
         },
         {
           "artist": "Bob Dylan",
@@ -2063,10 +2074,6 @@
           "listen_count": 14
         },
         {
-          "artist": "נצ׳י נצ׳",
-          "listen_count": 14
-        },
-        {
           "artist": "青葉市子",
           "listen_count": 14
         },
@@ -2088,6 +2095,10 @@
         },
         {
           "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
+          "listen_count": 13
+        },
+        {
+          "artist": "נצ׳י נצ׳",
           "listen_count": 13
         },
         {
@@ -2200,6 +2211,10 @@
         },
         {
           "artist": "Arooj Aftab",
+          "listen_count": 8
+        },
+        {
+          "artist": "Bill Evans Trio",
           "listen_count": 8
         },
         {
@@ -2323,6 +2338,10 @@
           "listen_count": 5
         },
         {
+          "artist": "Dudu Tassa & Jonny Greenwood",
+          "listen_count": 5
+        },
+        {
           "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
           "listen_count": 5
         },
@@ -2400,6 +2419,10 @@
         },
         {
           "artist": "Avishai Cohen Trio",
+          "listen_count": 3
+        },
+        {
+          "artist": "Bobo Stenson Trio",
           "listen_count": 3
         },
         {
@@ -2500,10 +2523,6 @@
         },
         {
           "artist": "Beth Orton",
-          "listen_count": 2
-        },
-        {
-          "artist": "Bill Evans Trio",
           "listen_count": 2
         },
         {
@@ -3278,7 +3297,7 @@
         {
           "artist": "טונה",
           "album": "מזרח פרוע",
-          "listen_count": 41,
+          "listen_count": 39,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-10-30T19:08:12Z"
         },
@@ -3344,13 +3363,6 @@
           "listen_count": 25,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-10-31T15:54:26Z"
-        },
-        {
-          "artist": "טונה",
-          "album": "ראפ מטורף",
-          "listen_count": 24,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-10-22T20:49:22Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -3428,6 +3440,13 @@
           "listen_count": 16,
           "unique_tracks": 16,
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "ראפ מטורף",
+          "listen_count": 16,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-10-22T20:49:22Z"
         },
         {
           "artist": "Diana Krall",
@@ -3857,6 +3876,13 @@
           "last_listened_at_utc": "2026-10-19T23:32:45Z"
         },
         {
+          "artist": "Bill Evans Trio",
+          "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-10T01:29:37Z"
+        },
+        {
           "artist": "Charles Mingus",
           "album": "Oh Yeah",
           "listen_count": 7,
@@ -4046,6 +4072,13 @@
           "last_listened_at_utc": "2026-11-03T19:23:20Z"
         },
         {
+          "artist": "Dudu Tassa & Jonny Greenwood",
+          "album": "Jarak Qaribak: Jalsa",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-10T02:15:13Z"
+        },
+        {
           "artist": "Haruomi Hosono",
           "album": "MEDICINE COMPILATION (2020 Remastering)",
           "listen_count": 5,
@@ -4198,6 +4231,13 @@
           "listen_count": 3,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-22T00:15:20Z"
+        },
+        {
+          "artist": "Bobo Stenson Trio",
+          "album": "Cantando",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-10T02:32:05Z"
         },
         {
           "artist": "Cameron Winter",
@@ -4695,13 +4735,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:53:53Z"
-        },
-        {
-          "artist": "Bill Evans Trio",
-          "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-13T14:45:42Z"
         },
         {
           "artist": "Bill Evans Trio",
@@ -5838,13 +5871,6 @@
           "last_listened_at_utc": "2026-10-19T23:05:51Z"
         },
         {
-          "artist": "נצ׳י נצ׳",
-          "album": "בור ועם הארץ",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-11T19:31:45Z"
-        },
-        {
           "artist": "原神玲",
           "album": "Hosono House Revisited",
           "listen_count": 1,
@@ -5870,6 +5896,260 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1796869925,
+      "listened_at_utc": "2026-12-10T02:32:05Z",
+      "artist": "Bobo Stenson Trio",
+      "track": "Wooden Church",
+      "album": "Cantando",
+      "musicbrainz": {
+        "artist_mbids": [
+          "a63cf80a-6c76-44d9-88b9-9618b37afc5a"
+        ],
+        "recording_mbid": "2bd7f3da-a07f-4be0-9f1b-e232f01fbc5e",
+        "release_mbid": "a4e7820e-fd87-406f-bd6b-aabb4eb14177",
+        "release_group_mbid": "215ec15a-68b4-3b54-8082-75a0b4f8ffcf"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796869507,
+      "listened_at_utc": "2026-12-10T02:25:07Z",
+      "artist": "Bobo Stenson Trio",
+      "track": "Song Of Ruth",
+      "album": "Cantando",
+      "musicbrainz": {
+        "artist_mbids": [
+          "a63cf80a-6c76-44d9-88b9-9618b37afc5a"
+        ],
+        "recording_mbid": "08e56662-88c3-4f81-851f-e162c66b1024",
+        "release_mbid": "a4e7820e-fd87-406f-bd6b-aabb4eb14177",
+        "release_group_mbid": "215ec15a-68b4-3b54-8082-75a0b4f8ffcf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796869109,
+      "listened_at_utc": "2026-12-10T02:18:29Z",
+      "artist": "Bobo Stenson Trio",
+      "track": "Olivia",
+      "album": "Cantando",
+      "musicbrainz": {
+        "artist_mbids": [
+          "a63cf80a-6c76-44d9-88b9-9618b37afc5a"
+        ],
+        "recording_mbid": "39870750-3a7f-4eb1-900e-1cfab19f7faf",
+        "release_mbid": "a4e7820e-fd87-406f-bd6b-aabb4eb14177",
+        "release_group_mbid": "215ec15a-68b4-3b54-8082-75a0b4f8ffcf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796868913,
+      "listened_at_utc": "2026-12-10T02:15:13Z",
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "track": "Ya Ra'iyyat Al-Ibli",
+      "album": "Jarak Qaribak: Jalsa",
+      "musicbrainz": {
+        "artist_mbids": [
+          "feeb07b4-4cfd-4c47-b985-dc864805f84d",
+          "e9fcfbbf-1743-4f73-8744-ada8da7394ea",
+          "ffb76fb0-03a6-4648-80b9-91be0eedc5fc"
+        ],
+        "release_mbid": "72dab2a4-cf61-4036-a7a9-5e19533fe6c9"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796868647,
+      "listened_at_utc": "2026-12-10T02:10:47Z",
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "track": "A'azz An-Nass",
+      "album": "Jarak Qaribak: Jalsa",
+      "musicbrainz": {
+        "artist_mbids": [
+          "feeb07b4-4cfd-4c47-b985-dc864805f84d",
+          "e9fcfbbf-1743-4f73-8744-ada8da7394ea",
+          "13e635ea-8bd0-418e-bcac-db72f89e4c88",
+          "624d30e3-d5d0-4fd7-9259-e19cd45fc5c4"
+        ],
+        "release_mbid": "72dab2a4-cf61-4036-a7a9-5e19533fe6c9"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796868430,
+      "listened_at_utc": "2026-12-10T02:07:10Z",
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "track": "Yabu Rdein",
+      "album": "Jarak Qaribak: Jalsa",
+      "musicbrainz": {
+        "artist_mbids": [
+          "feeb07b4-4cfd-4c47-b985-dc864805f84d",
+          "e9fcfbbf-1743-4f73-8744-ada8da7394ea",
+          "2b6870a0-f28a-4638-b5e8-696ad7ad445d"
+        ],
+        "release_mbid": "72dab2a4-cf61-4036-a7a9-5e19533fe6c9"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796868210,
+      "listened_at_utc": "2026-12-10T02:03:30Z",
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "track": "Sallam Alay",
+      "album": "Jarak Qaribak: Jalsa",
+      "musicbrainz": {
+        "artist_mbids": [
+          "feeb07b4-4cfd-4c47-b985-dc864805f84d",
+          "e9fcfbbf-1743-4f73-8744-ada8da7394ea",
+          "455ac15e-4b76-4037-b7f5-94dc8cd940f6"
+        ],
+        "release_mbid": "72dab2a4-cf61-4036-a7a9-5e19533fe6c9"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796867810,
+      "listened_at_utc": "2026-12-10T01:56:50Z",
+      "artist": "Dudu Tassa & Jonny Greenwood",
+      "track": "Wallah Wala Wallah",
+      "album": "Jarak Qaribak: Jalsa",
+      "musicbrainz": {
+        "artist_mbids": [
+          "feeb07b4-4cfd-4c47-b985-dc864805f84d",
+          "e9fcfbbf-1743-4f73-8744-ada8da7394ea",
+          "d1ab57e8-3ce1-41a9-84c9-5d1c0150b8f9"
+        ],
+        "release_mbid": "72dab2a4-cf61-4036-a7a9-5e19533fe6c9"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796866177,
+      "listened_at_utc": "2026-12-10T01:29:37Z",
+      "artist": "Bill Evans Trio",
+      "track": "'Round Midnight (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796865878,
+      "listened_at_utc": "2026-12-10T01:24:38Z",
+      "artist": "Bill Evans Trio",
+      "track": "Our Love Is Here to Stay (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796865517,
+      "listened_at_utc": "2026-12-10T01:18:37Z",
+      "artist": "Bill Evans Trio",
+      "track": "Swedish Pastry (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796865196,
+      "listened_at_utc": "2026-12-10T01:13:16Z",
+      "artist": "Bill Evans Trio",
+      "track": "Wonder Why (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796864865,
+      "listened_at_utc": "2026-12-10T01:07:45Z",
+      "artist": "Bill Evans Trio",
+      "track": "The Boy Next Door (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1796864567,
+      "listened_at_utc": "2026-12-10T01:02:47Z",
+      "artist": "Bill Evans Trio",
+      "track": "Isn't It Romantic? (live at Shelly's Manne-Hole / May 14 & 19, 1963)",
+      "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
+        ],
+        "release_mbid": "3076df1d-51d1-4083-a18a-75372059cb00"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1796853776,
       "listened_at_utc": "2026-12-09T22:02:56Z",
       "artist": "Yaron Herman Trio",
@@ -5884,7 +6164,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5902,7 +6183,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5920,7 +6202,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5938,7 +6221,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5956,7 +6240,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5974,7 +6259,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5992,7 +6278,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6010,7 +6297,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6028,7 +6316,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6046,7 +6335,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6064,7 +6354,8 @@
         "release_group_mbid": "ada4a0fc-1b32-3e14-8d54-07318a123def"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6085,7 +6376,8 @@
         "release_group_mbid": "9b9662b5-9fdd-4ce6-9674-da2dfd89b20e"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -6103,7 +6395,8 @@
         "release_group_mbid": "ac975542-cc0b-4f2f-a655-1b5cb3c266f2"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -32308,8 +32601,8 @@
           "da8ac8ac-2155-4baa-8605-973175bab92b",
           "e6af0dec-8d2b-47b1-b2fe-6b490f4745d5"
         ],
-        "release_mbid": "0c9f48e8-f79f-427b-b5c4-1d94e84a8625",
         "recording_mbid": "c936e020-c62c-4dcd-82fb-39d685d69190",
+        "release_mbid": "9f7f80b7-079e-4b72-af39-aef3402846a8",
         "release_group_mbid": "67bbe328-5544-43cc-930b-9d4f511aafa7"
       },
       "submission_clients": [
@@ -43341,190 +43634,6 @@
         "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
         "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
         "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789156675,
-      "listened_at_utc": "2026-09-11T19:57:55Z",
-      "artist": "טונה",
-      "track": "פיראטים",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "1ef908b8-50fc-4d9e-9ee4-3fc0a5e08b2b",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789156494,
-      "listened_at_utc": "2026-09-11T19:54:54Z",
-      "artist": "טונה",
-      "track": "אוזניות",
-      "album": "ראפ מטורף",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789156334,
-      "listened_at_utc": "2026-09-11T19:52:14Z",
-      "artist": "טונה",
-      "track": "וויו וויו",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "84d1300b-ff5f-47c3-a78b-de61a610bd3f",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789156146,
-      "listened_at_utc": "2026-09-11T19:49:06Z",
-      "artist": "טונה",
-      "track": "תחת אש",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "1acb8c66-6d0d-44f0-8e5c-679e150be5f0",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789155957,
-      "listened_at_utc": "2026-09-11T19:45:57Z",
-      "artist": "טונה",
-      "track": "ראפ מטורף",
-      "album": "ראפ מטורף",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789155772,
-      "listened_at_utc": "2026-09-11T19:42:52Z",
-      "artist": "טונה",
-      "track": "ראש למעלה",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "8f6f2c37-4c40-4fe9-a1f1-44cedcd8e6f2",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789155610,
-      "listened_at_utc": "2026-09-11T19:40:10Z",
-      "artist": "טונה",
-      "track": "ציוד כבד",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "4a9e06d7-3169-46d8-ba1a-dbfcd42dafe1",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789155309,
-      "listened_at_utc": "2026-09-11T19:35:09Z",
-      "artist": "טונה",
-      "track": "אמן אמן אמן",
-      "album": "ראפ מטורף",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "f51e8a15-7cb7-4b9e-a3ee-44e37b81ec0b",
-        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
-        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789155105,
-      "listened_at_utc": "2026-09-11T19:31:45Z",
-      "artist": "נצ׳י נצ׳",
-      "track": "טיפת אמת",
-      "album": "בור ועם הארץ",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "1b7e9bed-c424-4f54-b8ff-76f4c311c556",
-        "release_mbid": "b045ab91-765c-43a1-83b2-6804ad2252ce",
-        "release_group_mbid": "8f92af67-e7ea-4c60-8578-8ac86f4273b0"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789130801,
-      "listened_at_utc": "2026-09-11T12:46:41Z",
-      "artist": "טונה",
-      "track": "היי בייב",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "6a86dabd-e4de-43dc-bb07-66f878f2dace",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789130613,
-      "listened_at_utc": "2026-09-11T12:43:33Z",
-      "artist": "טונה",
-      "track": "יודעת לסובב",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "ccd8a710-6f36-4e50-addd-5f64d63bbb27",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
