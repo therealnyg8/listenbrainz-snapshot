@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-11T02:44:19Z",
+  "generated_at_utc": "2026-12-12T02:36:25Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-12T02:44:19Z",
-    "through_utc": "2026-12-11T02:44:19Z",
+    "from_utc": "2026-09-13T02:36:25Z",
+    "through_utc": "2026-12-12T02:36:25Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3811,
-    "deduplicated_listen_count": 2044,
-    "duplicates_removed": 1767,
-    "oldest_listen_utc": "2026-09-12T12:14:16Z",
-    "newest_listen_utc": "2026-12-10T02:32:05Z"
+    "raw_listen_count": 3817,
+    "deduplicated_listen_count": 2041,
+    "duplicates_removed": 1776,
+    "oldest_listen_utc": "2026-09-13T12:36:41Z",
+    "newest_listen_utc": "2026-12-11T23:45:15Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 170,
-      "unique_artists": 46,
-      "unique_albums": 48,
+      "listen_count": 179,
+      "unique_artists": 48,
+      "unique_albums": 51,
       "listens_without_album": 0,
       "artists": [
         {
@@ -62,6 +62,10 @@
           "listen_count": 9
         },
         {
+          "artist": "Takeshi Inomata",
+          "listen_count": 8
+        },
+        {
           "artist": "Marcin Wasilewski Trio",
           "listen_count": 7
         },
@@ -90,11 +94,11 @@
           "listen_count": 4
         },
         {
-          "artist": "Bobo Stenson Trio",
+          "artist": "Arne Domnérus",
           "listen_count": 3
         },
         {
-          "artist": "Takeshi Inomata",
+          "artist": "Bobo Stenson Trio",
           "listen_count": 3
         },
         {
@@ -191,6 +195,10 @@
         },
         {
           "artist": "Mari Nakamoto",
+          "listen_count": 1
+        },
+        {
+          "artist": "Mark Moshayev / Avishai Cohen",
           "listen_count": 1
         },
         {
@@ -311,6 +319,13 @@
           "last_listened_at_utc": "2026-12-06T19:51:28Z"
         },
         {
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-11T23:45:15Z"
+        },
+        {
           "artist": "Tsuyoshi Yamamoto Trio",
           "album": "Midnight Sugar",
           "listen_count": 5,
@@ -323,6 +338,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
+          "artist": "Arne Domnérus",
+          "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-11T19:09:24Z"
         },
         {
           "artist": "Bobo Stenson Trio",
@@ -507,6 +529,13 @@
           "last_listened_at_utc": "2026-12-06T21:44:17Z"
         },
         {
+          "artist": "Mark Moshayev / Avishai Cohen",
+          "album": "Smoldering Embers",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-11T18:43:28Z"
+        },
+        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "album": "Free Syllables (Live)",
           "listen_count": 1,
@@ -558,9 +587,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 642,
-      "unique_artists": 118,
-      "unique_albums": 128,
+      "listen_count": 636,
+      "unique_artists": 113,
+      "unique_albums": 124,
       "listens_without_album": 0,
       "artists": [
         {
@@ -594,10 +623,6 @@
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 23
-        },
-        {
-          "artist": "Anouar Brahem",
-          "listen_count": 16
         },
         {
           "artist": "Buttering Trio",
@@ -648,7 +673,15 @@
           "listen_count": 8
         },
         {
+          "artist": "Anouar Brahem",
+          "listen_count": 8
+        },
+        {
           "artist": "Grace Jones",
+          "listen_count": 8
+        },
+        {
+          "artist": "Takeshi Inomata",
           "listen_count": 8
         },
         {
@@ -692,6 +725,10 @@
           "listen_count": 4
         },
         {
+          "artist": "Arne Domnérus",
+          "listen_count": 3
+        },
+        {
           "artist": "Bobo Stenson Trio",
           "listen_count": 3
         },
@@ -705,10 +742,6 @@
         },
         {
           "artist": "Nahokimama",
-          "listen_count": 3
-        },
-        {
-          "artist": "Takeshi Inomata",
           "listen_count": 3
         },
         {
@@ -872,10 +905,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Joey Alexander",
-          "listen_count": 1
-        },
-        {
           "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
           "listen_count": 1
         },
@@ -912,6 +941,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Mark Moshayev / Avishai Cohen",
+          "listen_count": 1
+        },
+        {
           "artist": "María Grand",
           "listen_count": 1
         },
@@ -921,10 +954,6 @@
         },
         {
           "artist": "Matthias Lindermayr",
-          "listen_count": 1
-        },
-        {
-          "artist": "Melissa Aldana / Gonzalo Rubalcaba",
           "listen_count": 1
         },
         {
@@ -952,10 +981,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Patricia Barber",
-          "listen_count": 1
-        },
-        {
           "artist": "Project Gemini",
           "listen_count": 1
         },
@@ -968,10 +993,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Salvatore Bonafede Quintet",
-          "listen_count": 1
-        },
-        {
           "artist": "Studio Rio",
           "listen_count": 1
         },
@@ -980,23 +1001,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Terence Blanchard",
-          "listen_count": 1
-        },
-        {
           "artist": "The Breathing Effect",
           "listen_count": 1
         },
         {
           "artist": "Thomas Dutronc",
-          "listen_count": 1
-        },
-        {
-          "artist": "Tingvall Trio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Tomasz Stańko",
           "listen_count": 1
         },
         {
@@ -1099,13 +1108,6 @@
           "listen_count": 16,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-01T01:47:50Z"
-        },
-        {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 16,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-12-06T19:12:31Z"
         },
         {
           "artist": "Yoni Mayraz",
@@ -1213,6 +1215,13 @@
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 8,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-06T19:12:31Z"
+        },
+        {
           "artist": "Grace Jones",
           "album": "Nightclubbing",
           "listen_count": 8,
@@ -1276,6 +1285,13 @@
           "last_listened_at_utc": "2026-12-06T19:51:28Z"
         },
         {
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-11T23:45:15Z"
+        },
+        {
           "artist": "Tsuyoshi Yamamoto Trio",
           "album": "Midnight Sugar",
           "listen_count": 5,
@@ -1295,6 +1311,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-08T18:42:16Z"
+        },
+        {
+          "artist": "Arne Domnérus",
+          "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-11T19:09:24Z"
         },
         {
           "artist": "Bobo Stenson Trio",
@@ -1640,13 +1663,6 @@
           "last_listened_at_utc": "2026-12-06T23:58:22Z"
         },
         {
-          "artist": "Joey Alexander",
-          "album": "A Joey Alexander Christmas",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T22:13:05Z"
-        },
-        {
           "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
           "album": "Corridors",
           "listen_count": 1,
@@ -1710,6 +1726,13 @@
           "last_listened_at_utc": "2026-12-06T21:44:17Z"
         },
         {
+          "artist": "Mark Moshayev / Avishai Cohen",
+          "album": "Smoldering Embers",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-11T18:43:28Z"
+        },
+        {
           "artist": "María Grand",
           "album": "Both Sides",
           "listen_count": 1,
@@ -1729,13 +1752,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:18:04Z"
-        },
-        {
-          "artist": "Melissa Aldana / Gonzalo Rubalcaba",
-          "album": "La Sentencia - Duo",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T21:59:37Z"
         },
         {
           "artist": "Mengamo Trio",
@@ -1780,13 +1796,6 @@
           "last_listened_at_utc": "2026-11-24T20:40:14Z"
         },
         {
-          "artist": "Patricia Barber",
-          "album": "Cafe Blue",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T22:18:30Z"
-        },
-        {
           "artist": "Project Gemini",
           "album": "The Children Of Scorpio",
           "listen_count": 1,
@@ -1808,13 +1817,6 @@
           "last_listened_at_utc": "2026-11-15T22:32:56Z"
         },
         {
-          "artist": "Salvatore Bonafede Quintet",
-          "album": "Journey To Donnafugata",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T22:07:38Z"
-        },
-        {
           "artist": "Studio Rio",
           "album": "Studio Rio Presents: The Brazil Connection (Studio Rio Version)",
           "listen_count": 1,
@@ -1829,13 +1831,6 @@
           "last_listened_at_utc": "2026-11-22T23:01:43Z"
         },
         {
-          "artist": "Terence Blanchard",
-          "album": "The Comedian (Original Motion Picture Soundtrack)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T22:23:54Z"
-        },
-        {
           "artist": "The Breathing Effect",
           "album": "Eli & Harry",
           "listen_count": 1,
@@ -1848,20 +1843,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:39:39Z"
-        },
-        {
-          "artist": "Tingvall Trio",
-          "album": "Beat",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T21:52:03Z"
-        },
-        {
-          "artist": "Tomasz Stańko",
-          "album": "From The Green Hill",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-11T21:56:52Z"
         },
         {
           "artist": "Tony Bennett and Bill Evans",
@@ -1936,9 +1917,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 2044,
-      "unique_artists": 329,
-      "unique_albums": 376,
+      "listen_count": 2041,
+      "unique_artists": 331,
+      "unique_albums": 379,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1966,15 +1947,15 @@
           "listen_count": 47
         },
         {
-          "artist": "Haruomi Hosono",
-          "listen_count": 44
-        },
-        {
           "artist": "Morphine",
           "listen_count": 44
         },
         {
           "artist": "Ahmad Jamal Trio",
+          "listen_count": 43
+        },
+        {
+          "artist": "Haruomi Hosono",
           "listen_count": 43
         },
         {
@@ -1995,10 +1976,6 @@
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 33
-        },
-        {
-          "artist": "Mac DeMarco",
           "listen_count": 33
         },
         {
@@ -2028,6 +2005,10 @@
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 23
+        },
+        {
+          "artist": "Mac DeMarco",
+          "listen_count": 22
         },
         {
           "artist": "Talk Talk",
@@ -2238,6 +2219,10 @@
           "listen_count": 8
         },
         {
+          "artist": "Takeshi Inomata",
+          "listen_count": 8
+        },
+        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -2418,6 +2403,10 @@
           "listen_count": 3
         },
         {
+          "artist": "Arne Domnérus",
+          "listen_count": 3
+        },
+        {
           "artist": "Avishai Cohen Trio",
           "listen_count": 3
         },
@@ -2475,10 +2464,6 @@
         },
         {
           "artist": "Sven Wunder",
-          "listen_count": 3
-        },
-        {
-          "artist": "Takeshi Inomata",
           "listen_count": 3
         },
         {
@@ -2958,6 +2943,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Mark Moshayev / Avishai Cohen",
+          "listen_count": 1
+        },
+        {
           "artist": "María Grand",
           "listen_count": 1
         },
@@ -3325,16 +3314,9 @@
         {
           "artist": "Haruomi Hosono",
           "album": "Yours Sincerely",
-          "listen_count": 33,
+          "listen_count": 32,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-10-17T19:26:59Z"
-        },
-        {
-          "artist": "Mac DeMarco",
-          "album": "Seaplane Dog",
-          "listen_count": 32,
-          "unique_tracks": 16,
-          "last_listened_at_utc": "2026-09-25T21:06:10Z"
         },
         {
           "artist": "Miles Davis",
@@ -3377,6 +3359,13 @@
           "listen_count": 21,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-11-05T23:15:52Z"
+        },
+        {
+          "artist": "Mac DeMarco",
+          "album": "Seaplane Dog",
+          "listen_count": 21,
+          "unique_tracks": 16,
+          "last_listened_at_utc": "2026-09-25T21:06:10Z"
         },
         {
           "artist": "Talk Talk",
@@ -4121,6 +4110,13 @@
           "last_listened_at_utc": "2026-10-30T19:33:36Z"
         },
         {
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-11T23:45:15Z"
+        },
+        {
           "artist": "The Fred Hersch Trio",
           "album": "Sunday Night at the Vanguard",
           "listen_count": 5,
@@ -4224,6 +4220,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-10-22T20:32:17Z"
+        },
+        {
+          "artist": "Arne Domnérus",
+          "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-11T19:09:24Z"
         },
         {
           "artist": "Avishai Cohen Trio",
@@ -5304,6 +5307,13 @@
           "last_listened_at_utc": "2026-12-06T21:44:17Z"
         },
         {
+          "artist": "Mark Moshayev / Avishai Cohen",
+          "album": "Smoldering Embers",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-11T18:43:28Z"
+        },
+        {
           "artist": "María Grand",
           "album": "Both Sides",
           "listen_count": 1,
@@ -5895,6 +5905,168 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1797032715,
+      "listened_at_utc": "2026-12-11T23:45:15Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with guitar",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "fa22d5e6-f8d1-47b4-a506-8c4af0b739b3",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797032430,
+      "listened_at_utc": "2026-12-11T23:40:30Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with flute",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "667d243d-8554-4959-88b5-4b6001ca433f",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797032037,
+      "listened_at_utc": "2026-12-11T23:33:57Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with vibraphone",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "87b37c03-d9d8-466c-8454-1de21ebfd663",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797031547,
+      "listened_at_utc": "2026-12-11T23:25:47Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with percussion",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "534abcaa-685f-40ca-af4e-6dbaa9b470ee",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797023972,
+      "listened_at_utc": "2026-12-11T21:19:32Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with bass",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "9313e1f9-9121-43c7-85c6-84d9ad93499c",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797016164,
+      "listened_at_utc": "2026-12-11T19:09:24Z",
+      "artist": "Arne Domnérus",
+      "track": "High Life (Live)",
+      "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "6d383676-25da-405b-8f0d-bf23519dd531"
+        ],
+        "release_mbid": "92fe03ac-1cf0-4f9e-802c-febc7ae39eb6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797015683,
+      "listened_at_utc": "2026-12-11T19:01:23Z",
+      "artist": "Arne Domnérus",
+      "track": "I'm Confessin' (Live)",
+      "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "6d383676-25da-405b-8f0d-bf23519dd531"
+        ],
+        "release_mbid": "92fe03ac-1cf0-4f9e-802c-febc7ae39eb6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797015108,
+      "listened_at_utc": "2026-12-11T18:51:48Z",
+      "artist": "Arne Domnérus",
+      "track": "Limehouse Blues (Live)",
+      "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "6d383676-25da-405b-8f0d-bf23519dd531"
+        ],
+        "release_mbid": "92fe03ac-1cf0-4f9e-802c-febc7ae39eb6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797014608,
+      "listened_at_utc": "2026-12-11T18:43:28Z",
+      "artist": "Mark Moshayev / Avishai Cohen",
+      "track": "Smoldering Embers",
+      "album": "Smoldering Embers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "a9adebe6-3436-4746-bc76-3623e66f6e76"
+        ]
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1796869925,
       "listened_at_utc": "2026-12-10T02:32:05Z",
@@ -43418,222 +43590,6 @@
         "recording_mbid": "e8307d6e-d029-42c9-a579-f417c2484140",
         "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
         "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789218960,
-      "listened_at_utc": "2026-09-12T13:16:00Z",
-      "artist": "Mac DeMarco",
-      "track": "20260112",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "a769b5c4-bc7c-4efa-a3d3-85566a92f0be",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789218837,
-      "listened_at_utc": "2026-09-12T13:13:57Z",
-      "artist": "Mac DeMarco",
-      "track": "20260111",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "d0561312-f3c3-4388-b593-af806bb7c7f0",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789218674,
-      "listened_at_utc": "2026-09-12T13:11:14Z",
-      "artist": "Mac DeMarco",
-      "track": "20260109 Wave Goodbye",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "3ad4451c-f66b-49ba-aa8a-94eeafcfbd12",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789218524,
-      "listened_at_utc": "2026-09-12T13:08:44Z",
-      "artist": "Mac DeMarco",
-      "track": "20260107 2 Madam Crown",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "b863d31d-97da-43d3-a7a2-26fec2cc84e9",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789218330,
-      "listened_at_utc": "2026-09-12T13:05:30Z",
-      "artist": "Mac DeMarco",
-      "track": "20260106",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "9c55078b-ee20-4918-9fb8-fecd64268523",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789216142,
-      "listened_at_utc": "2026-09-12T12:29:02Z",
-      "artist": "Mac DeMarco",
-      "track": "20260118",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "41a9f7e7-409e-4c43-8b1d-c227d64483de",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789216015,
-      "listened_at_utc": "2026-09-12T12:26:55Z",
-      "artist": "Mac DeMarco",
-      "track": "20260112",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "a769b5c4-bc7c-4efa-a3d3-85566a92f0be",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789215851,
-      "listened_at_utc": "2026-09-12T12:24:11Z",
-      "artist": "Mac DeMarco",
-      "track": "20260111",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "d0561312-f3c3-4388-b593-af806bb7c7f0",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789215701,
-      "listened_at_utc": "2026-09-12T12:21:41Z",
-      "artist": "Mac DeMarco",
-      "track": "20260109 Wave Goodbye",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "3ad4451c-f66b-49ba-aa8a-94eeafcfbd12",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789215507,
-      "listened_at_utc": "2026-09-12T12:18:27Z",
-      "artist": "Mac DeMarco",
-      "track": "20260107 2 Madam Crown",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "b863d31d-97da-43d3-a7a2-26fec2cc84e9",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789215362,
-      "listened_at_utc": "2026-09-12T12:16:02Z",
-      "artist": "Mac DeMarco",
-      "track": "20260106",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "9c55078b-ee20-4918-9fb8-fecd64268523",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789215256,
-      "listened_at_utc": "2026-09-12T12:14:16Z",
-      "artist": "Haruomi Hosono",
-      "track": "Note of Mothership",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
