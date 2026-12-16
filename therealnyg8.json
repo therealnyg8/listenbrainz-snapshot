@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-16T04:25:05Z",
+  "generated_at_utc": "2026-12-16T19:30:44Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-17T04:25:05Z",
-    "through_utc": "2026-12-16T04:25:05Z",
+    "from_utc": "2026-09-17T19:30:44Z",
+    "through_utc": "2026-12-16T19:30:44Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3788,
-    "deduplicated_listen_count": 1974,
+    "raw_listen_count": 3787,
+    "deduplicated_listen_count": 1973,
     "duplicates_removed": 1814,
-    "oldest_listen_utc": "2026-09-17T12:35:54Z",
-    "newest_listen_utc": "2026-12-16T01:13:21Z"
+    "oldest_listen_utc": "2026-09-17T19:55:44Z",
+    "newest_listen_utc": "2026-12-16T18:42:31Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,7 +28,7 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 74,
+      "listen_count": 77,
       "unique_artists": 16,
       "unique_albums": 16,
       "listens_without_album": 0,
@@ -38,12 +38,12 @@
           "listen_count": 19
         },
         {
-          "artist": "Yaron Herman Trio",
-          "listen_count": 11
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 12
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 9
+          "artist": "Yaron Herman Trio",
+          "listen_count": 11
         },
         {
           "artist": "Bill Evans Trio",
@@ -107,18 +107,18 @@
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 12,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T18:42:31Z"
+        },
+        {
           "artist": "Yaron Herman Trio",
           "album": "Muse",
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-09T22:02:56Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 9,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T01:13:21Z"
         },
         {
           "artist": "Bill Evans Trio",
@@ -214,9 +214,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 559,
-      "unique_artists": 112,
-      "unique_albums": 120,
+      "listen_count": 536,
+      "unique_artists": 111,
+      "unique_albums": 119,
       "listens_without_album": 0,
       "artists": [
         {
@@ -226,10 +226,6 @@
         {
           "artist": "Eyal Talmudi/ Roy Chen",
           "listen_count": 33
-        },
-        {
-          "artist": "Amir Bresler",
-          "listen_count": 31
         },
         {
           "artist": "Time Grove",
@@ -264,6 +260,10 @@
           "listen_count": 14
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 12
+        },
+        {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 12
         },
@@ -286,10 +286,6 @@
         {
           "artist": "Alon Aboutboul",
           "listen_count": 10
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 9
         },
         {
           "artist": "Oscar Peterson",
@@ -326,6 +322,10 @@
         {
           "artist": "Nitai Hershkovits",
           "listen_count": 7
+        },
+        {
+          "artist": "Amir Bresler",
+          "listen_count": 6
         },
         {
           "artist": "Bill Evans Trio",
@@ -588,10 +588,6 @@
           "listen_count": 1
         },
         {
-          "artist": "New Fossils",
-          "listen_count": 1
-        },
-        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "listen_count": 1
         },
@@ -698,13 +694,6 @@
           "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "See What Happens",
-          "listen_count": 23,
-          "unique_tracks": 23,
-          "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
           "listen_count": 19,
@@ -731,6 +720,13 @@
           "listen_count": 12,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-11-22T23:41:52Z"
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 12,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T18:42:31Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -789,13 +785,6 @@
           "last_listened_at_utc": "2026-12-06T21:35:38Z"
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 9,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T01:13:21Z"
-        },
-        {
           "artist": "Oscar Peterson",
           "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
           "listen_count": 9,
@@ -815,13 +804,6 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
-        },
-        {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 8,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-01T01:47:50Z"
         },
         {
           "artist": "Anouar Brahem",
@@ -878,6 +860,13 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-08T02:33:33Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "See What Happens",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-11-17T20:04:51Z"
         },
         {
           "artist": "Dudu Tassa & Jonny Greenwood",
@@ -1060,6 +1049,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-02T00:05:10Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-01T01:47:50Z"
         },
         {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
@@ -1363,13 +1359,6 @@
           "last_listened_at_utc": "2026-11-22T23:45:27Z"
         },
         {
-          "artist": "New Fossils",
-          "album": "Ecosphere",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-16T18:42:10Z"
-        },
-        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "album": "Free Syllables (Live)",
           "listen_count": 1,
@@ -1512,7 +1501,7 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1974,
+      "listen_count": 1973,
       "unique_artists": 327,
       "unique_albums": 374,
       "listens_without_album": 0,
@@ -1666,6 +1655,10 @@
           "listen_count": 12
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 12
+        },
+        {
           "artist": "Mac DeMarco",
           "listen_count": 12
         },
@@ -1755,10 +1748,6 @@
         },
         {
           "artist": "Destroyer",
-          "listen_count": 9
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 9
         },
         {
@@ -1874,15 +1863,7 @@
           "listen_count": 6
         },
         {
-          "artist": "Shabak Samech",
-          "listen_count": 6
-        },
-        {
           "artist": "Shabaka",
-          "listen_count": 6
-        },
-        {
-          "artist": "ג'יגה ג'וס",
           "listen_count": 6
         },
         {
@@ -1931,6 +1912,10 @@
         },
         {
           "artist": "the olllam",
+          "listen_count": 5
+        },
+        {
+          "artist": "ג'יגה ג'וס",
           "listen_count": 5
         },
         {
@@ -2035,6 +2020,10 @@
         },
         {
           "artist": "Nala Sinephro",
+          "listen_count": 3
+        },
+        {
+          "artist": "Shabak Samech",
           "listen_count": 3
         },
         {
@@ -3094,6 +3083,13 @@
           "last_listened_at_utc": "2026-10-20T13:24:54Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 12,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T18:42:31Z"
+        },
+        {
           "artist": "Rejoicer",
           "album": "This Is Reasonable",
           "listen_count": 12,
@@ -3316,13 +3312,6 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-10-13T22:35:21Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 9,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T01:13:21Z"
         },
         {
           "artist": "Oscar Peterson",
@@ -3563,25 +3552,11 @@
           "last_listened_at_utc": "2026-10-13T23:32:56Z"
         },
         {
-          "artist": "Shabak Samech",
-          "album": "כנען 2000",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-09-17T21:23:12Z"
-        },
-        {
           "artist": "Shabaka",
           "album": "Of The Earth",
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-08T22:34:12Z"
-        },
-        {
-          "artist": "ג'יגה ג'וס",
-          "album": "מיץ למקס",
-          "listen_count": 6,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-10-22T21:08:20Z"
         },
         {
           "artist": "中村照夫",
@@ -3687,6 +3662,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-11-05T19:47:52Z"
+        },
+        {
+          "artist": "ג'יגה ג'וס",
+          "album": "מיץ למקס",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-10-22T21:08:20Z"
         },
         {
           "artist": "Buttering Trio",
@@ -3904,6 +3886,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-10-13T20:48:09Z"
+        },
+        {
+          "artist": "Shabak Samech",
+          "album": "כנען 2000",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-09-17T21:23:12Z"
         },
         {
           "artist": "Sissoko Segal Parisien Peirani",
@@ -5449,6 +5438,69 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1797446551,
+      "listened_at_utc": "2026-12-16T18:42:31Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Now's the Time",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "f0a7c7c3-af2a-4586-8b4b-2d666a999e27",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797445582,
+      "listened_at_utc": "2026-12-16T18:26:22Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Midnight Sugar",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "dc81fad2-9604-44cb-b2e1-ca32436856f6",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797444961,
+      "listened_at_utc": "2026-12-16T18:16:01Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Polka Dots and Moonbeams",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "de67256b-429a-4bad-b4ee-fddab67a44f2",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
     {
       "listened_at": 1797383601,
       "listened_at_utc": "2026-12-16T01:13:21Z",
@@ -42129,50 +42181,6 @@
         "release_mbid": "800eca14-bb61-4b88-a655-555eafb082cb",
         "release_group_mbid": "ee9dbc29-e659-40ba-b981-015cefe68acd"
       },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789649025,
-      "listened_at_utc": "2026-09-17T12:43:45Z",
-      "artist": "Shabak Samech",
-      "track": "מפילים את הפצצה",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789648786,
-      "listened_at_utc": "2026-09-17T12:39:46Z",
-      "artist": "Shabak Samech",
-      "track": "שוב כאן (חלק ב')",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789648595,
-      "listened_at_utc": "2026-09-17T12:36:35Z",
-      "artist": "Shabak Samech",
-      "track": "פתיחה",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789648554,
-      "listened_at_utc": "2026-09-17T12:35:54Z",
-      "artist": "ג'יגה ג'וס",
-      "track": "מערך התקפי",
-      "album": "מיץ למקס",
-      "musicbrainz": {},
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
       ]
