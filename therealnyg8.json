@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-15T06:49:16Z",
+  "generated_at_utc": "2026-12-16T04:25:05Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-16T06:49:16Z",
-    "through_utc": "2026-12-15T06:49:16Z",
+    "from_utc": "2026-09-17T04:25:05Z",
+    "through_utc": "2026-12-16T04:25:05Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3799,
-    "deduplicated_listen_count": 1989,
-    "duplicates_removed": 1810,
-    "oldest_listen_utc": "2026-09-16T12:37:55Z",
-    "newest_listen_utc": "2026-12-15T01:30:08Z"
+    "raw_listen_count": 3788,
+    "deduplicated_listen_count": 1974,
+    "duplicates_removed": 1814,
+    "oldest_listen_utc": "2026-09-17T12:35:54Z",
+    "newest_listen_utc": "2026-12-16T01:13:21Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,29 +28,25 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 82,
-      "unique_artists": 17,
-      "unique_albums": 17,
+      "listen_count": 74,
+      "unique_artists": 16,
+      "unique_albums": 16,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Bob Dylan",
-          "listen_count": 18
+          "listen_count": 19
         },
         {
           "artist": "Yaron Herman Trio",
           "listen_count": 11
         },
         {
-          "artist": "Shalosh",
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 9
         },
         {
           "artist": "Bill Evans Trio",
-          "listen_count": 6
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 6
         },
         {
@@ -63,10 +59,6 @@
         },
         {
           "artist": "John Coltrane",
-          "listen_count": 4
-        },
-        {
-          "artist": "中村照夫",
           "listen_count": 4
         },
         {
@@ -100,15 +92,19 @@
         {
           "artist": "Return to Forever featuring Chick Corea",
           "listen_count": 1
+        },
+        {
+          "artist": "Shalosh",
+          "listen_count": 1
         }
       ],
       "albums": [
         {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 18,
-          "unique_tracks": 18,
-          "last_listened_at_utc": "2026-12-14T22:27:27Z"
+          "listen_count": 19,
+          "unique_tracks": 19,
+          "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
           "artist": "Yaron Herman Trio",
@@ -118,11 +114,11 @@
           "last_listened_at_utc": "2026-12-09T22:02:56Z"
         },
         {
-          "artist": "Shalosh",
-          "album": "Onwards and Upwards",
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
           "listen_count": 9,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-09T20:57:35Z"
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T01:13:21Z"
         },
         {
           "artist": "Bill Evans Trio",
@@ -130,13 +126,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-10T01:29:37Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 6,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-15T01:03:34Z"
         },
         {
           "artist": "Dudu Tassa & Jonny Greenwood",
@@ -158,13 +147,6 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-12T13:02:24Z"
-        },
-        {
-          "artist": "中村照夫",
-          "album": "Unicorn",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-08T18:42:16Z"
         },
         {
           "artist": "Arne Domnérus",
@@ -221,30 +203,33 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-12T13:12:51Z"
+        },
+        {
+          "artist": "Shalosh",
+          "album": "Onwards and Upwards",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-09T20:57:35Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 632,
-      "unique_artists": 116,
-      "unique_albums": 126,
+      "listen_count": 559,
+      "unique_artists": 112,
+      "unique_albums": 120,
       "listens_without_album": 0,
       "artists": [
-        {
-          "artist": "Amir Bresler",
-          "listen_count": 64
-        },
         {
           "artist": "Duo Brothers",
           "listen_count": 58
         },
         {
-          "artist": "Rejoicer",
-          "listen_count": 47
-        },
-        {
           "artist": "Eyal Talmudi/ Roy Chen",
           "listen_count": 33
+        },
+        {
+          "artist": "Amir Bresler",
+          "listen_count": 31
         },
         {
           "artist": "Time Grove",
@@ -255,12 +240,12 @@
           "listen_count": 28
         },
         {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "listen_count": 23
+          "artist": "Rejoicer",
+          "listen_count": 20
         },
         {
           "artist": "Bob Dylan",
-          "listen_count": 18
+          "listen_count": 19
         },
         {
           "artist": "Buttering Trio",
@@ -277,6 +262,10 @@
         {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
+        },
+        {
+          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
+          "listen_count": 12
         },
         {
           "artist": "Michael Bublé",
@@ -297,6 +286,10 @@
         {
           "artist": "Alon Aboutboul",
           "listen_count": 10
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 9
         },
         {
           "artist": "Oscar Peterson",
@@ -336,10 +329,6 @@
         },
         {
           "artist": "Bill Evans Trio",
-          "listen_count": 6
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 6
         },
         {
@@ -404,14 +393,6 @@
         },
         {
           "artist": "Jimi Prasad Orchestra",
-          "listen_count": 2
-        },
-        {
-          "artist": "Peter Somuah",
-          "listen_count": 2
-        },
-        {
-          "artist": "Sultan Stevenson",
           "listen_count": 2
         },
         {
@@ -499,10 +480,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Enzo Orefice Trio",
-          "listen_count": 1
-        },
-        {
           "artist": "Erik von Spreckelsen / Marek Konarski",
           "listen_count": 1
         },
@@ -548,10 +525,6 @@
         },
         {
           "artist": "Joan Chamorro / Pau García",
-          "listen_count": 1
-        },
-        {
-          "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
           "listen_count": 1
         },
         {
@@ -631,6 +604,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Peter Somuah",
+          "listen_count": 1
+        },
+        {
           "artist": "Project Gemini",
           "listen_count": 1
         },
@@ -639,11 +616,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Roni Eytan",
+          "artist": "Studio Rio",
           "listen_count": 1
         },
         {
-          "artist": "Studio Rio",
+          "artist": "Sultan Stevenson",
           "listen_count": 1
         },
         {
@@ -660,10 +637,6 @@
         },
         {
           "artist": "Tony Bennett and Bill Evans",
-          "listen_count": 1
-        },
-        {
-          "artist": "Totalement Sublime",
           "listen_count": 1
         },
         {
@@ -704,13 +677,6 @@
           "last_listened_at_utc": "2026-12-08T01:56:16Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "See What Happens",
-          "listen_count": 46,
-          "unique_tracks": 23,
-          "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
           "artist": "Eyal Talmudi/ Roy Chen",
           "album": "Saved My Eyes From Tears",
           "listen_count": 33,
@@ -732,32 +698,18 @@
           "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
-          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
-          "album": "Life & Fire",
+          "artist": "Amir Bresler",
+          "album": "See What Happens",
           "listen_count": 23,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-02T02:26:28Z"
-        },
-        {
-          "artist": "Rejoicer",
-          "album": "California Space Craft",
-          "listen_count": 20,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-17T21:20:59Z"
+          "unique_tracks": 23,
+          "last_listened_at_utc": "2026-11-17T20:04:51Z"
         },
         {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 18,
-          "unique_tracks": 18,
-          "last_listened_at_utc": "2026-12-14T22:27:27Z"
-        },
-        {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 16,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-01T01:47:50Z"
+          "listen_count": 19,
+          "unique_tracks": 19,
+          "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
           "artist": "Yoni Mayraz",
@@ -774,13 +726,6 @@
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
         },
         {
-          "artist": "Rejoicer",
-          "album": "While You Are There",
-          "listen_count": 13,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-17T21:56:42Z"
-        },
-        {
           "artist": "Buttering Trio",
           "album": "Foursome",
           "listen_count": 12,
@@ -788,11 +733,11 @@
           "last_listened_at_utc": "2026-11-22T23:41:52Z"
         },
         {
-          "artist": "Rejoicer",
-          "album": "This Is Reasonable",
+          "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
+          "album": "Life & Fire",
           "listen_count": 12,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-16T00:04:20Z"
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-12-02T02:26:28Z"
         },
         {
           "artist": "Michael Bublé",
@@ -830,11 +775,25 @@
           "last_listened_at_utc": "2026-11-22T14:45:23Z"
         },
         {
+          "artist": "Rejoicer",
+          "album": "California Space Craft",
+          "listen_count": 10,
+          "unique_tracks": 10,
+          "last_listened_at_utc": "2026-11-17T21:20:59Z"
+        },
+        {
           "artist": "Tsuyoshi Yamamoto Trio",
           "album": "Falling in Love with Love",
           "listen_count": 10,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-12-06T21:35:38Z"
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 9,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T01:13:21Z"
         },
         {
           "artist": "Oscar Peterson",
@@ -858,11 +817,25 @@
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 8,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-01T01:47:50Z"
+        },
+        {
           "artist": "Anouar Brahem",
           "album": "The Astounding Eyes Of Rita",
           "listen_count": 8,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-06T19:12:31Z"
+        },
+        {
+          "artist": "Rejoicer",
+          "album": "While You Are There",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-11-17T21:56:42Z"
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -898,13 +871,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-10T01:29:37Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 6,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-15T01:03:34Z"
         },
         {
           "artist": "Thelonious Monk Septet",
@@ -1012,13 +978,6 @@
           "last_listened_at_utc": "2026-12-06T18:34:31Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "House of Arches",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-15T20:08:25Z"
-        },
-        {
           "artist": "Brothers Of My Uncle",
           "album": "Saucy Experiments",
           "listen_count": 2,
@@ -1061,25 +1020,11 @@
           "last_listened_at_utc": "2026-11-22T14:07:34Z"
         },
         {
-          "artist": "Peter Somuah",
-          "album": "Outer Space",
-          "listen_count": 2,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:22:26Z"
-        },
-        {
           "artist": "Rejoicer",
           "album": "Voodoo at Home",
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-23T00:14:26Z"
-        },
-        {
-          "artist": "Sultan Stevenson",
-          "album": "Faithful One",
-          "listen_count": 2,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
           "artist": "Tatran & Eyal Talmudi",
@@ -1229,13 +1174,6 @@
           "last_listened_at_utc": "2026-12-05T19:03:21Z"
         },
         {
-          "artist": "Enzo Orefice Trio",
-          "album": "On the Journey, Pt. 5",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-15T19:55:46Z"
-        },
-        {
           "artist": "Erik von Spreckelsen / Marek Konarski",
           "album": "Friendship",
           "listen_count": 1,
@@ -1318,13 +1256,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:58:22Z"
-        },
-        {
-          "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
-          "album": "Corridors",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-15T19:50:50Z"
         },
         {
           "artist": "Kenny Barron Trio",
@@ -1460,6 +1391,13 @@
           "last_listened_at_utc": "2026-11-24T20:40:14Z"
         },
         {
+          "artist": "Peter Somuah",
+          "album": "Outer Space",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-01T01:22:26Z"
+        },
+        {
           "artist": "Project Gemini",
           "album": "The Children Of Scorpio",
           "listen_count": 1,
@@ -1474,18 +1412,18 @@
           "last_listened_at_utc": "2026-12-12T13:12:51Z"
         },
         {
-          "artist": "Roni Eytan",
-          "album": "Melody People",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-15T22:32:56Z"
-        },
-        {
           "artist": "Studio Rio",
           "album": "Studio Rio Presents: The Brazil Connection (Studio Rio Version)",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T22:03:29Z"
+        },
+        {
+          "artist": "Sultan Stevenson",
+          "album": "Faithful One",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
           "artist": "Sébastien Lovato",
@@ -1514,13 +1452,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:35:43Z"
-        },
-        {
-          "artist": "Totalement Sublime",
-          "album": "Parhélie",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-16T00:08:46Z"
         },
         {
           "artist": "Trio Tapestry",
@@ -1581,14 +1512,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1989,
-      "unique_artists": 330,
-      "unique_albums": 378,
+      "listen_count": 1974,
+      "unique_artists": 327,
+      "unique_albums": 374,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Bob Dylan",
-          "listen_count": 87
+          "listen_count": 88
         },
         {
           "artist": "Amir Bresler",
@@ -1704,10 +1635,6 @@
         },
         {
           "artist": "Haggai Cohen-Milo",
-          "listen_count": 14
-        },
-        {
-          "artist": "Sagol 59",
           "listen_count": 14
         },
         {
@@ -1831,6 +1758,10 @@
           "listen_count": 9
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 9
+        },
+        {
           "artist": "Little Simz",
           "listen_count": 9
         },
@@ -1936,14 +1867,6 @@
         },
         {
           "artist": "Hank Mobley",
-          "listen_count": 6
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 6
-        },
-        {
-          "artist": "Julian Lage",
           "listen_count": 6
         },
         {
@@ -2096,6 +2019,10 @@
         },
         {
           "artist": "Joshua Redman",
+          "listen_count": 3
+        },
+        {
+          "artist": "Julian Lage",
           "listen_count": 3
         },
         {
@@ -2883,15 +2810,7 @@
           "listen_count": 1
         },
         {
-          "artist": "אביב גדג׳",
-          "listen_count": 1
-        },
-        {
           "artist": "אסף תלמודי / יונתן אלבלק / Shuli Rand / רביד כחלני / שי צברי",
-          "listen_count": 1
-        },
-        {
-          "artist": "נצ׳י נצ׳",
           "listen_count": 1
         },
         {
@@ -3057,17 +2976,17 @@
         },
         {
           "artist": "Bob Dylan",
+          "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
+          "listen_count": 19,
+          "unique_tracks": 19,
+          "last_listened_at_utc": "2026-12-15T15:39:12Z"
+        },
+        {
+          "artist": "Bob Dylan",
           "album": "The Rolling Thunder Revue 1976: Fort Collins Colorado, May 23rd (Live at Hughes Stadium, Colorado State University, Fort Collins, CO - May 23, 1976)",
           "listen_count": 19,
           "unique_tracks": 19,
           "last_listened_at_utc": "2026-11-13T02:39:43Z"
-        },
-        {
-          "artist": "Bob Dylan",
-          "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 18,
-          "unique_tracks": 18,
-          "last_listened_at_utc": "2026-12-14T22:27:27Z"
         },
         {
           "artist": "Amir Bresler",
@@ -3110,13 +3029,6 @@
           "listen_count": 14,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
-        },
-        {
-          "artist": "Sagol 59",
-          "album": "שני הצדדים של סגול 59",
-          "listen_count": 14,
-          "unique_tracks": 14,
-          "last_listened_at_utc": "2026-09-16T20:41:32Z"
         },
         {
           "artist": "The Raconteurs",
@@ -3406,6 +3318,13 @@
           "last_listened_at_utc": "2026-10-13T22:35:21Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 9,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T01:13:21Z"
+        },
+        {
           "artist": "Oscar Peterson",
           "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
           "listen_count": 9,
@@ -3628,13 +3547,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-09-27T23:08:27Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 6,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-15T01:03:34Z"
         },
         {
           "artist": "Michael Kiwanuka",
@@ -3971,13 +3883,6 @@
           "listen_count": 3,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-08T01:40:51Z"
-        },
-        {
-          "artist": "Julian Lage",
-          "album": "Speak To Me",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-16T23:11:55Z"
         },
         {
           "artist": "Kimiko Kasai & Kosuke Mine Quartet",
@@ -5506,13 +5411,6 @@
           "last_listened_at_utc": "2026-10-03T12:13:31Z"
         },
         {
-          "artist": "אביב גדג׳",
-          "album": "עולם מופלא איפה אתה",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-16T12:37:55Z"
-        },
-        {
           "artist": "אסף תלמודי / יונתן אלבלק / Shuli Rand / רביד כחלני / שי צברי",
           "album": "הללו (מתוך הסרט \"אגדת חורבן\")",
           "listen_count": 1,
@@ -5525,13 +5423,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-19T23:05:51Z"
-        },
-        {
-          "artist": "נצ׳י נצ׳",
-          "album": "שפל וגאות",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-16T12:42:46Z"
         },
         {
           "artist": "原神玲",
@@ -5558,6 +5449,89 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1797383601,
+      "listened_at_utc": "2026-12-16T01:13:21Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Now's the Time",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "f0a7c7c3-af2a-4586-8b4b-2d666a999e27",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797382636,
+      "listened_at_utc": "2026-12-16T00:57:16Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Midnight Sugar",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "dc81fad2-9604-44cb-b2e1-ca32436856f6",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797382067,
+      "listened_at_utc": "2026-12-16T00:47:47Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Polka Dots and Moonbeams",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "de67256b-429a-4bad-b4ee-fddab67a44f2",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797349152,
+      "listened_at_utc": "2026-12-15T15:39:12Z",
+      "artist": "Bob Dylan",
+      "track": "Idiot Wind (Live at Hughes Stadium, Colorado State University, Fort Collins, CO - May 23, 1976)",
+      "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
+      "musicbrainz": {
+        "artist_mbids": [
+          "72c536dc-7137-4477-a521-567eeb840fa8"
+        ],
+        "release_mbid": "6ef11349-72b6-4e9b-a497-a6e7c3746ab1"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1797298208,
       "listened_at_utc": "2026-12-15T01:30:08Z",
@@ -42199,250 +42173,6 @@
       "track": "מערך התקפי",
       "album": "מיץ למקס",
       "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789600315,
-      "listened_at_utc": "2026-09-16T23:11:55Z",
-      "artist": "Julian Lage",
-      "track": "Omission",
-      "album": "Speak To Me",
-      "musicbrainz": {
-        "artist_mbids": [
-          "c116b504-ce24-4264-96dc-d10a7458236f"
-        ],
-        "recording_mbid": "05269087-15d0-499d-a147-4220f27606c1",
-        "release_mbid": "ad5e8247-7dbf-4699-a279-3be42f29b0d6",
-        "release_group_mbid": "c2faac6d-85ca-4d6b-9b34-514065aa5772"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789599945,
-      "listened_at_utc": "2026-09-16T23:05:45Z",
-      "artist": "Julian Lage",
-      "track": "Northern Shuffle",
-      "album": "Speak To Me",
-      "musicbrainz": {
-        "artist_mbids": [
-          "c116b504-ce24-4264-96dc-d10a7458236f"
-        ],
-        "recording_mbid": "566be335-c37e-4ddf-a9a4-e5db19b3fbd9",
-        "release_mbid": "ad5e8247-7dbf-4699-a279-3be42f29b0d6",
-        "release_group_mbid": "c2faac6d-85ca-4d6b-9b34-514065aa5772"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789599803,
-      "listened_at_utc": "2026-09-16T23:03:23Z",
-      "artist": "Julian Lage",
-      "track": "Hymnal",
-      "album": "Speak To Me",
-      "musicbrainz": {
-        "artist_mbids": [
-          "c116b504-ce24-4264-96dc-d10a7458236f"
-        ],
-        "recording_mbid": "c4cbfa4b-d341-4f7b-99b5-2fb201616c53",
-        "release_mbid": "ad5e8247-7dbf-4699-a279-3be42f29b0d6",
-        "release_group_mbid": "c2faac6d-85ca-4d6b-9b34-514065aa5772"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789591292,
-      "listened_at_utc": "2026-09-16T20:41:32Z",
-      "artist": "Sagol 59",
-      "track": "ביג בן",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789591092,
-      "listened_at_utc": "2026-09-16T20:38:12Z",
-      "artist": "Sagol 59",
-      "track": "ציידי הצבעים",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789590753,
-      "listened_at_utc": "2026-09-16T20:32:33Z",
-      "artist": "Sagol 59",
-      "track": "רק חול",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789590462,
-      "listened_at_utc": "2026-09-16T20:27:42Z",
-      "artist": "Sagol 59",
-      "track": "נשיקת אשת העכביש",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789590414,
-      "listened_at_utc": "2026-09-16T20:26:54Z",
-      "artist": "Sagol 59",
-      "track": "(הדור הבא, פרק III)",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789590167,
-      "listened_at_utc": "2026-09-16T20:22:47Z",
-      "artist": "Sagol 59",
-      "track": "נחשים",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789590092,
-      "listened_at_utc": "2026-09-16T20:21:32Z",
-      "artist": "Sagol 59",
-      "track": "(גבר)",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789589811,
-      "listened_at_utc": "2026-09-16T20:16:51Z",
-      "artist": "Sagol 59",
-      "track": "שיר אהבה",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789589635,
-      "listened_at_utc": "2026-09-16T20:13:55Z",
-      "artist": "Sagol 59",
-      "track": "היפ הופ מודל 87׳",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789589452,
-      "listened_at_utc": "2026-09-16T20:10:52Z",
-      "artist": "Sagol 59",
-      "track": "סיפור ילדים",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789589372,
-      "listened_at_utc": "2026-09-16T20:09:32Z",
-      "artist": "Sagol 59",
-      "track": "(שיחת טלפון)",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789589130,
-      "listened_at_utc": "2026-09-16T20:05:30Z",
-      "artist": "Sagol 59",
-      "track": "מה אני צריך לעשות?",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789588887,
-      "listened_at_utc": "2026-09-16T20:01:27Z",
-      "artist": "Sagol 59",
-      "track": "יום יפה",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789588819,
-      "listened_at_utc": "2026-09-16T20:00:19Z",
-      "artist": "Sagol 59",
-      "track": "כניסה",
-      "album": "שני הצדדים של סגול 59",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789562566,
-      "listened_at_utc": "2026-09-16T12:42:46Z",
-      "artist": "נצ׳י נצ׳",
-      "track": "לפעמים",
-      "album": "שפל וגאות",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "84e5e93b-9318-42cd-968e-acb8821c35bf",
-        "release_mbid": "537df150-4a07-4983-b054-b7fee915b574",
-        "release_group_mbid": "baacfb44-df24-40de-b2e2-e322a80f3422"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789562275,
-      "listened_at_utc": "2026-09-16T12:37:55Z",
-      "artist": "אביב גדג׳",
-      "track": "מלאכים לידי",
-      "album": "עולם מופלא איפה אתה",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5af8f918-132a-4834-8452-fbc2eb8dd14b"
-        ],
-        "recording_mbid": "ed74186f-4b32-4169-a6c6-110eafb2d7d2",
-        "release_mbid": "c42898f7-0871-473e-b8fb-95b7e5b9a47c",
-        "release_group_mbid": "a96344f1-f470-4e13-ac82-cf3905440105"
-      },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
       ]
