@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-16T19:30:44Z",
+  "generated_at_utc": "2026-12-17T15:53:08Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-17T19:30:44Z",
-    "through_utc": "2026-12-16T19:30:44Z",
+    "from_utc": "2026-09-18T15:53:08Z",
+    "through_utc": "2026-12-17T15:53:08Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3787,
-    "deduplicated_listen_count": 1973,
-    "duplicates_removed": 1814,
-    "oldest_listen_utc": "2026-09-17T19:55:44Z",
-    "newest_listen_utc": "2026-12-16T18:42:31Z"
+    "raw_listen_count": 3793,
+    "deduplicated_listen_count": 1970,
+    "duplicates_removed": 1823,
+    "oldest_listen_utc": "2026-09-18T21:49:19Z",
+    "newest_listen_utc": "2026-12-17T02:54:31Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 77,
-      "unique_artists": 16,
-      "unique_albums": 16,
+      "listen_count": 56,
+      "unique_artists": 13,
+      "unique_albums": 13,
       "listens_without_album": 0,
       "artists": [
         {
@@ -42,20 +42,12 @@
           "listen_count": 12
         },
         {
-          "artist": "Yaron Herman Trio",
-          "listen_count": 11
-        },
-        {
-          "artist": "Bill Evans Trio",
-          "listen_count": 6
-        },
-        {
-          "artist": "Dudu Tassa & Jonny Greenwood",
-          "listen_count": 5
-        },
-        {
           "artist": "Takeshi Inomata",
           "listen_count": 5
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 4
         },
         {
           "artist": "John Coltrane",
@@ -66,15 +58,11 @@
           "listen_count": 3
         },
         {
-          "artist": "Bobo Stenson Trio",
-          "listen_count": 3
-        },
-        {
           "artist": "Hideto Kanai Group",
           "listen_count": 3
         },
         {
-          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
+          "artist": "George Otsuka",
           "listen_count": 1
         },
         {
@@ -90,11 +78,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Return to Forever featuring Chick Corea",
+          "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
-          "artist": "Shalosh",
+          "artist": "Return to Forever featuring Chick Corea",
           "listen_count": 1
         }
       ],
@@ -114,32 +102,18 @@
           "last_listened_at_utc": "2026-12-16T18:42:31Z"
         },
         {
-          "artist": "Yaron Herman Trio",
-          "album": "Muse",
-          "listen_count": 11,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-09T22:02:56Z"
-        },
-        {
-          "artist": "Bill Evans Trio",
-          "album": "At Shelly's Manne-Hole  [Live in Hollywood, CA/May 14 & 19, 1963]",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-10T01:29:37Z"
-        },
-        {
-          "artist": "Dudu Tassa & Jonny Greenwood",
-          "album": "Jarak Qaribak: Jalsa",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-10T02:15:13Z"
-        },
-        {
           "artist": "Takeshi Inomata",
           "album": "The Dialogue",
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-11T23:45:15Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-17T02:45:34Z"
         },
         {
           "artist": "John Coltrane",
@@ -156,13 +130,6 @@
           "last_listened_at_utc": "2026-12-11T19:09:24Z"
         },
         {
-          "artist": "Bobo Stenson Trio",
-          "album": "Cantando",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-10T02:32:05Z"
-        },
-        {
           "artist": "Hideto Kanai Group",
           "album": "Q",
           "listen_count": 3,
@@ -170,11 +137,11 @@
           "last_listened_at_utc": "2026-12-12T19:54:14Z"
         },
         {
-          "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
-          "album": "\"M\"",
+          "artist": "George Otsuka",
+          "album": "Go On",
           "listen_count": 1,
           "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-09T21:05:43Z"
+          "last_listened_at_utc": "2026-12-17T02:01:56Z"
         },
         {
           "artist": "Isao Suzuki Trio",
@@ -198,25 +165,25 @@
           "last_listened_at_utc": "2026-12-11T18:43:28Z"
         },
         {
+          "artist": "Masaru Imada Quartet",
+          "album": "Now!!",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-17T02:54:31Z"
+        },
+        {
           "artist": "Return to Forever featuring Chick Corea",
           "album": "Return To The Seventh Galaxy",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-12T13:12:51Z"
-        },
-        {
-          "artist": "Shalosh",
-          "album": "Onwards and Upwards",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-09T20:57:35Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 536,
-      "unique_artists": 111,
-      "unique_albums": 119,
+      "listen_count": 532,
+      "unique_artists": 114,
+      "unique_albums": 122,
       "listens_without_album": 0,
       "artists": [
         {
@@ -232,16 +199,16 @@
           "listen_count": 31
         },
         {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "listen_count": 28
-        },
-        {
           "artist": "Rejoicer",
           "listen_count": 20
         },
         {
           "artist": "Bob Dylan",
           "listen_count": 19
+        },
+        {
+          "artist": "Rejoicer & Eyal Talmudi",
+          "listen_count": 18
         },
         {
           "artist": "Buttering Trio",
@@ -345,6 +312,10 @@
         },
         {
           "artist": "Eyal Talmudi",
+          "listen_count": 4
+        },
+        {
+          "artist": "George Otsuka Quintet",
           "listen_count": 4
         },
         {
@@ -492,6 +463,10 @@
           "listen_count": 1
         },
         {
+          "artist": "George Otsuka",
+          "listen_count": 1
+        },
+        {
           "artist": "Greg Surmacz",
           "listen_count": 1
         },
@@ -573,6 +548,10 @@
         },
         {
           "artist": "Masako Ohta, Matthias Lindermayr",
+          "listen_count": 1
+        },
+        {
+          "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
@@ -687,18 +666,18 @@
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "album": "The Audience",
-          "listen_count": 28,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-22T13:46:08Z"
-        },
-        {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
           "listen_count": 19,
           "unique_tracks": 19,
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
+        },
+        {
+          "artist": "Rejoicer & Eyal Talmudi",
+          "album": "The Audience",
+          "listen_count": 18,
+          "unique_tracks": 10,
+          "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
           "artist": "Yoni Mayraz",
@@ -902,6 +881,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-17T02:45:34Z"
         },
         {
           "artist": "John Coltrane",
@@ -1191,6 +1177,13 @@
           "last_listened_at_utc": "2026-12-07T00:09:58Z"
         },
         {
+          "artist": "George Otsuka",
+          "album": "Go On",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-17T02:01:56Z"
+        },
+        {
           "artist": "Greg Surmacz",
           "album": "Building Beyond The Sky",
           "listen_count": 1,
@@ -1336,6 +1329,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:52:20Z"
+        },
+        {
+          "artist": "Masaru Imada Quartet",
+          "album": "Now!!",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-17T02:54:31Z"
         },
         {
           "artist": "Matthias Lindermayr",
@@ -1501,9 +1501,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1973,
-      "unique_artists": 327,
-      "unique_albums": 374,
+      "listen_count": 1970,
+      "unique_artists": 329,
+      "unique_albums": 375,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1551,12 +1551,12 @@
           "listen_count": 38
         },
         {
-          "artist": "Cameron Winter",
+          "artist": "Diana Krall",
           "listen_count": 36
         },
         {
-          "artist": "Diana Krall",
-          "listen_count": 36
+          "artist": "Cameron Winter",
+          "listen_count": 33
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -1619,10 +1619,6 @@
           "listen_count": 16
         },
         {
-          "artist": "רביד פלוטניק",
-          "listen_count": 15
-        },
-        {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
         },
@@ -1672,6 +1668,10 @@
         },
         {
           "artist": "Thee Sacred Souls",
+          "listen_count": 12
+        },
+        {
+          "artist": "רביד פלוטניק",
           "listen_count": 12
         },
         {
@@ -1927,6 +1927,10 @@
           "listen_count": 4
         },
         {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 4
+        },
+        {
           "artist": "Hailu Mergia",
           "listen_count": 4
         },
@@ -2020,10 +2024,6 @@
         },
         {
           "artist": "Nala Sinephro",
-          "listen_count": 3
-        },
-        {
-          "artist": "Shabak Samech",
           "listen_count": 3
         },
         {
@@ -2363,6 +2363,10 @@
           "listen_count": 1
         },
         {
+          "artist": "George Otsuka",
+          "listen_count": 1
+        },
+        {
           "artist": "Gonzalo Rubalcaba, Ron Carter & Jack DeJohnette",
           "listen_count": 1
         },
@@ -2532,6 +2536,10 @@
         },
         {
           "artist": "Masako Ohta, Matthias Lindermayr",
+          "listen_count": 1
+        },
+        {
+          "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
@@ -3398,13 +3406,6 @@
           "last_listened_at_utc": "2026-11-21T18:12:17Z"
         },
         {
-          "artist": "רביד פלוטניק",
-          "album": "Ve'Achshav La'Helek Ha'Omanuti",
-          "listen_count": 8,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-10-19T23:32:45Z"
-        },
-        {
           "artist": "Charles Mingus",
           "album": "Oh Yeah",
           "listen_count": 7,
@@ -3671,11 +3672,25 @@
           "last_listened_at_utc": "2026-10-22T21:08:20Z"
         },
         {
+          "artist": "רביד פלוטניק",
+          "album": "Ve'Achshav La'Helek Ha'Omanuti",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-10-19T23:32:45Z"
+        },
+        {
           "artist": "Buttering Trio",
           "album": "Threesome",
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-17T02:45:34Z"
         },
         {
           "artist": "Hailu Mergia",
@@ -3790,13 +3805,6 @@
           "last_listened_at_utc": "2026-12-10T02:32:05Z"
         },
         {
-          "artist": "Cameron Winter",
-          "album": "Heavy Metal",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-18T12:47:15Z"
-        },
-        {
           "artist": "Djo",
           "album": "DECIDE",
           "listen_count": 3,
@@ -3886,13 +3894,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-10-13T20:48:09Z"
-        },
-        {
-          "artist": "Shabak Samech",
-          "album": "כנען 2000",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-17T21:23:12Z"
         },
         {
           "artist": "Sissoko Segal Parisien Peirani",
@@ -4560,6 +4561,13 @@
           "last_listened_at_utc": "2026-12-07T00:09:58Z"
         },
         {
+          "artist": "George Otsuka",
+          "album": "Go On",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-17T02:01:56Z"
+        },
+        {
           "artist": "Gonzalo Rubalcaba, Ron Carter & Jack DeJohnette",
           "album": "Skyline",
           "listen_count": 1,
@@ -4880,6 +4888,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:52:20Z"
+        },
+        {
+          "artist": "Masaru Imada Quartet",
+          "album": "Now!!",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-17T02:54:31Z"
         },
         {
           "artist": "Matthias Lindermayr",
@@ -5439,6 +5454,117 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1797476071,
+      "listened_at_utc": "2026-12-17T02:54:31Z",
+      "artist": "Masaru Imada Quartet",
+      "track": "Gehi Dorian",
+      "album": "Now!!",
+      "musicbrainz": {
+        "artist_mbids": [
+          "7ca68f76-6727-4d8d-84ee-0a4ba98c2dff"
+        ],
+        "release_mbid": "f0ba5644-5138-4279-ae57-af23039c2e97",
+        "recording_mbid": "8288dd83-4677-4445-b6a8-c68069093f1d",
+        "release_group_mbid": "9399fb76-ccf0-47b9-af7e-6dcc18e03636"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797475534,
+      "listened_at_utc": "2026-12-17T02:45:34Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Naima",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "recording_mbid": "625f0913-bcae-40f6-be2f-74f9b84f54a2",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797474826,
+      "listened_at_utc": "2026-12-17T02:33:46Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Mustard Pot",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "recording_mbid": "af957137-8330-4fd5-95d3-6d89355c1de0",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797473998,
+      "listened_at_utc": "2026-12-17T02:19:58Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Little Island",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "recording_mbid": "a003da57-3859-40ab-bb38-cae8a1fe7b6d",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797473533,
+      "listened_at_utc": "2026-12-17T02:12:13Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Physical Structure",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "recording_mbid": "32c0d85d-f50a-438b-95ae-bc740ca37bae",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797472916,
+      "listened_at_utc": "2026-12-17T02:01:56Z",
+      "artist": "George Otsuka",
+      "track": "Go On",
+      "album": "Go On",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d9ea8995-14b9-4f01-9ca3-9d2a5ad2423a"
+        ]
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1797446551,
       "listened_at_utc": "2026-12-16T18:42:31Z",
       "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
@@ -5456,7 +5582,8 @@
         "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5477,7 +5604,8 @@
         "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5498,7 +5626,8 @@
         "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -42046,140 +42175,6 @@
         "recording_mbid": "c9cfbe3a-36d2-48ba-9ffb-e9a24aca01d0",
         "release_mbid": "12422138-601d-4e18-9561-fae645bf9a55",
         "release_group_mbid": "a6b20f74-0fa1-32ee-8d8d-1adfd8d5406a"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789735635,
-      "listened_at_utc": "2026-09-18T12:47:15Z",
-      "artist": "Cameron Winter",
-      "track": "Love Takes Miles",
-      "album": "Heavy Metal",
-      "musicbrainz": {
-        "artist_mbids": [
-          "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb"
-        ],
-        "recording_mbid": "ba33d7c6-7165-487f-9944-6f4612b3d9c0",
-        "release_mbid": "b651bdf6-b781-4f8d-acb6-0054410b2cec",
-        "release_group_mbid": "a9b6e76b-190b-4802-b120-ddef0fd852b7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789735437,
-      "listened_at_utc": "2026-09-18T12:43:57Z",
-      "artist": "Cameron Winter",
-      "track": "Nausicaä (Love Will Be Revealed)",
-      "album": "Heavy Metal",
-      "musicbrainz": {
-        "artist_mbids": [
-          "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb"
-        ],
-        "recording_mbid": "037fa341-ec24-4e01-8178-41474505c821",
-        "release_mbid": "b651bdf6-b781-4f8d-acb6-0054410b2cec",
-        "release_group_mbid": "a9b6e76b-190b-4802-b120-ddef0fd852b7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789735185,
-      "listened_at_utc": "2026-09-18T12:39:45Z",
-      "artist": "Cameron Winter",
-      "track": "The Rolling Stones",
-      "album": "Heavy Metal",
-      "musicbrainz": {
-        "artist_mbids": [
-          "79c6b6f4-cb92-4f03-a1ef-82e7aa4eddbb"
-        ],
-        "recording_mbid": "88f3df3d-a016-4c4c-a370-ef20018a0428",
-        "release_mbid": "b651bdf6-b781-4f8d-acb6-0054410b2cec",
-        "release_group_mbid": "a9b6e76b-190b-4802-b120-ddef0fd852b7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789680192,
-      "listened_at_utc": "2026-09-17T21:23:12Z",
-      "artist": "Shabak Samech",
-      "track": "קרטון לילה",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789679954,
-      "listened_at_utc": "2026-09-17T21:19:14Z",
-      "artist": "Shabak Samech",
-      "track": "הנה זה בא",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789679730,
-      "listened_at_utc": "2026-09-17T21:15:30Z",
-      "artist": "Shabak Samech",
-      "track": "נופל וקם",
-      "album": "כנען 2000",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789675459,
-      "listened_at_utc": "2026-09-17T20:04:19Z",
-      "artist": "רביד פלוטניק",
-      "track": "מדינת משטרה",
-      "album": "Ve'Achshav La'Helek Ha'Omanuti",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "a52985a7-7e78-451a-910f-7c87f7710013",
-        "release_mbid": "800eca14-bb61-4b88-a655-555eafb082cb",
-        "release_group_mbid": "ee9dbc29-e659-40ba-b981-015cefe68acd"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789675174,
-      "listened_at_utc": "2026-09-17T19:59:34Z",
-      "artist": "רביד פלוטניק",
-      "track": "אמונה עיוורת",
-      "album": "Ve'Achshav La'Helek Ha'Omanuti",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789674944,
-      "listened_at_utc": "2026-09-17T19:55:44Z",
-      "artist": "רביד פלוטניק",
-      "track": "שווארמה",
-      "album": "Ve'Achshav La'Helek Ha'Omanuti",
-      "musicbrainz": {
-        "artist_mbids": [
-          "2e1a029a-5157-407c-9cab-1e0e302b3274"
-        ],
-        "recording_mbid": "a54180d5-e51d-448d-95a0-ded8d5c02e25",
-        "release_mbid": "800eca14-bb61-4b88-a655-555eafb082cb",
-        "release_group_mbid": "ee9dbc29-e659-40ba-b981-015cefe68acd"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
