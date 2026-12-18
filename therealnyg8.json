@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-17T15:53:08Z",
+  "generated_at_utc": "2026-12-18T15:51:10Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-18T15:53:08Z",
-    "through_utc": "2026-12-17T15:53:08Z",
+    "from_utc": "2026-09-19T15:51:10Z",
+    "through_utc": "2026-12-18T15:51:10Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3793,
-    "deduplicated_listen_count": 1970,
-    "duplicates_removed": 1823,
-    "oldest_listen_utc": "2026-09-18T21:49:19Z",
-    "newest_listen_utc": "2026-12-17T02:54:31Z"
+    "raw_listen_count": 3781,
+    "deduplicated_listen_count": 1953,
+    "duplicates_removed": 1828,
+    "oldest_listen_utc": "2026-09-19T18:31:37Z",
+    "newest_listen_utc": "2026-12-18T02:52:44Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,7 +28,7 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 56,
+      "listen_count": 61,
       "unique_artists": 13,
       "unique_albums": 13,
       "listens_without_album": 0,
@@ -43,7 +43,7 @@
         },
         {
           "artist": "Takeshi Inomata",
-          "listen_count": 5
+          "listen_count": 10
         },
         {
           "artist": "George Otsuka Quintet",
@@ -104,9 +104,9 @@
         {
           "artist": "Takeshi Inomata",
           "album": "The Dialogue",
-          "listen_count": 5,
+          "listen_count": 10,
           "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-11T23:45:15Z"
+          "last_listened_at_utc": "2026-12-18T02:52:44Z"
         },
         {
           "artist": "George Otsuka Quintet",
@@ -181,9 +181,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 532,
-      "unique_artists": 114,
-      "unique_albums": 122,
+      "listen_count": 513,
+      "unique_artists": 113,
+      "unique_albums": 118,
       "listens_without_album": 0,
       "artists": [
         {
@@ -197,10 +197,6 @@
         {
           "artist": "Time Grove",
           "listen_count": 31
-        },
-        {
-          "artist": "Rejoicer",
-          "listen_count": 20
         },
         {
           "artist": "Bob Dylan",
@@ -225,6 +221,10 @@
         {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
+        },
+        {
+          "artist": "Takeshi Inomata",
+          "listen_count": 13
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
@@ -271,10 +271,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Takeshi Inomata",
-          "listen_count": 8
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -289,10 +285,6 @@
         {
           "artist": "Nitai Hershkovits",
           "listen_count": 7
-        },
-        {
-          "artist": "Amir Bresler",
-          "listen_count": 6
         },
         {
           "artist": "Bill Evans Trio",
@@ -367,6 +359,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Rejoicer",
+          "listen_count": 2
+        },
+        {
           "artist": "Tatran & Eyal Talmudi",
           "listen_count": 2
         },
@@ -384,6 +380,10 @@
         },
         {
           "artist": "Alina Bzhezhinska & HipHarpCollective",
+          "listen_count": 1
+        },
+        {
+          "artist": "Amir Bresler",
           "listen_count": 1
         },
         {
@@ -637,10 +637,6 @@
         {
           "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
           "listen_count": 1
-        },
-        {
-          "artist": "אסף תלמודי / יונתן אלבלק / Shuli Rand / רביד כחלני / שי צברי",
-          "listen_count": 1
         }
       ],
       "albums": [
@@ -750,11 +746,11 @@
           "last_listened_at_utc": "2026-11-22T14:45:23Z"
         },
         {
-          "artist": "Rejoicer",
-          "album": "California Space Craft",
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
           "listen_count": 10,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-17T21:20:59Z"
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-18T02:52:44Z"
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -790,13 +786,6 @@
           "listen_count": 8,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-06T19:12:31Z"
-        },
-        {
-          "artist": "Rejoicer",
-          "album": "While You Are There",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-17T21:56:42Z"
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -841,13 +830,6 @@
           "last_listened_at_utc": "2026-12-08T02:33:33Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "See What Happens",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-11-17T20:04:51Z"
-        },
-        {
           "artist": "Dudu Tassa & Jonny Greenwood",
           "album": "Jarak Qaribak: Jalsa",
           "listen_count": 5,
@@ -860,13 +842,6 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-06T19:51:28Z"
-        },
-        {
-          "artist": "Takeshi Inomata",
-          "album": "The Dialogue",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-11T23:45:15Z"
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -1490,20 +1465,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-22T13:58:44Z"
-        },
-        {
-          "artist": "אסף תלמודי / יונתן אלבלק / Shuli Rand / רביד כחלני / שי צברי",
-          "album": "הללו (מתוך הסרט \"אגדת חורבן\")",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-17T21:24:22Z"
         }
       ]
     },
     "last_90_days": {
-      "listen_count": 1970,
-      "unique_artists": 329,
-      "unique_albums": 375,
+      "listen_count": 1953,
+      "unique_artists": 326,
+      "unique_albums": 372,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1535,10 +1503,6 @@
           "listen_count": 43
         },
         {
-          "artist": "Haruomi Hosono",
-          "listen_count": 43
-        },
-        {
           "artist": "טונה",
           "listen_count": 43
         },
@@ -1563,6 +1527,10 @@
           "listen_count": 33
         },
         {
+          "artist": "Haruomi Hosono",
+          "listen_count": 33
+        },
+        {
           "artist": "Miles Davis",
           "listen_count": 31
         },
@@ -1577,10 +1545,6 @@
         {
           "artist": "Fine",
           "listen_count": 25
-        },
-        {
-          "artist": "Sonny Rollins",
-          "listen_count": 24
         },
         {
           "artist": "Djo",
@@ -1600,6 +1564,10 @@
         },
         {
           "artist": "Fontaines D.C.",
+          "listen_count": 19
+        },
+        {
+          "artist": "Sonny Rollins",
           "listen_count": 19
         },
         {
@@ -1640,6 +1608,10 @@
         },
         {
           "artist": "Roy Hargrove Quintet",
+          "listen_count": 13
+        },
+        {
+          "artist": "Takeshi Inomata",
           "listen_count": 13
         },
         {
@@ -1791,10 +1763,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Takeshi Inomata",
-          "listen_count": 8
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -1884,10 +1852,6 @@
         },
         {
           "artist": "Dudu Tassa & Jonny Greenwood",
-          "listen_count": 5
-        },
-        {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
           "listen_count": 5
         },
         {
@@ -2287,10 +2251,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Dave Young",
-          "listen_count": 1
-        },
-        {
           "artist": "David Enhco",
           "listen_count": 1
         },
@@ -2391,6 +2351,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
+          "listen_count": 1
+        },
+        {
           "artist": "Hideo Ichikawa Trio",
           "listen_count": 1
         },
@@ -2432,10 +2396,6 @@
         },
         {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Jimmy Smith",
           "listen_count": 1
         },
         {
@@ -2719,10 +2679,6 @@
           "listen_count": 1
         },
         {
-          "artist": "The Quartet of Charlie Parker",
-          "listen_count": 1
-        },
-        {
           "artist": "The Weather Station",
           "listen_count": 1
         },
@@ -2881,13 +2837,6 @@
           "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
-          "artist": "Haruomi Hosono",
-          "album": "Yours Sincerely",
-          "listen_count": 32,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-10-17T19:26:59Z"
-        },
-        {
           "artist": "Miles Davis",
           "album": "Kind of Blue",
           "listen_count": 31,
@@ -2928,6 +2877,13 @@
           "listen_count": 23,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
+        },
+        {
+          "artist": "Haruomi Hosono",
+          "album": "Yours Sincerely",
+          "listen_count": 22,
+          "unique_tracks": 10,
+          "last_listened_at_utc": "2026-10-17T19:26:59Z"
         },
         {
           "artist": "Diana Krall",
@@ -3012,13 +2968,6 @@
           "listen_count": 15,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-11-21T20:45:59Z"
-        },
-        {
-          "artist": "Sonny Rollins",
-          "album": "Saxophone Colossus",
-          "listen_count": 15,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-10-09T23:39:47Z"
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -3278,6 +3227,20 @@
           "listen_count": 10,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-10-22T13:26:52Z"
+        },
+        {
+          "artist": "Sonny Rollins",
+          "album": "Saxophone Colossus",
+          "listen_count": 10,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-10-09T23:39:47Z"
+        },
+        {
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
+          "listen_count": 10,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-18T02:52:44Z"
         },
         {
           "artist": "Thelonious Monk Septet",
@@ -3609,13 +3572,6 @@
           "last_listened_at_utc": "2026-09-19T18:41:41Z"
         },
         {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-          "album": "Pacific",
-          "listen_count": 5,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-09-25T20:37:14Z"
-        },
-        {
           "artist": "J Dilla",
           "album": "Donuts",
           "listen_count": 5,
@@ -3635,13 +3591,6 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-10-30T19:33:36Z"
-        },
-        {
-          "artist": "Takeshi Inomata",
-          "album": "The Dialogue",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-11T23:45:15Z"
         },
         {
           "artist": "The Fred Hersch Trio",
@@ -4428,13 +4377,6 @@
           "last_listened_at_utc": "2026-11-12T20:45:16Z"
         },
         {
-          "artist": "Dave Young",
-          "album": "Two by Two: Piano Bass Duets, Vol. I",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-18T22:29:08Z"
-        },
-        {
           "artist": "David Enhco",
           "album": "Horizons (feat. Roberto Negro, Florent Nisse & Gautier Garrigue)",
           "listen_count": 1,
@@ -4617,6 +4559,13 @@
           "last_listened_at_utc": "2026-09-19T19:53:22Z"
         },
         {
+          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
+          "album": "Pacific",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-09-25T20:37:14Z"
+        },
+        {
           "artist": "Hideo Ichikawa Trio",
           "album": "Cafe Jazz for Adults Best Brand New (Instrumental)",
           "listen_count": 1,
@@ -4692,13 +4641,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:38:18Z"
-        },
-        {
-          "artist": "Jimmy Smith",
-          "album": "The Sermon! (Rudy Van Gelder/Remastered)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-18T22:41:06Z"
         },
         {
           "artist": "Joan Chamorro / Pau García",
@@ -5247,13 +5189,6 @@
           "last_listened_at_utc": "2026-10-11T12:30:50Z"
         },
         {
-          "artist": "The Quartet of Charlie Parker",
-          "album": "Now’s The Time: The Genius Of Charlie Parker #3",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-18T22:37:59Z"
-        },
-        {
           "artist": "The Weather Station",
           "album": "How Is It That I Should Look At The Stars",
           "listen_count": 1,
@@ -5453,6 +5388,101 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1797562364,
+      "listened_at_utc": "2026-12-18T02:52:44Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with guitar",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "fa22d5e6-f8d1-47b4-a506-8c4af0b739b3",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797561469,
+      "listened_at_utc": "2026-12-18T02:37:49Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with flute",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "667d243d-8554-4959-88b5-4b6001ca433f",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797560683,
+      "listened_at_utc": "2026-12-18T02:24:43Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with vibraphone",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "87b37c03-d9d8-466c-8454-1de21ebfd663",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797560189,
+      "listened_at_utc": "2026-12-18T02:16:29Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with percussion",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "534abcaa-685f-40ca-af4e-6dbaa9b470ee",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797559894,
+      "listened_at_utc": "2026-12-18T02:11:34Z",
+      "artist": "Takeshi Inomata",
+      "track": "The dialogue with bass",
+      "album": "The Dialogue",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aff0a177-2140-46a5-a9cf-99382fe32089"
+        ],
+        "recording_mbid": "9313e1f9-9121-43c7-85c6-84d9ad93499c",
+        "release_mbid": "2738dc13-730a-4cce-9981-0c90fcf43147",
+        "release_group_mbid": "4d9753a9-69af-4025-a80a-c58ef11b32ca"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1797476071,
       "listened_at_utc": "2026-12-17T02:54:31Z",
@@ -41814,367 +41844,6 @@
         "recording_mbid": "3d6cb878-812a-466b-85cc-48b1f5310308",
         "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
         "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789827614,
-      "listened_at_utc": "2026-09-19T14:20:14Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Slack Key Rumba",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789827034,
-      "listened_at_utc": "2026-09-19T14:10:34Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Nostalgia of Island",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789826809,
-      "listened_at_utc": "2026-09-19T14:06:49Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Coral Reef",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789826566,
-      "listened_at_utc": "2026-09-19T14:02:46Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Saigono Rakuen",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789826350,
-      "listened_at_utc": "2026-09-19T13:59:10Z",
-      "artist": "Haruomi Hosono",
-      "track": "Anemo Wheel",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ec5fd0fc-0c83-4f6e-9b75-4118e0b0ecab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823792,
-      "listened_at_utc": "2026-09-19T13:16:32Z",
-      "artist": "Haruomi Hosono",
-      "track": "Figlio perduto",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "c295d338-a01d-4f4c-8207-d5b344b5afcb",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823621,
-      "listened_at_utc": "2026-09-19T13:13:41Z",
-      "artist": "Haruomi Hosono",
-      "track": "Humming \"Dream of Love\"",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d3279f69-bb8f-445b-aed0-2adc11e2e713",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823531,
-      "listened_at_utc": "2026-09-19T13:12:11Z",
-      "artist": "Haruomi Hosono",
-      "track": "To a Wild Rose",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d04c8153-2389-48a9-a5b0-b8763268bbec",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823413,
-      "listened_at_utc": "2026-09-19T13:10:13Z",
-      "artist": "Haruomi Hosono",
-      "track": "Happy Holiday",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ed4635a0-a12c-41b7-9034-5b0ef7aa4292",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823166,
-      "listened_at_utc": "2026-09-19T13:06:06Z",
-      "artist": "Haruomi Hosono",
-      "track": "Rojiura (Walking Vibration)",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "1471ee1e-5c73-4efa-9de5-022cd6b61674",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789823044,
-      "listened_at_utc": "2026-09-19T13:04:04Z",
-      "artist": "Haruomi Hosono",
-      "track": "M for Mandala",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "2bf61904-8d73-4d1c-90af-05e24af4e1e0",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789822922,
-      "listened_at_utc": "2026-09-19T13:02:02Z",
-      "artist": "Haruomi Hosono",
-      "track": "Ayurveda",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "a767c2ea-7bfa-4408-ba4f-67186d011a53",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789822810,
-      "listened_at_utc": "2026-09-19T13:00:10Z",
-      "artist": "Haruomi Hosono",
-      "track": "Sincerely",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "3d6cb878-812a-466b-85cc-48b1f5310308",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789822631,
-      "listened_at_utc": "2026-09-19T12:57:11Z",
-      "artist": "Haruomi Hosono",
-      "track": "Note of Mothership",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789771266,
-      "listened_at_utc": "2026-09-18T22:41:06Z",
-      "artist": "Jimmy Smith",
-      "track": "The Sermon (Rudy Van Gelder/Remastered)",
-      "album": "The Sermon! (Rudy Van Gelder/Remastered)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789771079,
-      "listened_at_utc": "2026-09-18T22:37:59Z",
-      "artist": "The Quartet of Charlie Parker",
-      "track": "I Remember You",
-      "album": "Now’s The Time: The Genius Of Charlie Parker #3",
-      "musicbrainz": {
-        "artist_mbids": [
-          "430dfeae-b5d7-4d36-a8a2-e9f0a8f025be"
-        ],
-        "recording_mbid": "145fdc29-eaa0-4f5e-95ae-11b48cd31859",
-        "release_mbid": "268d57d5-c006-4bca-b184-b4884b9fce34",
-        "release_group_mbid": "3f633e25-baf5-4a90-984d-92c20db70a73"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789770548,
-      "listened_at_utc": "2026-09-18T22:29:08Z",
-      "artist": "Dave Young",
-      "track": "In a Sentimental Mood",
-      "album": "Two by Two: Piano Bass Duets, Vol. I",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b3e44ccf-25af-41e8-ae4a-a4eef475e662"
-        ],
-        "recording_mbid": "e100b639-e803-47a7-9fc2-f69a088ee8f6",
-        "release_mbid": "711234e4-7c3c-4bc5-b94e-0cd231a0d765",
-        "release_group_mbid": "5bdf40f8-8167-36ce-87c1-a73b4d7101e8"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789769874,
-      "listened_at_utc": "2026-09-18T22:17:54Z",
-      "artist": "Sonny Rollins",
-      "track": "Blue 7",
-      "album": "Saxophone Colossus",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3b47247e-5b57-49b6-a0ed-bad80243802a"
-        ],
-        "recording_mbid": "8b369b80-46f1-4029-97dd-c884d1ba3b09",
-        "release_mbid": "521393d1-8710-4887-8e45-d3ae2fb3b3b2",
-        "release_group_mbid": "cf29d6a2-a18a-3bb6-a861-495148baee1f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789769269,
-      "listened_at_utc": "2026-09-18T22:07:49Z",
-      "artist": "Sonny Rollins",
-      "track": "Moritat (Mack the Knife)",
-      "album": "Saxophone Colossus",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3b47247e-5b57-49b6-a0ed-bad80243802a"
-        ],
-        "recording_mbid": "748690e2-e68d-4b07-bd57-c113eed1ec12",
-        "release_mbid": "e6a3f1cc-ae77-4561-a019-01fe9eb7fedc",
-        "release_group_mbid": "cf29d6a2-a18a-3bb6-a861-495148baee1f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789768956,
-      "listened_at_utc": "2026-09-18T22:02:36Z",
-      "artist": "Sonny Rollins",
-      "track": "Strode Rode",
-      "album": "Saxophone Colossus",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3b47247e-5b57-49b6-a0ed-bad80243802a"
-        ],
-        "recording_mbid": "83f3a02c-4233-4c4e-9060-3e239ed0a420",
-        "release_mbid": "521393d1-8710-4887-8e45-d3ae2fb3b3b2",
-        "release_group_mbid": "cf29d6a2-a18a-3bb6-a861-495148baee1f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789768566,
-      "listened_at_utc": "2026-09-18T21:56:06Z",
-      "artist": "Sonny Rollins",
-      "track": "You Don't Know What Love Is",
-      "album": "Saxophone Colossus",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3b47247e-5b57-49b6-a0ed-bad80243802a"
-        ],
-        "recording_mbid": "894ab4fd-423b-4c16-ac47-6163a8f1e261",
-        "release_mbid": "521393d1-8710-4887-8e45-d3ae2fb3b3b2",
-        "release_group_mbid": "cf29d6a2-a18a-3bb6-a861-495148baee1f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789768159,
-      "listened_at_utc": "2026-09-18T21:49:19Z",
-      "artist": "Sonny Rollins",
-      "track": "St. Thomas",
-      "album": "Saxophone Colossus",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3b47247e-5b57-49b6-a0ed-bad80243802a"
-        ],
-        "recording_mbid": "c9cfbe3a-36d2-48ba-9ffb-e9a24aca01d0",
-        "release_mbid": "12422138-601d-4e18-9561-fae645bf9a55",
-        "release_group_mbid": "a6b20f74-0fa1-32ee-8d8d-1adfd8d5406a"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
