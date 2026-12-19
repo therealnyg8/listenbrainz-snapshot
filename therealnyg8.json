@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-18T15:51:10Z",
+  "generated_at_utc": "2026-12-19T15:03:45Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-19T15:51:10Z",
-    "through_utc": "2026-12-18T15:51:10Z",
+    "from_utc": "2026-09-20T15:03:45Z",
+    "through_utc": "2026-12-19T15:03:45Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3781,
-    "deduplicated_listen_count": 1953,
-    "duplicates_removed": 1828,
-    "oldest_listen_utc": "2026-09-19T18:31:37Z",
-    "newest_listen_utc": "2026-12-18T02:52:44Z"
+    "raw_listen_count": 3775,
+    "deduplicated_listen_count": 1937,
+    "duplicates_removed": 1838,
+    "oldest_listen_utc": "2026-09-20T18:59:38Z",
+    "newest_listen_utc": "2026-12-19T14:45:58Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 61,
-      "unique_artists": 13,
-      "unique_albums": 13,
+      "listen_count": 59,
+      "unique_artists": 12,
+      "unique_albums": 12,
       "listens_without_album": 0,
       "artists": [
         {
@@ -42,19 +42,19 @@
           "listen_count": 12
         },
         {
-          "artist": "Takeshi Inomata",
-          "listen_count": 10
+          "artist": "Anouar Brahem",
+          "listen_count": 6
         },
         {
           "artist": "George Otsuka Quintet",
-          "listen_count": 4
+          "listen_count": 6
         },
         {
-          "artist": "John Coltrane",
-          "listen_count": 4
+          "artist": "Takeshi Inomata",
+          "listen_count": 5
         },
         {
-          "artist": "Arne Domnérus",
+          "artist": "Diana Krall",
           "listen_count": 3
         },
         {
@@ -74,15 +74,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Mark Moshayev / Avishai Cohen",
-          "listen_count": 1
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
-          "artist": "Return to Forever featuring Chick Corea",
+          "artist": "Mitski",
           "listen_count": 1
         }
       ],
@@ -102,32 +98,32 @@
           "last_listened_at_utc": "2026-12-16T18:42:31Z"
         },
         {
-          "artist": "Takeshi Inomata",
-          "album": "The Dialogue",
-          "listen_count": 10,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-18T02:52:44Z"
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
           "artist": "George Otsuka Quintet",
           "album": "Physical Structure",
-          "listen_count": 4,
+          "listen_count": 6,
           "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-17T02:45:34Z"
+          "last_listened_at_utc": "2026-12-19T02:26:42Z"
         },
         {
-          "artist": "John Coltrane",
-          "album": "Standard Coltrane",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-12T13:02:24Z"
+          "artist": "Takeshi Inomata",
+          "album": "The Dialogue",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-18T02:52:44Z"
         },
         {
-          "artist": "Arne Domnérus",
-          "album": "Jazz at the Pawnshop (feat. Bengt Halberg, Georg Riedel, Egil Johansen & Lars Erstrand) (Remastered 2014; Live)",
+          "artist": "Diana Krall",
+          "album": "The Girl in the Other Room",
           "listen_count": 3,
           "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-11T19:09:24Z"
+          "last_listened_at_utc": "2026-12-19T01:58:38Z"
         },
         {
           "artist": "Hideto Kanai Group",
@@ -158,13 +154,6 @@
           "last_listened_at_utc": "2026-12-14T00:55:41Z"
         },
         {
-          "artist": "Mark Moshayev / Avishai Cohen",
-          "album": "Smoldering Embers",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-11T18:43:28Z"
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "album": "Now!!",
           "listen_count": 1,
@@ -172,18 +161,18 @@
           "last_listened_at_utc": "2026-12-17T02:54:31Z"
         },
         {
-          "artist": "Return to Forever featuring Chick Corea",
-          "album": "Return To The Seventh Galaxy",
+          "artist": "Mitski",
+          "album": "Laurel Hell",
           "listen_count": 1,
           "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-12T13:12:51Z"
+          "last_listened_at_utc": "2026-12-19T14:45:58Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 513,
-      "unique_artists": 113,
-      "unique_albums": 118,
+      "listen_count": 525,
+      "unique_artists": 114,
+      "unique_albums": 120,
       "listens_without_album": 0,
       "artists": [
         {
@@ -217,6 +206,10 @@
         {
           "artist": "Yoni Mayraz",
           "listen_count": 16
+        },
+        {
+          "artist": "Anouar Brahem",
+          "listen_count": 14
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -267,10 +260,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Anouar Brahem",
-          "listen_count": 8
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -291,6 +280,14 @@
           "listen_count": 6
         },
         {
+          "artist": "Diana Krall",
+          "listen_count": 6
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 6
+        },
+        {
           "artist": "Thelonious Monk Septet",
           "listen_count": 6
         },
@@ -307,10 +304,6 @@
           "listen_count": 4
         },
         {
-          "artist": "George Otsuka Quintet",
-          "listen_count": 4
-        },
-        {
           "artist": "John Coltrane",
           "listen_count": 4
         },
@@ -324,10 +317,6 @@
         },
         {
           "artist": "Bobo Stenson Trio",
-          "listen_count": 3
-        },
-        {
-          "artist": "Diana Krall",
           "listen_count": 3
         },
         {
@@ -567,6 +556,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Mitski",
+          "listen_count": 1
+        },
+        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "listen_count": 1
         },
@@ -683,6 +676,13 @@
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
         },
         {
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 14,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-19T03:09:00Z"
+        },
+        {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
           "listen_count": 14,
@@ -781,13 +781,6 @@
           "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 8,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-06T19:12:31Z"
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "album": "Elsewhere",
           "listen_count": 8,
@@ -821,6 +814,13 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-10T01:29:37Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 6,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-19T02:26:42Z"
         },
         {
           "artist": "Thelonious Monk Septet",
@@ -858,13 +858,6 @@
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
         },
         {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-17T02:45:34Z"
-        },
-        {
           "artist": "John Coltrane",
           "album": "Standard Coltrane",
           "listen_count": 4,
@@ -898,6 +891,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-11-21T20:45:59Z"
+        },
+        {
+          "artist": "Diana Krall",
+          "album": "The Girl in the Other Room",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-19T01:58:38Z"
         },
         {
           "artist": "Hideto Kanai Group",
@@ -1334,6 +1334,13 @@
           "last_listened_at_utc": "2026-11-22T23:45:27Z"
         },
         {
+          "artist": "Mitski",
+          "album": "Laurel Hell",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-19T14:45:58Z"
+        },
+        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "album": "Free Syllables (Live)",
           "listen_count": 1,
@@ -1469,9 +1476,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1953,
+      "listen_count": 1937,
       "unique_artists": 326,
-      "unique_albums": 372,
+      "unique_albums": 370,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1488,7 +1495,7 @@
         },
         {
           "artist": "Anouar Brahem",
-          "listen_count": 51
+          "listen_count": 57
         },
         {
           "artist": "Rejoicer",
@@ -1511,12 +1518,12 @@
           "listen_count": 42
         },
         {
-          "artist": "Parquet Courts",
-          "listen_count": 38
+          "artist": "Diana Krall",
+          "listen_count": 39
         },
         {
-          "artist": "Diana Krall",
-          "listen_count": 36
+          "artist": "Parquet Courts",
+          "listen_count": 38
         },
         {
           "artist": "Cameron Winter",
@@ -1527,16 +1534,12 @@
           "listen_count": 33
         },
         {
-          "artist": "Haruomi Hosono",
-          "listen_count": 33
+          "artist": "Time Grove",
+          "listen_count": 31
         },
         {
           "artist": "Miles Davis",
-          "listen_count": 31
-        },
-        {
-          "artist": "Time Grove",
-          "listen_count": 31
+          "listen_count": 28
         },
         {
           "artist": "Rejoicer & Eyal Talmudi",
@@ -1623,11 +1626,11 @@
           "listen_count": 12
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "artist": "Haruomi Hosono",
           "listen_count": 12
         },
         {
-          "artist": "Mac DeMarco",
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 12
         },
         {
@@ -1700,6 +1703,10 @@
         },
         {
           "artist": "Hermanos Gutiérrez",
+          "listen_count": 10
+        },
+        {
+          "artist": "Mac DeMarco",
           "listen_count": 10
         },
         {
@@ -1823,6 +1830,10 @@
           "listen_count": 6
         },
         {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 6
+        },
+        {
           "artist": "Hank Mobley",
           "listen_count": 6
         },
@@ -1888,10 +1899,6 @@
         },
         {
           "artist": "Eyal Talmudi",
-          "listen_count": 4
-        },
-        {
-          "artist": "George Otsuka Quintet",
           "listen_count": 4
         },
         {
@@ -2136,10 +2143,6 @@
         },
         {
           "artist": "shame",
-          "listen_count": 2
-        },
-        {
-          "artist": "ハリー細野 & Tin Pan Alley",
           "listen_count": 2
         },
         {
@@ -2535,6 +2538,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Mitski",
+          "listen_count": 1
+        },
+        {
           "artist": "New Fossils",
           "listen_count": 1
         },
@@ -2790,9 +2797,9 @@
         {
           "artist": "Anouar Brahem",
           "album": "The Astounding Eyes Of Rita",
-          "listen_count": 51,
+          "listen_count": 57,
           "unique_tracks": 12,
-          "last_listened_at_utc": "2026-12-06T19:12:31Z"
+          "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
           "artist": "Amir Bresler",
@@ -2837,18 +2844,18 @@
           "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
-          "artist": "Miles Davis",
-          "album": "Kind of Blue",
-          "listen_count": 31,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-10-28T21:03:10Z"
-        },
-        {
           "artist": "Time Grove",
           "album": "More Than One Thing",
           "listen_count": 31,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
+        },
+        {
+          "artist": "Miles Davis",
+          "album": "Kind of Blue",
+          "listen_count": 28,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-10-28T21:03:10Z"
         },
         {
           "artist": "Rejoicer & Eyal Talmudi",
@@ -2877,13 +2884,6 @@
           "listen_count": 23,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
-        },
-        {
-          "artist": "Haruomi Hosono",
-          "album": "Yours Sincerely",
-          "listen_count": 22,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-10-17T19:26:59Z"
         },
         {
           "artist": "Diana Krall",
@@ -3040,6 +3040,13 @@
           "last_listened_at_utc": "2026-10-20T13:24:54Z"
         },
         {
+          "artist": "Haruomi Hosono",
+          "album": "Yours Sincerely",
+          "listen_count": 12,
+          "unique_tracks": 10,
+          "last_listened_at_utc": "2026-10-17T19:26:59Z"
+        },
+        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 12,
@@ -3108,13 +3115,6 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-10-11T21:49:10Z"
-        },
-        {
-          "artist": "Mac DeMarco",
-          "album": "Seaplane Dog",
-          "listen_count": 11,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-09-25T21:06:10Z"
         },
         {
           "artist": "Michael Bublé",
@@ -3283,6 +3283,13 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-10-13T22:35:21Z"
+        },
+        {
+          "artist": "Mac DeMarco",
+          "album": "Seaplane Dog",
+          "listen_count": 9,
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-09-25T21:06:10Z"
         },
         {
           "artist": "Oscar Peterson",
@@ -3495,6 +3502,13 @@
           "last_listened_at_utc": "2026-10-31T16:33:39Z"
         },
         {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 6,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-19T02:26:42Z"
+        },
+        {
           "artist": "Hank Mobley",
           "album": "Soul Station (Remastered 2013)",
           "listen_count": 6,
@@ -3558,20 +3572,6 @@
           "last_listened_at_utc": "2026-12-10T02:15:13Z"
         },
         {
-          "artist": "Haruomi Hosono",
-          "album": "MEDICINE COMPILATION (2020 Remastering)",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-09-19T19:16:51Z"
-        },
-        {
-          "artist": "Haruomi Hosono",
-          "album": "Yours Sincerely (Stella Edition)",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-09-19T18:41:41Z"
-        },
-        {
           "artist": "J Dilla",
           "album": "Donuts",
           "listen_count": 5,
@@ -3633,13 +3633,6 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-11-27T13:27:49Z"
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-17T02:45:34Z"
         },
         {
           "artist": "Hailu Mergia",
@@ -3752,6 +3745,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-10T02:32:05Z"
+        },
+        {
+          "artist": "Diana Krall",
+          "album": "The Girl in the Other Room",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-19T01:58:38Z"
         },
         {
           "artist": "Djo",
@@ -4137,13 +4137,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-24T13:38:13Z"
-        },
-        {
-          "artist": "ハリー細野 & Tin Pan Alley",
-          "album": "HARRY HOSONO & TIN PAN ALLEY IN CHINA TOWN 1976 (Live)",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-09-19T19:50:03Z"
         },
         {
           "artist": "Ahmad Jamal",
@@ -4552,13 +4545,6 @@
           "last_listened_at_utc": "2026-11-03T00:08:03Z"
         },
         {
-          "artist": "Haruomi Hosono",
-          "album": "omni Sight Seeing (2020 Remastering)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-19T19:53:22Z"
-        },
-        {
           "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
           "album": "Pacific",
           "listen_count": 1,
@@ -4900,6 +4886,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-22T23:45:27Z"
+        },
+        {
+          "artist": "Mitski",
+          "album": "Laurel Hell",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-19T14:45:58Z"
         },
         {
           "artist": "New Fossils",
@@ -5389,6 +5382,232 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1797691558,
+      "listened_at_utc": "2026-12-19T14:45:58Z",
+      "artist": "Mitski",
+      "track": "Working for the Knife",
+      "album": "Laurel Hell",
+      "musicbrainz": {
+        "artist_mbids": [
+          "fa58cf24-0e44-421d-8519-8bf461dcfaa5"
+        ],
+        "recording_mbid": "79fd00cf-b17b-4c81-82ad-03c2097dd519",
+        "release_mbid": "08ef5976-77ea-46d2-a697-421684b9ba2b",
+        "release_group_mbid": "f99a6b54-900b-4f17-bdcf-451639873b5d"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797649740,
+      "listened_at_utc": "2026-12-19T03:09:00Z",
+      "artist": "Anouar Brahem",
+      "track": "Galilée mon amour",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "fe8c2a53-976c-4a25-8e45-d9e3b59eada4",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797649444,
+      "listened_at_utc": "2026-12-19T03:04:04Z",
+      "artist": "Anouar Brahem",
+      "track": "Al Birwa",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "5f86bf21-e688-4b1f-a930-94c682038d9c",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797648922,
+      "listened_at_utc": "2026-12-19T02:55:22Z",
+      "artist": "Anouar Brahem",
+      "track": "The Astounding Eyes Of Rita",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "32d4f9ab-1d72-449e-bb97-b281c47ba36e",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797648527,
+      "listened_at_utc": "2026-12-19T02:48:47Z",
+      "artist": "Anouar Brahem",
+      "track": "Stopover at Djibouti",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "4786bc09-f677-4617-94af-be73a5457897",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797648291,
+      "listened_at_utc": "2026-12-19T02:44:51Z",
+      "artist": "Anouar Brahem",
+      "track": "Dance With Waves",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "03f6efb6-ff76-418a-a3ff-db44963ba01a",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797647826,
+      "listened_at_utc": "2026-12-19T02:37:06Z",
+      "artist": "Anouar Brahem",
+      "track": "The Lover Of Beirut",
+      "album": "The Astounding Eyes Of Rita",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1ffab459-9b77-488d-b224-49a9e730a41f"
+        ],
+        "recording_mbid": "93d00279-3eb5-4717-b2c8-041184c77138",
+        "release_mbid": "55d49c39-6b79-4a26-8108-8bdb987928aa",
+        "release_group_mbid": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797647202,
+      "listened_at_utc": "2026-12-19T02:26:42Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Little Island",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "a003da57-3859-40ab-bb38-cae8a1fe7b6d",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797646733,
+      "listened_at_utc": "2026-12-19T02:18:53Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Physical Structure",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "32c0d85d-f50a-438b-95ae-bc740ca37bae",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797645518,
+      "listened_at_utc": "2026-12-19T01:58:38Z",
+      "artist": "Diana Krall",
+      "track": "Temptation",
+      "album": "The Girl in the Other Room",
+      "musicbrainz": {
+        "artist_mbids": [
+          "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98"
+        ],
+        "recording_mbid": "856a3318-2e30-4281-986a-cda3c1cf1b54",
+        "release_mbid": "14a4a70d-8a85-4861-a415-35933837e3cb",
+        "release_group_mbid": "b7d8dca0-6748-470c-9eb0-eb6d72091273"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797645260,
+      "listened_at_utc": "2026-12-19T01:54:20Z",
+      "artist": "Diana Krall",
+      "track": "The Girl in the Other Room",
+      "album": "The Girl in the Other Room",
+      "musicbrainz": {
+        "artist_mbids": [
+          "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98"
+        ],
+        "recording_mbid": "8f60ce32-8970-40cf-964a-96f766b354a1",
+        "release_mbid": "14a4a70d-8a85-4861-a415-35933837e3cb",
+        "release_group_mbid": "b7d8dca0-6748-470c-9eb0-eb6d72091273"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797645020,
+      "listened_at_utc": "2026-12-19T01:50:20Z",
+      "artist": "Diana Krall",
+      "track": "Stop This World",
+      "album": "The Girl in the Other Room",
+      "musicbrainz": {
+        "artist_mbids": [
+          "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98"
+        ],
+        "recording_mbid": "367a4540-6afa-48c8-928a-fffc1954d73b",
+        "release_mbid": "d022fffc-e545-4cf0-8e5e-e1aa9fe6fd21",
+        "release_group_mbid": "6dfdcee4-e97c-3485-80e0-3f54b6e54991"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1797562364,
       "listened_at_utc": "2026-12-18T02:52:44Z",
       "artist": "Takeshi Inomata",
@@ -5531,8 +5750,8 @@
         "artist_mbids": [
           "60110097-805b-4a8c-a097-86ef56072e10"
         ],
-        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "recording_mbid": "af957137-8330-4fd5-95d3-6d89355c1de0",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
       },
       "submission_clients": [
@@ -5550,8 +5769,8 @@
         "artist_mbids": [
           "60110097-805b-4a8c-a097-86ef56072e10"
         ],
-        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "recording_mbid": "a003da57-3859-40ab-bb38-cae8a1fe7b6d",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
       },
       "submission_clients": [
@@ -5569,8 +5788,8 @@
         "artist_mbids": [
           "60110097-805b-4a8c-a097-86ef56072e10"
         ],
-        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "recording_mbid": "32c0d85d-f50a-438b-95ae-bc740ca37bae",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
         "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
       },
       "submission_clients": [
@@ -41382,468 +41601,6 @@
         "recording_mbid": "b249950e-5ff4-401a-aa3f-44c9db9e380e",
         "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
         "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789849557,
-      "listened_at_utc": "2026-09-19T20:25:57Z",
-      "artist": "Miles Davis",
-      "track": "All Blues",
-      "album": "Kind of Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
-        ],
-        "recording_mbid": "b7ebe185-21e9-4400-a17a-3d0cee232925",
-        "release_mbid": "46c3472f-1cb0-481b-9dc9-da67b62bb89b",
-        "release_group_mbid": "8e8a594f-2175-38c7-a871-abb68ec363e7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789849226,
-      "listened_at_utc": "2026-09-19T20:20:26Z",
-      "artist": "Miles Davis",
-      "track": "Blue in Green",
-      "album": "Kind of Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
-        ],
-        "recording_mbid": "67a9794c-153a-4a24-82ec-9eace7e208f2",
-        "release_mbid": "46c3472f-1cb0-481b-9dc9-da67b62bb89b",
-        "release_group_mbid": "8e8a594f-2175-38c7-a871-abb68ec363e7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789848042,
-      "listened_at_utc": "2026-09-19T20:00:42Z",
-      "artist": "Miles Davis",
-      "track": "So What",
-      "album": "Kind of Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
-        ],
-        "recording_mbid": "60f750f4-d222-46b7-ad5c-905334c9a48a",
-        "release_mbid": "46c3472f-1cb0-481b-9dc9-da67b62bb89b",
-        "release_group_mbid": "8e8a594f-2175-38c7-a871-abb68ec363e7"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789847602,
-      "listened_at_utc": "2026-09-19T19:53:22Z",
-      "artist": "Haruomi Hosono",
-      "track": "ESASHI (2020 Remastering)",
-      "album": "omni Sight Seeing (2020 Remastering)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789847403,
-      "listened_at_utc": "2026-09-19T19:50:03Z",
-      "artist": "ハリー細野 & Tin Pan Alley",
-      "track": "Don't Be Cruel (Live at Yokohama Chinatown, May 1976)",
-      "album": "HARRY HOSONO & TIN PAN ALLEY IN CHINA TOWN 1976 (Live)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789847361,
-      "listened_at_utc": "2026-09-19T19:49:21Z",
-      "artist": "ハリー細野 & Tin Pan Alley",
-      "track": "Intro (Live at Yokohama Chinatown, May 1976)",
-      "album": "HARRY HOSONO & TIN PAN ALLEY IN CHINA TOWN 1976 (Live)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789847192,
-      "listened_at_utc": "2026-09-19T19:46:32Z",
-      "artist": "Haruomi Hosono",
-      "track": "Anemo Wheel",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ec5fd0fc-0c83-4f6e-9b75-4118e0b0ecab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846951,
-      "listened_at_utc": "2026-09-19T19:42:31Z",
-      "artist": "Haruomi Hosono",
-      "track": "Figlio perduto",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "c295d338-a01d-4f4c-8207-d5b344b5afcb",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846780,
-      "listened_at_utc": "2026-09-19T19:39:40Z",
-      "artist": "Haruomi Hosono",
-      "track": "Humming \"Dream of Love\"",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d3279f69-bb8f-445b-aed0-2adc11e2e713",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846690,
-      "listened_at_utc": "2026-09-19T19:38:10Z",
-      "artist": "Haruomi Hosono",
-      "track": "To a Wild Rose",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d04c8153-2389-48a9-a5b0-b8763268bbec",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846572,
-      "listened_at_utc": "2026-09-19T19:36:12Z",
-      "artist": "Haruomi Hosono",
-      "track": "Happy Holiday",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ed4635a0-a12c-41b7-9034-5b0ef7aa4292",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846326,
-      "listened_at_utc": "2026-09-19T19:32:06Z",
-      "artist": "Haruomi Hosono",
-      "track": "Rojiura (Walking Vibration)",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "1471ee1e-5c73-4efa-9de5-022cd6b61674",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846203,
-      "listened_at_utc": "2026-09-19T19:30:03Z",
-      "artist": "Haruomi Hosono",
-      "track": "M for Mandala",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "2bf61904-8d73-4d1c-90af-05e24af4e1e0",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789846081,
-      "listened_at_utc": "2026-09-19T19:28:01Z",
-      "artist": "Haruomi Hosono",
-      "track": "Ayurveda",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "a767c2ea-7bfa-4408-ba4f-67186d011a53",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789845969,
-      "listened_at_utc": "2026-09-19T19:26:09Z",
-      "artist": "Haruomi Hosono",
-      "track": "Sincerely",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "3d6cb878-812a-466b-85cc-48b1f5310308",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789845790,
-      "listened_at_utc": "2026-09-19T19:23:10Z",
-      "artist": "Haruomi Hosono",
-      "track": "Note of Mothership",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789845411,
-      "listened_at_utc": "2026-09-19T19:16:51Z",
-      "artist": "Haruomi Hosono",
-      "track": "MEDICINE MIX (2020 Remastering)",
-      "album": "MEDICINE COMPILATION (2020 Remastering)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "5f341291-9d8d-4203-a71a-d12b8e304c64",
-        "release_mbid": "88b0c5bf-39d9-4eb7-9267-72acb4bbad7f",
-        "release_group_mbid": "a4cd49d6-6ee3-3304-b63b-c5827b79b9ab"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789845085,
-      "listened_at_utc": "2026-09-19T19:11:25Z",
-      "artist": "Haruomi Hosono",
-      "track": "QUIET LODGE EDIT (2020 Remastering)",
-      "album": "MEDICINE COMPILATION (2020 Remastering)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789844881,
-      "listened_at_utc": "2026-09-19T19:08:01Z",
-      "artist": "Haruomi Hosono",
-      "track": "DEIRA (2020 Remastering)",
-      "album": "MEDICINE COMPILATION (2020 Remastering)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789844577,
-      "listened_at_utc": "2026-09-19T19:02:57Z",
-      "artist": "Haruomi Hosono",
-      "track": "HONEY MOON (2020 Remastering)",
-      "album": "MEDICINE COMPILATION (2020 Remastering)",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789844091,
-      "listened_at_utc": "2026-09-19T18:54:51Z",
-      "artist": "Haruomi Hosono",
-      "track": "LAUGHTER MEDITATION (2020 Remastering)",
-      "album": "MEDICINE COMPILATION (2020 Remastering)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "24619037-5c2d-45d7-8520-51edf614687b",
-        "release_mbid": "88b0c5bf-39d9-4eb7-9267-72acb4bbad7f",
-        "release_group_mbid": "a4cd49d6-6ee3-3304-b63b-c5827b79b9ab"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789843900,
-      "listened_at_utc": "2026-09-19T18:51:40Z",
-      "artist": "Mac DeMarco",
-      "track": "20260106",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "9c55078b-ee20-4918-9fb8-fecd64268523",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789843460,
-      "listened_at_utc": "2026-09-19T18:44:20Z",
-      "artist": "Mac DeMarco",
-      "track": "20260106",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "9c55078b-ee20-4918-9fb8-fecd64268523",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789843301,
-      "listened_at_utc": "2026-09-19T18:41:41Z",
-      "artist": "Haruomi Hosono",
-      "track": "Happy Holiday",
-      "album": "Yours Sincerely (Stella Edition)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ed4635a0-a12c-41b7-9034-5b0ef7aa4292",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789843054,
-      "listened_at_utc": "2026-09-19T18:37:34Z",
-      "artist": "Haruomi Hosono",
-      "track": "Rojiura (Walking Vibration)",
-      "album": "Yours Sincerely (Stella Edition)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "1471ee1e-5c73-4efa-9de5-022cd6b61674",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789842931,
-      "listened_at_utc": "2026-09-19T18:35:31Z",
-      "artist": "Haruomi Hosono",
-      "track": "M for Mandala",
-      "album": "Yours Sincerely (Stella Edition)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "2bf61904-8d73-4d1c-90af-05e24af4e1e0",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789842810,
-      "listened_at_utc": "2026-09-19T18:33:30Z",
-      "artist": "Haruomi Hosono",
-      "track": "Ayurveda",
-      "album": "Yours Sincerely (Stella Edition)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "a767c2ea-7bfa-4408-ba4f-67186d011a53",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789842697,
-      "listened_at_utc": "2026-09-19T18:31:37Z",
-      "artist": "Haruomi Hosono",
-      "track": "Sincerely",
-      "album": "Yours Sincerely (Stella Edition)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "3d6cb878-812a-466b-85cc-48b1f5310308",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
