@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-19T15:03:45Z",
+  "generated_at_utc": "2026-12-20T15:19:36Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-20T15:03:45Z",
-    "through_utc": "2026-12-19T15:03:45Z",
+    "from_utc": "2026-09-21T15:19:36Z",
+    "through_utc": "2026-12-20T15:19:36Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3775,
-    "deduplicated_listen_count": 1937,
-    "duplicates_removed": 1838,
-    "oldest_listen_utc": "2026-09-20T18:59:38Z",
-    "newest_listen_utc": "2026-12-19T14:45:58Z"
+    "raw_listen_count": 3753,
+    "deduplicated_listen_count": 1911,
+    "duplicates_removed": 1842,
+    "oldest_listen_utc": "2026-09-21T18:15:32Z",
+    "newest_listen_utc": "2026-12-20T01:22:02Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,14 +28,14 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 59,
+      "listen_count": 56,
       "unique_artists": 12,
       "unique_albums": 12,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Bob Dylan",
-          "listen_count": 19
+          "listen_count": 16
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
@@ -58,7 +58,7 @@
           "listen_count": 3
         },
         {
-          "artist": "Hideto Kanai Group",
+          "artist": "Duo Brothers",
           "listen_count": 3
         },
         {
@@ -86,8 +86,8 @@
         {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 19,
-          "unique_tracks": 19,
+          "listen_count": 16,
+          "unique_tracks": 16,
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
@@ -126,11 +126,11 @@
           "last_listened_at_utc": "2026-12-19T01:58:38Z"
         },
         {
-          "artist": "Hideto Kanai Group",
-          "album": "Q",
+          "artist": "Duo Brothers",
+          "album": "Duo Brothers",
           "listen_count": 3,
           "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-12T19:54:14Z"
+          "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
           "artist": "George Otsuka",
@@ -170,14 +170,14 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 525,
+      "listen_count": 521,
       "unique_artists": 114,
       "unique_albums": 120,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 58
+          "listen_count": 61
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -254,10 +254,6 @@
         {
           "artist": "Shalosh",
           "listen_count": 9
-        },
-        {
-          "artist": "Ahmad Jamal Trio",
-          "listen_count": 8
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -362,6 +358,10 @@
         {
           "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
+        },
+        {
+          "artist": "Ahmad Jamal Trio",
+          "listen_count": 1
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -636,9 +636,9 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 58,
+          "listen_count": 61,
           "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-08T01:56:16Z"
+          "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -772,13 +772,6 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
-        },
-        {
-          "artist": "Ahmad Jamal Trio",
-          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -996,6 +989,13 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
+        },
+        {
+          "artist": "Ahmad Jamal Trio",
+          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -1476,14 +1476,14 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1937,
-      "unique_artists": 326,
-      "unique_albums": 370,
+      "listen_count": 1911,
+      "unique_artists": 319,
+      "unique_albums": 359,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Bob Dylan",
-          "listen_count": 88
+          "listen_count": 68
         },
         {
           "artist": "Amir Bresler",
@@ -1491,7 +1491,7 @@
         },
         {
           "artist": "Duo Brothers",
-          "listen_count": 58
+          "listen_count": 61
         },
         {
           "artist": "Anouar Brahem",
@@ -1762,10 +1762,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Kenny Burrell",
-          "listen_count": 8
-        },
-        {
           "artist": "Songs: Ohia",
           "listen_count": 8
         },
@@ -1775,10 +1771,6 @@
         },
         {
           "artist": "Bill Evans Trio",
-          "listen_count": 7
-        },
-        {
-          "artist": "Bruce Springsteen",
           "listen_count": 7
         },
         {
@@ -1795,6 +1787,10 @@
         },
         {
           "artist": "Isao Suzuki Trio / Quartet",
+          "listen_count": 7
+        },
+        {
+          "artist": "Kenny Burrell",
           "listen_count": 7
         },
         {
@@ -1819,6 +1815,10 @@
         },
         {
           "artist": "Brad Mehldau Trio",
+          "listen_count": 6
+        },
+        {
+          "artist": "Bruce Springsteen",
           "listen_count": 6
         },
         {
@@ -2374,19 +2374,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Jackson Browne",
-          "listen_count": 1
-        },
-        {
           "artist": "James Blake",
           "listen_count": 1
         },
         {
           "artist": "Janko Nilović",
-          "listen_count": 1
-        },
-        {
-          "artist": "Jeff Beck",
           "listen_count": 1
         },
         {
@@ -2415,10 +2407,6 @@
         },
         {
           "artist": "John Carroll Kirby, Mizuhara Sisters",
-          "listen_count": 1
-        },
-        {
-          "artist": "John Mellencamp",
           "listen_count": 1
         },
         {
@@ -2570,10 +2558,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Peter Gabriel",
-          "listen_count": 1
-        },
-        {
           "artist": "Project Gemini",
           "listen_count": 1
         },
@@ -2614,10 +2598,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Santana",
-          "listen_count": 1
-        },
-        {
           "artist": "Smerz",
           "listen_count": 1
         },
@@ -2635,10 +2615,6 @@
         },
         {
           "artist": "Stephanie Stephanou",
-          "listen_count": 1
-        },
-        {
-          "artist": "Sting",
           "listen_count": 1
         },
         {
@@ -2738,10 +2714,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Willie Nelson",
-          "listen_count": 1
-        },
-        {
           "artist": "Wolf Alice",
           "listen_count": 1
         },
@@ -2790,9 +2762,9 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 58,
+          "listen_count": 61,
           "unique_tracks": 13,
-          "last_listened_at_utc": "2026-12-08T01:56:16Z"
+          "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
           "artist": "Anouar Brahem",
@@ -3181,13 +3153,6 @@
         },
         {
           "artist": "Bob Dylan",
-          "album": "Desire",
-          "listen_count": 10,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-09-20T21:13:34Z"
-        },
-        {
-          "artist": "Bob Dylan",
           "album": "Empire Burlesque",
           "listen_count": 10,
           "unique_tracks": 10,
@@ -3262,13 +3227,6 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-10-12T18:41:03Z"
-        },
-        {
-          "artist": "Bob Dylan",
-          "album": "Slow Train Coming",
-          "listen_count": 9,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-09-20T22:09:28Z"
         },
         {
           "artist": "Bob Dylan",
@@ -3348,13 +3306,6 @@
           "last_listened_at_utc": "2026-10-11T12:27:39Z"
         },
         {
-          "artist": "Kenny Burrell",
-          "album": "Midnight Blue",
-          "listen_count": 8,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-10-10T17:09:44Z"
-        },
-        {
           "artist": "Little Simz",
           "album": "GREY Area",
           "listen_count": 8,
@@ -3416,6 +3367,13 @@
           "listen_count": 7,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-11-11T01:43:26Z"
+        },
+        {
+          "artist": "Kenny Burrell",
+          "album": "Midnight Blue",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-10-10T17:09:44Z"
         },
         {
           "artist": "Marcin Wasilewski Trio",
@@ -4244,25 +4202,11 @@
           "last_listened_at_utc": "2026-10-18T19:44:10Z"
         },
         {
-          "artist": "Bob Dylan",
-          "album": "Oh Mercy",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T21:19:06Z"
-        },
-        {
           "artist": "Bruce Katz Band",
           "album": "Crescent Crawl",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:18:13Z"
-        },
-        {
-          "artist": "Bruce Springsteen",
-          "album": "Born in the U.S.A.",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T21:23:42Z"
         },
         {
           "artist": "Cafe Music BGM channel",
@@ -4580,13 +4524,6 @@
           "last_listened_at_utc": "2026-11-23T00:06:53Z"
         },
         {
-          "artist": "Jackson Browne",
-          "album": "The Pretender",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:13:59Z"
-        },
-        {
           "artist": "James Blake",
           "album": "Overgrown",
           "listen_count": 1,
@@ -4599,13 +4536,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-25T13:01:26Z"
-        },
-        {
-          "artist": "Jeff Beck",
-          "album": "Blow by Blow",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:19:53Z"
         },
         {
           "artist": "Jeffery Smith",
@@ -4655,13 +4585,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-03T12:20:14Z"
-        },
-        {
-          "artist": "John Mellencamp",
-          "album": "Strictly a One-Eyed Jack",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:37:09Z"
         },
         {
           "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
@@ -4944,13 +4867,6 @@
           "last_listened_at_utc": "2026-11-11T22:18:30Z"
         },
         {
-          "artist": "Peter Gabriel",
-          "album": "Peter Gabriel 3: Melt (Remastered Version)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:40:49Z"
-        },
-        {
           "artist": "Project Gemini",
           "album": "The Children Of Scorpio",
           "listen_count": 1,
@@ -5021,13 +4937,6 @@
           "last_listened_at_utc": "2026-10-03T16:23:44Z"
         },
         {
-          "artist": "Santana",
-          "album": "Santana (III)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:24:01Z"
-        },
-        {
           "artist": "Smerz",
           "album": "Big city life EDITS",
           "listen_count": 1,
@@ -5068,13 +4977,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-24T12:28:18Z"
-        },
-        {
-          "artist": "Sting",
-          "album": "The Dream Of The Blue Turtles",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:29:44Z"
         },
         {
           "artist": "Studio Rio",
@@ -5287,13 +5189,6 @@
           "last_listened_at_utc": "2026-12-06T21:49:03Z"
         },
         {
-          "artist": "Willie Nelson",
-          "album": "The Essential Willie Nelson",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-20T22:33:18Z"
-        },
-        {
           "artist": "Wolf Alice",
           "album": "Blue Weekend",
           "listen_count": 1,
@@ -5382,6 +5277,63 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1797729722,
+      "listened_at_utc": "2026-12-20T01:22:02Z",
+      "artist": "Duo Brothers",
+      "track": "Planet FAE",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "03e25286-a32a-4d99-96e8-26e73914e35e",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797729480,
+      "listened_at_utc": "2026-12-20T01:18:00Z",
+      "artist": "Duo Brothers",
+      "track": "One Note",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "c3cefd0c-48bb-4d52-a894-5c3ed9bcbd39",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797729155,
+      "listened_at_utc": "2026-12-20T01:12:35Z",
+      "artist": "Duo Brothers",
+      "track": "Dopefully",
+      "album": "Duo Brothers",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "122789ae-c9b9-4730-8504-663f4c0521c0",
+        "release_mbid": "c7ceca5b-efa0-406f-8ca5-df4c67907748",
+        "release_group_mbid": "28219b49-6d8c-4177-a1ff-0f7133887e79"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1797691558,
       "listened_at_utc": "2026-12-19T14:45:58Z",
       "artist": "Mitski",
@@ -5396,7 +5348,8 @@
         "release_group_mbid": "f99a6b54-900b-4f17-bdcf-451639873b5d"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -41078,529 +41031,6 @@
         "recording_mbid": "b36f4641-8344-4375-abb6-041eb4b6ff9e",
         "release_mbid": "82c9e364-478a-4f76-a070-8b71be637d55",
         "release_group_mbid": "969c9bee-5b5f-46db-b423-7aaeffe36282"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789944397,
-      "listened_at_utc": "2026-09-20T22:46:37Z",
-      "artist": "Kenny Burrell",
-      "track": "Chitlins Con Carne",
-      "album": "Midnight Blue",
-      "musicbrainz": {
-        "artist_mbids": [
-          "a85b66d2-34df-4d5a-8c0d-d585b8a14ce1"
-        ],
-        "recording_mbid": "7d95973e-988e-4ea0-b60b-f0be468555f2",
-        "release_mbid": "62f268a0-6bb0-4d85-9370-05069c482092",
-        "release_group_mbid": "88861537-d884-370c-800d-7b4a7aed782c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789944049,
-      "listened_at_utc": "2026-09-20T22:40:49Z",
-      "artist": "Peter Gabriel",
-      "track": "Intruder",
-      "album": "Peter Gabriel 3: Melt (Remastered Version)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "8e66ea2b-b57b-47d9-8df0-df4630aeb8e5"
-        ],
-        "recording_mbid": "ec271200-4aff-44b4-8ea3-bb332adec929",
-        "release_mbid": "c3a90044-9258-3e46-a77f-b33ca78c5503",
-        "release_group_mbid": "fe9f06cd-a160-3114-85fd-102726dddc0b"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789943829,
-      "listened_at_utc": "2026-09-20T22:37:09Z",
-      "artist": "John Mellencamp",
-      "track": "Did You Say Such A Thing (feat. Bruce Springsteen)",
-      "album": "Strictly a One-Eyed Jack",
-      "musicbrainz": {
-        "artist_mbids": [
-          "0aad6b52-fd93-4ea4-9c5d-1f66e1bc9f0a",
-          "70248960-cb53-4ea4-943a-edb18f7d336f"
-        ],
-        "recording_mbid": "65b8e8f6-5058-43f6-b0e3-ef99cb0393dc",
-        "release_mbid": "ff1b1be9-9e3a-41c2-aecf-ba65c3516212",
-        "release_group_mbid": "407f0cdd-b79f-47a1-8162-179eed8083ce"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789943598,
-      "listened_at_utc": "2026-09-20T22:33:18Z",
-      "artist": "Willie Nelson",
-      "track": "Me and Paul",
-      "album": "The Essential Willie Nelson",
-      "musicbrainz": {
-        "artist_mbids": [
-          "668fd73c-bf54-4310-a139-305517f05311"
-        ],
-        "recording_mbid": "6a7e6270-f0ce-4fa9-b432-fa52b1214fd7",
-        "release_mbid": "16669401-4fc4-3a11-804e-5f2e78130101",
-        "release_group_mbid": "e84c7955-20e9-3148-957a-eee16777eea4"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789943384,
-      "listened_at_utc": "2026-09-20T22:29:44Z",
-      "artist": "Sting",
-      "track": "Love Is the Seventh Wave",
-      "album": "The Dream Of The Blue Turtles",
-      "musicbrainz": {
-        "artist_mbids": [
-          "7944ed53-2a58-4035-9b93-140a71e41c34"
-        ],
-        "recording_mbid": "d4dd595e-bc6c-4ab0-b676-2fed9907d9e2",
-        "release_mbid": "509f47ff-83e7-46a3-b766-dbf8129c8a76",
-        "release_group_mbid": "93ef0ae1-0735-3699-b450-d79bdcb3d0b8"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789943041,
-      "listened_at_utc": "2026-09-20T22:24:01Z",
-      "artist": "Santana",
-      "track": "Guajira",
-      "album": "Santana (III)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9a3bf45c-347d-4630-894d-7cf3e8e0b632"
-        ],
-        "recording_mbid": "15b496fc-4790-4f0f-b859-d25ecfcb7c99",
-        "release_mbid": "eb5d176c-b5e0-48e4-bac3-95952ff4860a",
-        "release_group_mbid": "6258df90-78c7-3395-8830-e7b4328a002c"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789942793,
-      "listened_at_utc": "2026-09-20T22:19:53Z",
-      "artist": "Jeff Beck",
-      "track": "You Know What I Mean",
-      "album": "Blow by Blow",
-      "musicbrainz": {
-        "artist_mbids": [
-          "14a4bc78-1c2d-4ca7-8d1b-9b58076a2a17"
-        ],
-        "recording_mbid": "24ee88d2-cf36-448f-9ada-76f074f9e4dd",
-        "release_mbid": "d30629e6-ab1a-4c6f-9347-ab7447096150",
-        "release_group_mbid": "08f0ad54-dc95-38a9-bc88-503f0086b4f9"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789942439,
-      "listened_at_utc": "2026-09-20T22:13:59Z",
-      "artist": "Jackson Browne",
-      "track": "The Pretender (LP Version)",
-      "album": "The Pretender",
-      "musicbrainz": {
-        "artist_mbids": [
-          "88527d26-7496-47c5-8358-ebdb1868a90f"
-        ],
-        "recording_mbid": "d1432d9a-2f98-4005-be82-bf230f43cb36",
-        "release_mbid": "04e5ba85-cd1a-4629-8da1-4e331c10ddd5",
-        "release_group_mbid": "ac41c72a-7b6a-3822-9384-d4972123490f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789942168,
-      "listened_at_utc": "2026-09-20T22:09:28Z",
-      "artist": "Bob Dylan",
-      "track": "When He Returns",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "b888274e-f2f6-4174-b744-dcd590f5b4f8",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789941901,
-      "listened_at_utc": "2026-09-20T22:05:01Z",
-      "artist": "Bob Dylan",
-      "track": "Man Gave Names to All the Animals",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "83d20dc3-6e1e-4c81-9fbb-68a86f6957d9",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789941573,
-      "listened_at_utc": "2026-09-20T21:59:33Z",
-      "artist": "Bob Dylan",
-      "track": "When You Gonna Wake Up",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "4f714165-ca50-4a5a-817b-46a137e9d873",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789941340,
-      "listened_at_utc": "2026-09-20T21:55:40Z",
-      "artist": "Bob Dylan",
-      "track": "Do Right to Me Baby (Do Unto Others)",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "c31fbe1a-6df2-444d-a9c3-2e47ce7ddc55",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789941013,
-      "listened_at_utc": "2026-09-20T21:50:13Z",
-      "artist": "Bob Dylan",
-      "track": "Gonna Change My Way of Thinking",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "a9d88f1a-ad27-49c0-8a01-3f6a2b390c5a",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789940655,
-      "listened_at_utc": "2026-09-20T21:44:15Z",
-      "artist": "Bob Dylan",
-      "track": "Slow Train",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "324c73f3-f55b-4af5-96f0-474489275c24",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789940346,
-      "listened_at_utc": "2026-09-20T21:39:06Z",
-      "artist": "Bob Dylan",
-      "track": "I Believe in You",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "c142fdd3-ab4a-4501-8b52-5de34ba94958",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789939957,
-      "listened_at_utc": "2026-09-20T21:32:37Z",
-      "artist": "Bob Dylan",
-      "track": "Precious Angel",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "6c8a291b-cb3a-439e-99b3-91699264c6e7",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789939633,
-      "listened_at_utc": "2026-09-20T21:27:13Z",
-      "artist": "Bob Dylan",
-      "track": "Gotta Serve Somebody",
-      "album": "Slow Train Coming",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "8720126d-b5d6-47b5-93d9-d097be3e880e",
-        "release_mbid": "66e4f5d2-48dc-4d53-89b7-bf42f260d2ca",
-        "release_group_mbid": "84b2989d-4364-3882-9570-30d4a048c487"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789939422,
-      "listened_at_utc": "2026-09-20T21:23:42Z",
-      "artist": "Bruce Springsteen",
-      "track": "I'm on Fire",
-      "album": "Born in the U.S.A.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "70248960-cb53-4ea4-943a-edb18f7d336f"
-        ],
-        "recording_mbid": "457e1032-1e7f-451b-933e-aa8a23fa7c20",
-        "release_mbid": "020fb1b8-246f-3767-9736-db6bb552e729",
-        "release_group_mbid": "3c39a076-8e52-38f2-8076-260d0672fb23"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789939146,
-      "listened_at_utc": "2026-09-20T21:19:06Z",
-      "artist": "Bob Dylan",
-      "track": "Man in the Long Black Coat",
-      "album": "Oh Mercy",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "9c6bc66b-d7d7-46c2-a906-abe11ae413c6",
-        "release_mbid": "b5b1ef1c-c2cd-4573-962d-f81bdd8a9835",
-        "release_group_mbid": "36675813-6c3c-33fa-8eaf-b1cd66d4f006"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789938814,
-      "listened_at_utc": "2026-09-20T21:13:34Z",
-      "artist": "Bob Dylan",
-      "track": "Sara",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "a406b1cf-08eb-4543-a384-272383632295",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789938364,
-      "listened_at_utc": "2026-09-20T21:06:04Z",
-      "artist": "Bob Dylan",
-      "track": "Black Diamond Bay",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "be703d59-929f-46cd-bf67-db668748516d",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789938022,
-      "listened_at_utc": "2026-09-20T21:00:22Z",
-      "artist": "Bob Dylan",
-      "track": "Romance in Durango",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "a9a433c1-7d84-45ab-b175-c61709914743",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789937357,
-      "listened_at_utc": "2026-09-20T20:49:17Z",
-      "artist": "Bob Dylan",
-      "track": "Joey",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "17c1e7ca-7b10-490b-9804-143ddf4ed96c",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789937117,
-      "listened_at_utc": "2026-09-20T20:45:17Z",
-      "artist": "Bob Dylan",
-      "track": "Oh, Sister",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "3762512f-c1f9-4c4d-a9aa-3170cca85470",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789936892,
-      "listened_at_utc": "2026-09-20T20:41:32Z",
-      "artist": "Bob Dylan",
-      "track": "One More Cup of Coffee (Valley Below)",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "b96b24c7-bca3-42e7-8021-76cc84bd6e3c",
-        "release_mbid": "d4122973-e665-3834-b7a8-aa8fc44b0754",
-        "release_group_mbid": "77c2d53b-072c-3bd6-91ae-5d66a28ebd2f"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789936711,
-      "listened_at_utc": "2026-09-20T20:38:31Z",
-      "artist": "Bob Dylan",
-      "track": "Mozambique",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "1b612fd2-1f2f-4080-822c-5b01f9b23494",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789936294,
-      "listened_at_utc": "2026-09-20T20:31:34Z",
-      "artist": "Bob Dylan",
-      "track": "Isis",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "0b58c9f5-e27b-4a15-b1c3-27d0f349a09a",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789931291,
-      "listened_at_utc": "2026-09-20T19:08:11Z",
-      "artist": "Bob Dylan",
-      "track": "Isis",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "0b58c9f5-e27b-4a15-b1c3-27d0f349a09a",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1789930778,
-      "listened_at_utc": "2026-09-20T18:59:38Z",
-      "artist": "Bob Dylan",
-      "track": "Hurricane",
-      "album": "Desire",
-      "musicbrainz": {
-        "artist_mbids": [
-          "72c536dc-7137-4477-a521-567eeb840fa8"
-        ],
-        "recording_mbid": "b249950e-5ff4-401a-aa3f-44c9db9e380e",
-        "release_mbid": "0586779a-1e0c-465a-ad7d-5dd1c0946028",
-        "release_group_mbid": "fc325dd3-73ed-36aa-9c77-6b65a958e3cf"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
