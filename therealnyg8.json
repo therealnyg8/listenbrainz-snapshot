@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-20T15:19:36Z",
+  "generated_at_utc": "2026-12-21T19:13:14Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-21T15:19:36Z",
-    "through_utc": "2026-12-20T15:19:36Z",
+    "from_utc": "2026-09-22T19:13:14Z",
+    "through_utc": "2026-12-21T19:13:14Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3753,
-    "deduplicated_listen_count": 1911,
-    "duplicates_removed": 1842,
-    "oldest_listen_utc": "2026-09-21T18:15:32Z",
-    "newest_listen_utc": "2026-12-20T01:22:02Z"
+    "raw_listen_count": 3803,
+    "deduplicated_listen_count": 1941,
+    "duplicates_removed": 1862,
+    "oldest_listen_utc": "2026-09-25T20:09:36Z",
+    "newest_listen_utc": "2026-12-21T12:53:49Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,25 +28,33 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 56,
-      "unique_artists": 12,
-      "unique_albums": 12,
+      "listen_count": 74,
+      "unique_artists": 15,
+      "unique_albums": 16,
       "listens_without_album": 0,
       "artists": [
         {
-          "artist": "Bob Dylan",
-          "listen_count": 16
+          "artist": "רביד פלוטניק",
+          "listen_count": 17
+        },
+        {
+          "artist": "Duo Brothers",
+          "listen_count": 9
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 12
+          "listen_count": 9
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 7
         },
         {
           "artist": "Anouar Brahem",
           "listen_count": 6
         },
         {
-          "artist": "George Otsuka Quintet",
+          "artist": "ישי סוויסה ומיכאל סוויסה",
           "listen_count": 6
         },
         {
@@ -54,11 +62,15 @@
           "listen_count": 5
         },
         {
+          "artist": "Bob Dylan",
+          "listen_count": 4
+        },
+        {
           "artist": "Diana Krall",
           "listen_count": 3
         },
         {
-          "artist": "Duo Brothers",
+          "artist": "Shir Frum",
           "listen_count": 3
         },
         {
@@ -70,32 +82,39 @@
           "listen_count": 1
         },
         {
-          "artist": "Mabumi Yamaguchi",
-          "listen_count": 1
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
           "artist": "Mitski",
           "listen_count": 1
+        },
+        {
+          "artist": "Stan Getz",
+          "listen_count": 1
         }
       ],
       "albums": [
         {
-          "artist": "Bob Dylan",
-          "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 16,
-          "unique_tracks": 16,
-          "last_listened_at_utc": "2026-12-15T15:39:12Z"
+          "artist": "רביד פלוטניק",
+          "album": "תוך כדי תנועה",
+          "listen_count": 17,
+          "unique_tracks": 17,
+          "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
-          "listen_count": 12,
+          "listen_count": 9,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-16T18:42:31Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 7,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Anouar Brahem",
@@ -105,11 +124,18 @@
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
           "listen_count": 6,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-19T02:26:42Z"
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T01:44:44Z"
+        },
+        {
+          "artist": "ישי סוויסה ומיכאל סוויסה",
+          "album": "מיטת קומותיים",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T02:00:08Z"
         },
         {
           "artist": "Takeshi Inomata",
@@ -117,6 +143,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-18T02:52:44Z"
+        },
+        {
+          "artist": "Bob Dylan",
+          "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
           "artist": "Diana Krall",
@@ -133,6 +166,13 @@
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
+          "artist": "Shir Frum",
+          "album": "Frequent Consequences",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-21T01:02:32Z"
+        },
+        {
           "artist": "George Otsuka",
           "album": "Go On",
           "listen_count": 1,
@@ -147,13 +187,6 @@
           "last_listened_at_utc": "2026-12-15T01:30:08Z"
         },
         {
-          "artist": "Mabumi Yamaguchi",
-          "album": "VIENTO",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-14T00:55:41Z"
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "album": "Now!!",
           "listen_count": 1,
@@ -166,34 +199,41 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-19T14:45:58Z"
+        },
+        {
+          "artist": "Stan Getz",
+          "album": "The Sound in San Francisco (Live at Keystone Korner)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-21T12:53:49Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 521,
-      "unique_artists": 114,
-      "unique_albums": 120,
+      "listen_count": 518,
+      "unique_artists": 115,
+      "unique_albums": 121,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 61
-        },
-        {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 33
+          "listen_count": 67
         },
         {
           "artist": "Time Grove",
           "listen_count": 31
         },
         {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "listen_count": 29
+        },
+        {
           "artist": "Bob Dylan",
           "listen_count": 19
         },
         {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "listen_count": 18
+          "artist": "רביד פלוטניק",
+          "listen_count": 17
         },
         {
           "artist": "Buttering Trio",
@@ -256,11 +296,7 @@
           "listen_count": 9
         },
         {
-          "artist": "Yehezkel Raz / Claudio Constantini",
-          "listen_count": 8
-        },
-        {
-          "artist": "Dan Mayo / Yehezkel Raz",
+          "artist": "George Otsuka Quintet",
           "listen_count": 7
         },
         {
@@ -280,11 +316,11 @@
           "listen_count": 6
         },
         {
-          "artist": "George Otsuka Quintet",
+          "artist": "Thelonious Monk Septet",
           "listen_count": 6
         },
         {
-          "artist": "Thelonious Monk Septet",
+          "artist": "ישי סוויסה ומיכאל סוויסה",
           "listen_count": 6
         },
         {
@@ -294,10 +330,6 @@
         {
           "artist": "Sunao Wada Quintet + 1",
           "listen_count": 5
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "listen_count": 4
         },
         {
           "artist": "John Coltrane",
@@ -328,11 +360,23 @@
           "listen_count": 3
         },
         {
+          "artist": "Rejoicer & Eyal Talmudi",
+          "listen_count": 3
+        },
+        {
+          "artist": "Shir Frum",
+          "listen_count": 3
+        },
+        {
           "artist": "Brothers Of My Uncle",
           "listen_count": 2
         },
         {
           "artist": "Dan Mayo & Yehezkel Raz",
+          "listen_count": 2
+        },
+        {
+          "artist": "Eyal Talmudi",
           "listen_count": 2
         },
         {
@@ -358,10 +402,6 @@
         {
           "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
-        },
-        {
-          "artist": "Ahmad Jamal Trio",
-          "listen_count": 1
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -432,6 +472,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Dan Mayo / Yehezkel Raz",
+          "listen_count": 1
+        },
+        {
           "artist": "David Enhco",
           "listen_count": 1
         },
@@ -493,10 +537,6 @@
         },
         {
           "artist": "Kenny Barron Trio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Kurt Rosenwinkel",
           "listen_count": 1
         },
         {
@@ -584,6 +624,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Stan Getz",
+          "listen_count": 1
+        },
+        {
           "artist": "Studio Rio",
           "listen_count": 1
         },
@@ -641,18 +685,18 @@
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "album": "Saved My Eyes From Tears",
-          "listen_count": 33,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-02T01:37:10Z"
-        },
-        {
           "artist": "Time Grove",
           "album": "More Than One Thing",
           "listen_count": 31,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
+        },
+        {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "album": "Saved My Eyes From Tears",
+          "listen_count": 29,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
           "artist": "Bob Dylan",
@@ -662,11 +706,11 @@
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "album": "The Audience",
-          "listen_count": 18,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-22T13:46:08Z"
+          "artist": "רביד פלוטניק",
+          "album": "תוך כדי תנועה",
+          "listen_count": 17,
+          "unique_tracks": 17,
+          "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
           "artist": "Yoni Mayraz",
@@ -774,18 +818,11 @@
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
         },
         {
-          "artist": "Yehezkel Raz / Claudio Constantini",
-          "album": "Elsewhere",
-          "listen_count": 8,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-11-21T18:12:17Z"
-        },
-        {
-          "artist": "Dan Mayo / Yehezkel Raz",
-          "album": "ZU",
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
           "listen_count": 7,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-11-21T21:34:28Z"
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Marcin Wasilewski Trio",
@@ -809,11 +846,11 @@
           "last_listened_at_utc": "2026-12-10T01:29:37Z"
         },
         {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
           "listen_count": 6,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-19T02:26:42Z"
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T01:44:44Z"
         },
         {
           "artist": "Thelonious Monk Septet",
@@ -821,6 +858,13 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-08T02:33:33Z"
+        },
+        {
+          "artist": "ישי סוויסה ומיכאל סוויסה",
+          "album": "מיטת קומותיים",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T02:00:08Z"
         },
         {
           "artist": "Dudu Tassa & Jonny Greenwood",
@@ -914,6 +958,20 @@
           "last_listened_at_utc": "2026-11-27T13:14:14Z"
         },
         {
+          "artist": "Rejoicer & Eyal Talmudi",
+          "album": "The Audience",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-11-22T13:46:08Z"
+        },
+        {
+          "artist": "Shir Frum",
+          "album": "Frequent Consequences",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-21T01:02:32Z"
+        },
+        {
           "artist": "Takeshi Inomata",
           "album": "Cover Jazz - Legend Standards-",
           "listen_count": 3,
@@ -933,13 +991,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-21T21:50:43Z"
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "album": "Sonolodge",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T19:00:08Z"
         },
         {
           "artist": "Eyal Talmudi",
@@ -989,13 +1040,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
-        },
-        {
-          "artist": "Ahmad Jamal Trio",
-          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -1117,6 +1161,13 @@
           "last_listened_at_utc": "2026-12-01T01:59:45Z"
         },
         {
+          "artist": "Dan Mayo / Yehezkel Raz",
+          "album": "ZU",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-11-21T21:34:28Z"
+        },
+        {
           "artist": "David Enhco",
           "album": "Horizons (feat. Roberto Negro, Florent Nisse & Gautier Garrigue)",
           "listen_count": 1,
@@ -1227,13 +1278,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:10:23Z"
-        },
-        {
-          "artist": "Kurt Rosenwinkel",
-          "album": "The Next Step Band (Live at Smalls, 1996)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-20T20:23:30Z"
         },
         {
           "artist": "Kutiman",
@@ -1383,6 +1427,13 @@
           "last_listened_at_utc": "2026-12-12T13:12:51Z"
         },
         {
+          "artist": "Stan Getz",
+          "album": "The Sound in San Francisco (Live at Keystone Korner)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-21T12:53:49Z"
+        },
+        {
           "artist": "Studio Rio",
           "album": "Studio Rio Presents: The Brazil Connection (Studio Rio Version)",
           "listen_count": 1,
@@ -1476,9 +1527,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1911,
-      "unique_artists": 319,
-      "unique_albums": 359,
+      "listen_count": 1941,
+      "unique_artists": 320,
+      "unique_albums": 362,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1486,12 +1537,12 @@
           "listen_count": 68
         },
         {
-          "artist": "Amir Bresler",
-          "listen_count": 64
+          "artist": "Duo Brothers",
+          "listen_count": 67
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 61
+          "artist": "Amir Bresler",
+          "listen_count": 64
         },
         {
           "artist": "Anouar Brahem",
@@ -1536,6 +1587,10 @@
         {
           "artist": "Time Grove",
           "listen_count": 31
+        },
+        {
+          "artist": "רביד פלוטניק",
+          "listen_count": 29
         },
         {
           "artist": "Miles Davis",
@@ -1643,10 +1698,6 @@
         },
         {
           "artist": "Thee Sacred Souls",
-          "listen_count": 12
-        },
-        {
-          "artist": "רביד פלוטניק",
           "listen_count": 12
         },
         {
@@ -1786,6 +1837,10 @@
           "listen_count": 7
         },
         {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 7
+        },
+        {
           "artist": "Isao Suzuki Trio / Quartet",
           "listen_count": 7
         },
@@ -1830,10 +1885,6 @@
           "listen_count": 6
         },
         {
-          "artist": "George Otsuka Quintet",
-          "listen_count": 6
-        },
-        {
           "artist": "Hank Mobley",
           "listen_count": 6
         },
@@ -1843,6 +1894,10 @@
         },
         {
           "artist": "Shabaka",
+          "listen_count": 6
+        },
+        {
+          "artist": "ישי סוויסה ומיכאל סוויסה",
           "listen_count": 6
         },
         {
@@ -1998,6 +2053,10 @@
           "listen_count": 3
         },
         {
+          "artist": "Shir Frum",
+          "listen_count": 3
+        },
+        {
           "artist": "Sissoko Segal Parisien Peirani",
           "listen_count": 3
         },
@@ -2035,10 +2094,6 @@
         },
         {
           "artist": "YĪN YĪN",
-          "listen_count": 3
-        },
-        {
-          "artist": "מיכאל סוויסה וסלימפים",
           "listen_count": 3
         },
         {
@@ -2291,10 +2346,6 @@
         },
         {
           "artist": "Etta Cameron / Nikolaj Hess",
-          "listen_count": 1
-        },
-        {
-          "artist": "Ezra Collective",
           "listen_count": 1
         },
         {
@@ -2606,6 +2657,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Stan Getz",
+          "listen_count": 1
+        },
+        {
           "artist": "Steely Dan",
           "listen_count": 1
         },
@@ -2912,6 +2967,13 @@
           "listen_count": 19,
           "unique_tracks": 19,
           "last_listened_at_utc": "2026-11-13T02:39:43Z"
+        },
+        {
+          "artist": "רביד פלוטניק",
+          "album": "תוך כדי תנועה",
+          "listen_count": 17,
+          "unique_tracks": 17,
+          "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
           "artist": "Amir Bresler",
@@ -3355,6 +3417,13 @@
           "last_listened_at_utc": "2026-10-20T21:43:32Z"
         },
         {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 7,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-20T16:49:08Z"
+        },
+        {
           "artist": "Isao Suzuki Trio / Quartet",
           "album": "Blow Up",
           "listen_count": 7,
@@ -3460,11 +3529,11 @@
           "last_listened_at_utc": "2026-10-31T16:33:39Z"
         },
         {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
           "listen_count": 6,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-19T02:26:42Z"
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T01:44:44Z"
         },
         {
           "artist": "Hank Mobley",
@@ -3493,6 +3562,13 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-08T22:34:12Z"
+        },
+        {
+          "artist": "ישי סוויסה ומיכאל סוויסה",
+          "album": "מיטת קומותיים",
+          "listen_count": 6,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-21T02:00:08Z"
         },
         {
           "artist": "中村照夫",
@@ -3803,6 +3879,13 @@
           "last_listened_at_utc": "2026-10-13T20:48:09Z"
         },
         {
+          "artist": "Shir Frum",
+          "album": "Frequent Consequences",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-21T01:02:32Z"
+        },
+        {
           "artist": "Sissoko Segal Parisien Peirani",
           "album": "Les Égarés",
           "listen_count": 3,
@@ -3864,13 +3947,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-10-09T12:33:53Z"
-        },
-        {
-          "artist": "מיכאל סוויסה וסלימפים",
-          "album": "עזים על עצים",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-09-22T12:44:22Z"
         },
         {
           "artist": "Amir Bresler",
@@ -4382,13 +4458,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T22:11:46Z"
-        },
-        {
-          "artist": "Ezra Collective",
-          "album": "Here Because of Hope",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-21T18:15:32Z"
         },
         {
           "artist": "Fatoumata Diawara",
@@ -4958,6 +5027,13 @@
           "last_listened_at_utc": "2026-10-21T20:23:22Z"
         },
         {
+          "artist": "Stan Getz",
+          "album": "The Sound in San Francisco (Live at Keystone Korner)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-21T12:53:49Z"
+        },
+        {
           "artist": "Steely Dan",
           "album": "Aja",
           "listen_count": 1,
@@ -5276,6 +5352,603 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1797857629,
+      "listened_at_utc": "2026-12-21T12:53:49Z",
+      "artist": "Stan Getz",
+      "track": "Spoken introduction by Stan Getz (Live At The Keystone Korner, San Francisco May 1976)",
+      "album": "The Sound in San Francisco (Live at Keystone Korner)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+          "286ec4c2-b5ca-4f85-b331-280a6d73dd14"
+        ],
+        "release_mbid": "19e2b3b5-a42d-4322-b859-b0b5cb571a54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797820954,
+      "listened_at_utc": "2026-12-21T02:42:34Z",
+      "artist": "רביד פלוטניק",
+      "track": "שלווה בארמונותייך",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "cfbdc758-c821-483d-b3fa-06308b707783",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797820954,
+      "listened_at_utc": "2026-12-21T02:42:34Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏שלווה בארמונותייך",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "cfbdc758-c821-483d-b3fa-06308b707783",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797820699,
+      "listened_at_utc": "2026-12-21T02:38:19Z",
+      "artist": "רביד פלוטניק",
+      "track": "גיבור",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "4355463e-fddb-4f18-9184-62a97d479e04",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797820699,
+      "listened_at_utc": "2026-12-21T02:38:19Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏גיבור",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "4355463e-fddb-4f18-9184-62a97d479e04",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797820421,
+      "listened_at_utc": "2026-12-21T02:33:41Z",
+      "artist": "רביד פלוטניק",
+      "track": "גברת טיקטוק",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "bf70f634-c3dc-4f85-b334-bce5fda53300",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797820163,
+      "listened_at_utc": "2026-12-21T02:29:23Z",
+      "artist": "רביד פלוטניק",
+      "track": "ערב טוב טרוריסטים",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "10488db4-1feb-4288-b160-12c0d16d8315",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797820163,
+      "listened_at_utc": "2026-12-21T02:29:23Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏ערב טוב טרוריסטים",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "10488db4-1feb-4288-b160-12c0d16d8315",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797819890,
+      "listened_at_utc": "2026-12-21T02:24:50Z",
+      "artist": "רביד פלוטניק",
+      "track": "בלדה לביישן",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {},
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797819890,
+      "listened_at_utc": "2026-12-21T02:24:50Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏בלדה לביישן",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797819689,
+      "listened_at_utc": "2026-12-21T02:21:29Z",
+      "artist": "רביד פלוטניק",
+      "track": "פתמטר",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {},
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797819689,
+      "listened_at_utc": "2026-12-21T02:21:29Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏פתמטר",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797819495,
+      "listened_at_utc": "2026-12-21T02:18:15Z",
+      "artist": "רביד פלוטניק",
+      "track": "קנדריק",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "68683b5b-d20a-4ab0-af0e-a33727eca2c4",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797819495,
+      "listened_at_utc": "2026-12-21T02:18:15Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏קנדריק",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "68683b5b-d20a-4ab0-af0e-a33727eca2c4",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797819283,
+      "listened_at_utc": "2026-12-21T02:14:43Z",
+      "artist": "רביד פלוטניק",
+      "track": "קוקוריקו (אל תדליקו אותי)",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "41caeba0-ae0e-488a-8a67-ba4bf2f13d53",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797819078,
+      "listened_at_utc": "2026-12-21T02:11:18Z",
+      "artist": "רביד פלוטניק",
+      "track": "קורבן",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {},
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797819078,
+      "listened_at_utc": "2026-12-21T02:11:18Z",
+      "artist": "רביד פלוטניק",
+      "track": "‏קורבן",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1797818803,
+      "listened_at_utc": "2026-12-21T02:06:43Z",
+      "artist": "רביד פלוטניק",
+      "track": "גולם",
+      "album": "תוך כדי תנועה",
+      "musicbrainz": {
+        "artist_mbids": [
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "recording_mbid": "ad147b8f-aaae-4205-a6fa-80c1f925571d",
+        "release_mbid": "2932e637-1a1d-487e-958b-3c3c96a9b877",
+        "release_group_mbid": "8db28f0b-10fb-4cf8-80c6-90ef32862975"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797818408,
+      "listened_at_utc": "2026-12-21T02:00:08Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "הסוויסות",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9",
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "release_mbid": "cada9f5e-d520-4f09-aa37-ac43564bbb51"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797818222,
+      "listened_at_utc": "2026-12-21T01:57:02Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "תירס חם",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9",
+          "6ae32931-a621-4bb8-b937-d0e29dbd74f6"
+        ],
+        "release_mbid": "cada9f5e-d520-4f09-aa37-ac43564bbb51"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797818129,
+      "listened_at_utc": "2026-12-21T01:55:29Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "בים בם (קטע מעבר)",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9"
+        ],
+        "release_mbid": "cada9f5e-d520-4f09-aa37-ac43564bbb51"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797817978,
+      "listened_at_utc": "2026-12-21T01:52:58Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "שיש",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9"
+        ],
+        "recording_mbid": "29ace7a8-55ac-4e6a-8be3-3ea8e85ab593",
+        "release_mbid": "fda4c4b4-3448-483e-87a5-d02288e3576b",
+        "release_group_mbid": "ac9feac0-76fe-4912-8752-a8eb8f72c45b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797817795,
+      "listened_at_utc": "2026-12-21T01:49:55Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "אחשילי",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9",
+          "6115e91d-6728-48a5-a384-a468743f30a5"
+        ],
+        "release_mbid": "cada9f5e-d520-4f09-aa37-ac43564bbb51"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797817610,
+      "listened_at_utc": "2026-12-21T01:46:50Z",
+      "artist": "ישי סוויסה ומיכאל סוויסה",
+      "track": "אמאלה",
+      "album": "מיטת קומותיים",
+      "musicbrainz": {
+        "artist_mbids": [
+          "48842539-dc4c-41e9-b35b-e150c61c173c",
+          "12fe1253-bc0d-4965-ab22-427017048df9"
+        ],
+        "release_mbid": "cada9f5e-d520-4f09-aa37-ac43564bbb51"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797817484,
+      "listened_at_utc": "2026-12-21T01:44:44Z",
+      "artist": "Duo Brothers",
+      "track": "Wake 'n Bake",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "79066cd4-c050-4a5c-b5fe-58ef6edc9bd4",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797817201,
+      "listened_at_utc": "2026-12-21T01:40:01Z",
+      "artist": "Duo Brothers",
+      "track": "The Sound Of Satin",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "7bfeae06-082c-4ad2-a64d-18a46aa993cf",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797815711,
+      "listened_at_utc": "2026-12-21T01:15:11Z",
+      "artist": "Duo Brothers",
+      "track": "Bring In The Gorilla",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "cb90ddf5-5b53-49e1-b3c3-0f4acde2fe18",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797815523,
+      "listened_at_utc": "2026-12-21T01:12:03Z",
+      "artist": "Duo Brothers",
+      "track": "Move Over",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "8455e837-0175-42fd-bc98-2afa2063c289",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797815321,
+      "listened_at_utc": "2026-12-21T01:08:41Z",
+      "artist": "Duo Brothers",
+      "track": "All In",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "57029e51-809f-4690-a461-78707f3c07c3",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797815073,
+      "listened_at_utc": "2026-12-21T01:04:33Z",
+      "artist": "Duo Brothers",
+      "track": "Not Everything Tastes Like Falafel",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "77aaa526-ea13-4288-ae70-1063a9ac6d9f",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797814952,
+      "listened_at_utc": "2026-12-21T01:02:32Z",
+      "artist": "Shir Frum",
+      "track": "Ooh Baby",
+      "album": "Frequent Consequences",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1377ce02-0a09-4ab9-9539-9d1520e7be55"
+        ],
+        "release_mbid": "a096b346-c228-4477-ad9c-52b3ad5c881a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797814803,
+      "listened_at_utc": "2026-12-21T01:00:03Z",
+      "artist": "Shir Frum",
+      "track": "Fool",
+      "album": "Frequent Consequences",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1377ce02-0a09-4ab9-9539-9d1520e7be55"
+        ],
+        "release_mbid": "a096b346-c228-4477-ad9c-52b3ad5c881a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797814669,
+      "listened_at_utc": "2026-12-21T00:57:49Z",
+      "artist": "Shir Frum",
+      "track": "Frequent Consequences",
+      "album": "Frequent Consequences",
+      "musicbrainz": {
+        "artist_mbids": [
+          "1377ce02-0a09-4ab9-9539-9d1520e7be55"
+        ],
+        "release_mbid": "a096b346-c228-4477-ad9c-52b3ad5c881a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1797785348,
+      "listened_at_utc": "2026-12-20T16:49:08Z",
+      "artist": "George Otsuka Quintet",
+      "track": "Physical Structure",
+      "album": "Physical Structure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "32c0d85d-f50a-438b-95ae-bc740ca37bae",
+        "release_mbid": "b64f65d7-a2d9-46df-a282-290918274164",
+        "release_group_mbid": "6be3e9a9-7b9b-4f9f-9dfb-50f441e4bd62"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1797729722,
       "listened_at_utc": "2026-12-20T01:22:02Z",
@@ -40956,81 +41629,6 @@
         "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
         "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
         "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790081062,
-      "listened_at_utc": "2026-09-22T12:44:22Z",
-      "artist": "מיכאל סוויסה וסלימפים",
-      "track": "משה בתיבה",
-      "album": "עזים על עצים",
-      "musicbrainz": {
-        "artist_mbids": [
-          "12fe1253-bc0d-4965-ab22-427017048df9",
-          "50e4f7ca-6a87-47f2-9a68-18c0a2be3e20"
-        ],
-        "recording_mbid": "452c559b-58ae-4625-9800-2c10e8d5d05f",
-        "release_mbid": "2e0654f9-ced6-4874-9f3f-a761964aef8a",
-        "release_group_mbid": "d7242de3-bf59-4476-8bca-00dba4acd878"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790080898,
-      "listened_at_utc": "2026-09-22T12:41:38Z",
-      "artist": "מיכאל סוויסה וסלימפים",
-      "track": "נצ'י נצ'",
-      "album": "עזים על עצים",
-      "musicbrainz": {
-        "artist_mbids": [
-          "12fe1253-bc0d-4965-ab22-427017048df9",
-          "50e4f7ca-6a87-47f2-9a68-18c0a2be3e20"
-        ],
-        "recording_mbid": "dbb03fdf-bb39-4d53-9d88-8fa13435414e",
-        "release_mbid": "2e0654f9-ced6-4874-9f3f-a761964aef8a",
-        "release_group_mbid": "d7242de3-bf59-4476-8bca-00dba4acd878"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790080771,
-      "listened_at_utc": "2026-09-22T12:39:31Z",
-      "artist": "מיכאל סוויסה וסלימפים",
-      "track": "שמן ארגן",
-      "album": "עזים על עצים",
-      "musicbrainz": {
-        "artist_mbids": [
-          "12fe1253-bc0d-4965-ab22-427017048df9",
-          "50e4f7ca-6a87-47f2-9a68-18c0a2be3e20"
-        ],
-        "recording_mbid": "36129859-7a2e-47ae-abff-7074129eb6f4",
-        "release_mbid": "2e0654f9-ced6-4874-9f3f-a761964aef8a",
-        "release_group_mbid": "d7242de3-bf59-4476-8bca-00dba4acd878"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790014532,
-      "listened_at_utc": "2026-09-21T18:15:32Z",
-      "artist": "Ezra Collective",
-      "track": "Blow Your Trumpet",
-      "album": "Here Because of Hope",
-      "musicbrainz": {
-        "artist_mbids": [
-          "d51acca9-a88b-4f5c-a2fe-f069de70ca1d"
-        ],
-        "recording_mbid": "b36f4641-8344-4375-abb6-041eb4b6ff9e",
-        "release_mbid": "82c9e364-478a-4f76-a070-8b71be637d55",
-        "release_group_mbid": "969c9bee-5b5f-46db-b423-7aaeffe36282"
       },
       "submission_clients": [
         "ListenBrainz lastfm importer v2"
