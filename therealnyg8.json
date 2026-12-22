@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-21T19:13:14Z",
+  "generated_at_utc": "2026-12-22T16:57:55Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-22T19:13:14Z",
-    "through_utc": "2026-12-21T19:13:14Z",
+    "from_utc": "2026-09-23T16:57:55Z",
+    "through_utc": "2026-12-22T16:57:55Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 74,
-      "unique_artists": 15,
-      "unique_albums": 16,
+      "listen_count": 66,
+      "unique_artists": 13,
+      "unique_albums": 14,
       "listens_without_album": 0,
       "artists": [
         {
@@ -42,15 +42,15 @@
           "listen_count": 9
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 9
-        },
-        {
           "artist": "George Otsuka Quintet",
           "listen_count": 7
         },
         {
           "artist": "Anouar Brahem",
+          "listen_count": 6
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 6
         },
         {
@@ -62,10 +62,6 @@
           "listen_count": 5
         },
         {
-          "artist": "Bob Dylan",
-          "listen_count": 4
-        },
-        {
           "artist": "Diana Krall",
           "listen_count": 3
         },
@@ -75,10 +71,6 @@
         },
         {
           "artist": "George Otsuka",
-          "listen_count": 1
-        },
-        {
-          "artist": "Isao Suzuki Trio",
           "listen_count": 1
         },
         {
@@ -103,13 +95,6 @@
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 9,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T18:42:31Z"
-        },
-        {
           "artist": "George Otsuka Quintet",
           "album": "Physical Structure",
           "listen_count": 7,
@@ -131,6 +116,13 @@
           "last_listened_at_utc": "2026-12-21T01:44:44Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 6,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T18:42:31Z"
+        },
+        {
           "artist": "ישי סוויסה ומיכאל סוויסה",
           "album": "מיטת קומותיים",
           "listen_count": 6,
@@ -143,13 +135,6 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-18T02:52:44Z"
-        },
-        {
-          "artist": "Bob Dylan",
-          "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
           "artist": "Diana Krall",
@@ -180,13 +165,6 @@
           "last_listened_at_utc": "2026-12-17T02:01:56Z"
         },
         {
-          "artist": "Isao Suzuki Trio",
-          "album": "Black Orpheus",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-15T01:30:08Z"
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "album": "Now!!",
           "listen_count": 1,
@@ -210,9 +188,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 518,
-      "unique_artists": 115,
-      "unique_albums": 121,
+      "listen_count": 474,
+      "unique_artists": 106,
+      "unique_albums": 111,
       "listens_without_album": 0,
       "artists": [
         {
@@ -221,11 +199,11 @@
         },
         {
           "artist": "Time Grove",
-          "listen_count": 31
+          "listen_count": 25
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 29
+          "listen_count": 22
         },
         {
           "artist": "Bob Dylan",
@@ -248,16 +226,16 @@
           "listen_count": 16
         },
         {
-          "artist": "Anouar Brahem",
-          "listen_count": 14
-        },
-        {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
         },
         {
           "artist": "Takeshi Inomata",
           "listen_count": 13
+        },
+        {
+          "artist": "Anouar Brahem",
+          "listen_count": 12
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
@@ -284,10 +262,6 @@
           "listen_count": 11
         },
         {
-          "artist": "Alon Aboutboul",
-          "listen_count": 10
-        },
-        {
           "artist": "Oscar Peterson",
           "listen_count": 9
         },
@@ -309,10 +283,6 @@
         },
         {
           "artist": "Bill Evans Trio",
-          "listen_count": 6
-        },
-        {
-          "artist": "Diana Krall",
           "listen_count": 6
         },
         {
@@ -348,19 +318,15 @@
           "listen_count": 3
         },
         {
+          "artist": "Diana Krall",
+          "listen_count": 3
+        },
+        {
           "artist": "Hideto Kanai Group",
           "listen_count": 3
         },
         {
-          "artist": "Joshua Redman",
-          "listen_count": 3
-        },
-        {
           "artist": "Nahokimama",
-          "listen_count": 3
-        },
-        {
-          "artist": "Rejoicer & Eyal Talmudi",
           "listen_count": 3
         },
         {
@@ -372,27 +338,11 @@
           "listen_count": 2
         },
         {
-          "artist": "Dan Mayo & Yehezkel Raz",
-          "listen_count": 2
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "listen_count": 2
-        },
-        {
           "artist": "Hino-Kikuchi Duo",
           "listen_count": 2
         },
         {
-          "artist": "Jimi Prasad Orchestra",
-          "listen_count": 2
-        },
-        {
           "artist": "Rejoicer",
-          "listen_count": 2
-        },
-        {
-          "artist": "Tatran & Eyal Talmudi",
           "listen_count": 2
         },
         {
@@ -469,10 +419,6 @@
         },
         {
           "artist": "Cornelius Claudio Kreusch",
-          "listen_count": 1
-        },
-        {
-          "artist": "Dan Mayo / Yehezkel Raz",
           "listen_count": 1
         },
         {
@@ -670,10 +616,6 @@
         {
           "artist": "Xavier Belin / Baptiste Poulin",
           "listen_count": 1
-        },
-        {
-          "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
-          "listen_count": 1
         }
       ],
       "albums": [
@@ -687,14 +629,14 @@
         {
           "artist": "Time Grove",
           "album": "More Than One Thing",
-          "listen_count": 31,
+          "listen_count": 25,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
           "album": "Saved My Eyes From Tears",
-          "listen_count": 29,
+          "listen_count": 22,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
@@ -720,18 +662,18 @@
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
         },
         {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 14,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-19T03:09:00Z"
-        },
-        {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
           "listen_count": 14,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
+        },
+        {
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 12,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
           "artist": "Buttering Trio",
@@ -781,13 +723,6 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-09T22:02:56Z"
-        },
-        {
-          "artist": "Alon Aboutboul",
-          "album": "Footprints on Water",
-          "listen_count": 10,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-11-22T14:45:23Z"
         },
         {
           "artist": "Takeshi Inomata",
@@ -924,13 +859,6 @@
         },
         {
           "artist": "Diana Krall",
-          "album": "The Girl In The Other Room",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-21T20:45:59Z"
-        },
-        {
-          "artist": "Diana Krall",
           "album": "The Girl in the Other Room",
           "listen_count": 3,
           "unique_tracks": 3,
@@ -944,25 +872,11 @@
           "last_listened_at_utc": "2026-12-12T19:54:14Z"
         },
         {
-          "artist": "Joshua Redman",
-          "album": "If Ever You Would Leave Us (we play for Rollins)",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-22T13:55:09Z"
-        },
-        {
           "artist": "Nahokimama",
           "album": "Kyōdō, Pt. 2",
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-11-27T13:14:14Z"
-        },
-        {
-          "artist": "Rejoicer & Eyal Talmudi",
-          "album": "The Audience",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
           "artist": "Shir Frum",
@@ -986,20 +900,6 @@
           "last_listened_at_utc": "2026-12-02T00:02:59Z"
         },
         {
-          "artist": "Dan Mayo & Yehezkel Raz",
-          "album": "Session 1",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T21:50:43Z"
-        },
-        {
-          "artist": "Eyal Talmudi",
-          "album": "Sonolodge II",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T21:29:01Z"
-        },
-        {
           "artist": "Hino-Kikuchi Duo",
           "album": "Edges",
           "listen_count": 2,
@@ -1007,25 +907,11 @@
           "last_listened_at_utc": "2026-12-06T20:23:00Z"
         },
         {
-          "artist": "Jimi Prasad Orchestra",
-          "album": "Help With Your Heart",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-22T14:07:34Z"
-        },
-        {
           "artist": "Rejoicer",
           "album": "Voodoo at Home",
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-11-23T00:14:26Z"
-        },
-        {
-          "artist": "Tatran & Eyal Talmudi",
-          "album": "Two Days",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-21T19:44:28Z"
         },
         {
           "artist": "Terumasa Hino Quintet",
@@ -1159,13 +1045,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:59:45Z"
-        },
-        {
-          "artist": "Dan Mayo / Yehezkel Raz",
-          "album": "ZU",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-21T21:34:28Z"
         },
         {
           "artist": "David Enhco",
@@ -1516,13 +1395,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-24T20:33:52Z"
-        },
-        {
-          "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
-          "album": "Immigrés",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T13:58:44Z"
         }
       ]
     },
