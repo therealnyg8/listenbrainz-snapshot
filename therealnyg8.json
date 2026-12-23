@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-22T16:57:55Z",
+  "generated_at_utc": "2026-12-23T16:43:55Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-23T16:57:55Z",
-    "through_utc": "2026-12-22T16:57:55Z",
+    "from_utc": "2026-09-24T16:43:55Z",
+    "through_utc": "2026-12-23T16:43:55Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
@@ -28,7 +28,7 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 66,
+      "listen_count": 63,
       "unique_artists": 13,
       "unique_albums": 14,
       "listens_without_album": 0,
@@ -50,10 +50,6 @@
           "listen_count": 6
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 6
-        },
-        {
           "artist": "ישי סוויסה ומיכאל סוויסה",
           "listen_count": 6
         },
@@ -63,6 +59,10 @@
         },
         {
           "artist": "Diana Krall",
+          "listen_count": 3
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 3
         },
         {
@@ -116,13 +116,6 @@
           "last_listened_at_utc": "2026-12-21T01:44:44Z"
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 6,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T18:42:31Z"
-        },
-        {
           "artist": "ישי סוויסה ומיכאל סוויסה",
           "album": "מיטת קומותיים",
           "listen_count": 6,
@@ -149,6 +142,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
+        },
+        {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-16T18:42:31Z"
         },
         {
           "artist": "Shir Frum",
@@ -188,18 +188,14 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 474,
-      "unique_artists": 106,
-      "unique_albums": 111,
+      "listen_count": 437,
+      "unique_artists": 97,
+      "unique_albums": 101,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
           "listen_count": 67
-        },
-        {
-          "artist": "Time Grove",
-          "listen_count": 25
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -210,12 +206,12 @@
           "listen_count": 19
         },
         {
-          "artist": "רביד פלוטניק",
-          "listen_count": 17
+          "artist": "Time Grove",
+          "listen_count": 19
         },
         {
-          "artist": "Buttering Trio",
-          "listen_count": 16
+          "artist": "רביד פלוטניק",
+          "listen_count": 17
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -247,10 +243,6 @@
         },
         {
           "artist": "Michael Bublé",
-          "listen_count": 11
-        },
-        {
-          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "listen_count": 11
         },
         {
@@ -302,6 +294,10 @@
           "listen_count": 5
         },
         {
+          "artist": "Buttering Trio",
+          "listen_count": 4
+        },
+        {
           "artist": "John Coltrane",
           "listen_count": 4
         },
@@ -342,7 +338,7 @@
           "listen_count": 2
         },
         {
-          "artist": "Rejoicer",
+          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "listen_count": 2
         },
         {
@@ -375,10 +371,6 @@
         },
         {
           "artist": "Avishai Cohen & Gothenburg Symphony Orchestra",
-          "listen_count": 1
-        },
-        {
-          "artist": "Bacao Rhythm & Steel Band",
           "listen_count": 1
         },
         {
@@ -470,10 +462,6 @@
           "listen_count": 1
         },
         {
-          "artist": "JJ Whitefield",
-          "listen_count": 1
-        },
-        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "listen_count": 1
         },
@@ -483,10 +471,6 @@
         },
         {
           "artist": "Kenny Barron Trio",
-          "listen_count": 1
-        },
-        {
-          "artist": "Kutiman",
           "listen_count": 1
         },
         {
@@ -538,10 +522,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Mitchum Yacoub",
-          "listen_count": 1
-        },
-        {
           "artist": "Mitski",
           "listen_count": 1
         },
@@ -562,10 +542,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Project Gemini",
-          "listen_count": 1
-        },
-        {
           "artist": "Return to Forever featuring Chick Corea",
           "listen_count": 1
         },
@@ -582,14 +558,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Sébastien Lovato",
-          "listen_count": 1
-        },
-        {
-          "artist": "The Breathing Effect",
-          "listen_count": 1
-        },
-        {
           "artist": "Thomas Dutronc",
           "listen_count": 1
         },
@@ -603,10 +571,6 @@
         },
         {
           "artist": "Tuomo & Markus/Verneri Pohjola",
-          "listen_count": 1
-        },
-        {
-          "artist": "Tutankhamun",
           "listen_count": 1
         },
         {
@@ -627,13 +591,6 @@
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 25,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-28T19:50:40Z"
-        },
-        {
           "artist": "Eyal Talmudi/ Roy Chen",
           "album": "Saved My Eyes From Tears",
           "listen_count": 22,
@@ -646,6 +603,13 @@
           "listen_count": 19,
           "unique_tracks": 19,
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
+        },
+        {
+          "artist": "Time Grove",
+          "album": "More Than One Thing",
+          "listen_count": 19,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
           "artist": "רביד פלוטניק",
@@ -676,13 +640,6 @@
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
-          "artist": "Buttering Trio",
-          "album": "Foursome",
-          "listen_count": 12,
-          "unique_tracks": 12,
-          "last_listened_at_utc": "2026-11-22T23:41:52Z"
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 12,
@@ -702,13 +659,6 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-06T13:51:11Z"
-        },
-        {
-          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
-          "album": "New Moves",
-          "listen_count": 11,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-11-24T21:38:26Z"
         },
         {
           "artist": "Van Lupo",
@@ -907,11 +857,11 @@
           "last_listened_at_utc": "2026-12-06T20:23:00Z"
         },
         {
-          "artist": "Rejoicer",
-          "album": "Voodoo at Home",
+          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
+          "album": "New Moves",
           "listen_count": 2,
           "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-23T00:14:26Z"
+          "last_listened_at_utc": "2026-11-24T21:38:26Z"
         },
         {
           "artist": "Terumasa Hino Quintet",
@@ -968,13 +918,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-02T02:40:26Z"
-        },
-        {
-          "artist": "Bacao Rhythm & Steel Band",
-          "album": "Expansions",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T23:50:57Z"
         },
         {
           "artist": "Benjamín Gísli Trio",
@@ -1131,13 +1074,6 @@
           "last_listened_at_utc": "2026-12-15T01:30:08Z"
         },
         {
-          "artist": "JJ Whitefield",
-          "album": "Brother All Alone",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-23T00:06:53Z"
-        },
-        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "album": "Venus Audio Grade Selection Vol.1 by Masamitsu Fukuda",
           "listen_count": 1,
@@ -1157,13 +1093,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:10:23Z"
-        },
-        {
-          "artist": "Kutiman",
-          "album": "Open",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T23:58:19Z"
         },
         {
           "artist": "Larry Coryell",
@@ -1250,13 +1179,6 @@
           "last_listened_at_utc": "2026-12-02T02:46:58Z"
         },
         {
-          "artist": "Mitchum Yacoub",
-          "album": "Living High in the Brass Empire",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T23:45:27Z"
-        },
-        {
           "artist": "Mitski",
           "album": "Laurel Hell",
           "listen_count": 1,
@@ -1292,13 +1214,6 @@
           "last_listened_at_utc": "2026-12-01T01:22:26Z"
         },
         {
-          "artist": "Project Gemini",
-          "album": "The Children Of Scorpio",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-23T00:09:10Z"
-        },
-        {
           "artist": "Return to Forever featuring Chick Corea",
           "album": "Return To The Seventh Galaxy",
           "listen_count": 1,
@@ -1325,20 +1240,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:33:01Z"
-        },
-        {
-          "artist": "Sébastien Lovato",
-          "album": "Music Boox",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T23:01:43Z"
-        },
-        {
-          "artist": "The Breathing Effect",
-          "album": "Eli & Harry",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-22T23:54:47Z"
         },
         {
           "artist": "Thomas Dutronc",
@@ -1374,13 +1275,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:40:09Z"
-        },
-        {
-          "artist": "Tutankhamun",
-          "album": "Big Foot",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-23T00:03:54Z"
         },
         {
           "artist": "Wes Montgomery",
