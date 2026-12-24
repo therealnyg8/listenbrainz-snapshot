@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-23T16:43:55Z",
+  "generated_at_utc": "2026-12-24T16:37:51Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-24T16:43:55Z",
-    "through_utc": "2026-12-23T16:43:55Z",
+    "from_utc": "2026-09-25T16:37:51Z",
+    "through_utc": "2026-12-24T16:37:51Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 63,
-      "unique_artists": 13,
-      "unique_albums": 14,
+      "listen_count": 54,
+      "unique_artists": 10,
+      "unique_albums": 11,
       "listens_without_album": 0,
       "artists": [
         {
@@ -40,10 +40,6 @@
         {
           "artist": "Duo Brothers",
           "listen_count": 9
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "listen_count": 7
         },
         {
           "artist": "Anouar Brahem",
@@ -62,20 +58,12 @@
           "listen_count": 3
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "artist": "George Otsuka Quintet",
           "listen_count": 3
         },
         {
           "artist": "Shir Frum",
           "listen_count": 3
-        },
-        {
-          "artist": "George Otsuka",
-          "listen_count": 1
-        },
-        {
-          "artist": "Masaru Imada Quartet",
-          "listen_count": 1
         },
         {
           "artist": "Mitski",
@@ -93,13 +81,6 @@
           "listen_count": 17,
           "unique_tracks": 17,
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
-          "listen_count": 7,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Anouar Brahem",
@@ -144,11 +125,11 @@
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
           "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T18:42:31Z"
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Shir Frum",
@@ -156,20 +137,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-21T01:02:32Z"
-        },
-        {
-          "artist": "George Otsuka",
-          "album": "Go On",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-17T02:01:56Z"
-        },
-        {
-          "artist": "Masaru Imada Quartet",
-          "album": "Now!!",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-17T02:54:31Z"
         },
         {
           "artist": "Mitski",
@@ -188,7 +155,7 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 437,
+      "listen_count": 425,
       "unique_artists": 97,
       "unique_albums": 101,
       "listens_without_album": 0,
@@ -203,10 +170,6 @@
         },
         {
           "artist": "Bob Dylan",
-          "listen_count": 19
-        },
-        {
-          "artist": "Time Grove",
           "listen_count": 19
         },
         {
@@ -230,16 +193,16 @@
           "listen_count": 13
         },
         {
-          "artist": "Anouar Brahem",
-          "listen_count": 12
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 12
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 12
+        },
+        {
+          "artist": "Anouar Brahem",
+          "listen_count": 11
         },
         {
           "artist": "Michael Bublé",
@@ -260,6 +223,10 @@
         {
           "artist": "Shalosh",
           "listen_count": 9
+        },
+        {
+          "artist": "Time Grove",
+          "listen_count": 8
         },
         {
           "artist": "George Otsuka Quintet",
@@ -605,13 +572,6 @@
           "last_listened_at_utc": "2026-12-15T15:39:12Z"
         },
         {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 19,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-11-28T19:50:40Z"
-        },
-        {
           "artist": "רביד פלוטניק",
           "album": "תוך כדי תנועה",
           "listen_count": 17,
@@ -633,13 +593,6 @@
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
         },
         {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 12,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-19T03:09:00Z"
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 12,
@@ -652,6 +605,13 @@
           "listen_count": 12,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
+        },
+        {
+          "artist": "Anouar Brahem",
+          "album": "The Astounding Eyes Of Rita",
+          "listen_count": 11,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
           "artist": "Michael Bublé",
@@ -701,6 +661,13 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
+        },
+        {
+          "artist": "Time Grove",
+          "album": "More Than One Thing",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
           "artist": "George Otsuka Quintet",
