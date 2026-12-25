@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-24T16:37:51Z",
+  "generated_at_utc": "2026-12-25T16:41:24Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-25T16:37:51Z",
-    "through_utc": "2026-12-24T16:37:51Z",
+    "from_utc": "2026-09-26T16:41:24Z",
+    "through_utc": "2026-12-25T16:41:24Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3803,
-    "deduplicated_listen_count": 1941,
-    "duplicates_removed": 1862,
-    "oldest_listen_utc": "2026-09-25T20:09:36Z",
-    "newest_listen_utc": "2026-12-21T12:53:49Z"
+    "raw_listen_count": 3795,
+    "deduplicated_listen_count": 1927,
+    "duplicates_removed": 1868,
+    "oldest_listen_utc": "2026-09-26T19:37:00Z",
+    "newest_listen_utc": "2026-12-25T02:49:06Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,7 +28,7 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 54,
+      "listen_count": 56,
       "unique_artists": 10,
       "unique_albums": 11,
       "listens_without_album": 0,
@@ -39,7 +39,7 @@
         },
         {
           "artist": "Duo Brothers",
-          "listen_count": 9
+          "listen_count": 12
         },
         {
           "artist": "Anouar Brahem",
@@ -50,8 +50,8 @@
           "listen_count": 6
         },
         {
-          "artist": "Takeshi Inomata",
-          "listen_count": 5
+          "artist": "Vince Guaraldi",
+          "listen_count": 4
         },
         {
           "artist": "Diana Krall",
@@ -83,18 +83,18 @@
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
+          "listen_count": 9,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-25T02:49:06Z"
+        },
+        {
           "artist": "Anouar Brahem",
           "album": "The Astounding Eyes Of Rita",
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
-        },
-        {
-          "artist": "Duo Brothers",
-          "album": "Cream and Sugar",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-21T01:44:44Z"
         },
         {
           "artist": "ישי סוויסה ומיכאל סוויסה",
@@ -104,11 +104,11 @@
           "last_listened_at_utc": "2026-12-21T02:00:08Z"
         },
         {
-          "artist": "Takeshi Inomata",
-          "album": "The Dialogue",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-12-18T02:52:44Z"
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
           "artist": "Diana Krall",
@@ -155,14 +155,14 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 425,
-      "unique_artists": 97,
-      "unique_albums": 101,
+      "listen_count": 427,
+      "unique_artists": 94,
+      "unique_albums": 98,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 67
+          "listen_count": 70
         },
         {
           "artist": "Eyal Talmudi/ Roy Chen",
@@ -269,6 +269,10 @@
           "listen_count": 4
         },
         {
+          "artist": "Vince Guaraldi",
+          "listen_count": 4
+        },
+        {
           "artist": "中村照夫",
           "listen_count": 4
         },
@@ -302,10 +306,6 @@
         },
         {
           "artist": "Hino-Kikuchi Duo",
-          "listen_count": 2
-        },
-        {
-          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
           "listen_count": 2
         },
         {
@@ -421,10 +421,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Ingrid Laubrock's Sleepthief",
-          "listen_count": 1
-        },
-        {
           "artist": "Isao Suzuki Trio",
           "listen_count": 1
         },
@@ -501,10 +497,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Obradovic-Tixier Duo",
-          "listen_count": 1
-        },
-        {
           "artist": "Peter Somuah",
           "listen_count": 1
         },
@@ -542,10 +534,6 @@
         },
         {
           "artist": "Wes Montgomery",
-          "listen_count": 1
-        },
-        {
-          "artist": "Xavier Belin / Baptiste Poulin",
           "listen_count": 1
         }
       ],
@@ -649,6 +637,13 @@
           "last_listened_at_utc": "2026-12-06T21:35:38Z"
         },
         {
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
+          "listen_count": 9,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-25T02:49:06Z"
+        },
+        {
           "artist": "Oscar Peterson",
           "album": "Exclusively for My Friends: My Favorite Instrument, Vol. IV (Live)",
           "listen_count": 9,
@@ -698,13 +693,6 @@
           "last_listened_at_utc": "2026-12-10T01:29:37Z"
         },
         {
-          "artist": "Duo Brothers",
-          "album": "Cream and Sugar",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-21T01:44:44Z"
-        },
-        {
           "artist": "Thelonious Monk Septet",
           "album": "Monk's Music",
           "listen_count": 6,
@@ -752,6 +740,13 @@
           "listen_count": 4,
           "unique_tracks": 4,
           "last_listened_at_utc": "2026-12-12T13:02:24Z"
+        },
+        {
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
           "artist": "中村照夫",
@@ -822,13 +817,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-06T20:23:00Z"
-        },
-        {
-          "artist": "Sol Monk / Tamuz Dekel / Dor Sam",
-          "album": "New Moves",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-11-24T21:38:26Z"
         },
         {
           "artist": "Terumasa Hino Quintet",
@@ -1027,13 +1015,6 @@
           "last_listened_at_utc": "2026-12-06T20:35:10Z"
         },
         {
-          "artist": "Ingrid Laubrock's Sleepthief",
-          "album": "Sleepthief",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-24T20:23:20Z"
-        },
-        {
           "artist": "Isao Suzuki Trio",
           "album": "Black Orpheus",
           "listen_count": 1,
@@ -1167,13 +1148,6 @@
           "last_listened_at_utc": "2026-12-02T02:37:38Z"
         },
         {
-          "artist": "Obradovic-Tixier Duo",
-          "album": "Jiggled Juggler",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-24T20:40:14Z"
-        },
-        {
           "artist": "Peter Somuah",
           "album": "Outer Space",
           "listen_count": 1,
@@ -1249,29 +1223,22 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:49:03Z"
-        },
-        {
-          "artist": "Xavier Belin / Baptiste Poulin",
-          "album": "Crossing - Digression",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-24T20:33:52Z"
         }
       ]
     },
     "last_90_days": {
-      "listen_count": 1941,
-      "unique_artists": 320,
-      "unique_albums": 362,
+      "listen_count": 1927,
+      "unique_artists": 319,
+      "unique_albums": 360,
       "listens_without_album": 0,
       "artists": [
         {
-          "artist": "Bob Dylan",
-          "listen_count": 68
+          "artist": "Duo Brothers",
+          "listen_count": 70
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 67
+          "artist": "Bob Dylan",
+          "listen_count": 68
         },
         {
           "artist": "Amir Bresler",
@@ -1414,10 +1381,6 @@
           "listen_count": 12
         },
         {
-          "artist": "Haruomi Hosono",
-          "listen_count": 12
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 12
         },
@@ -1487,10 +1450,6 @@
         },
         {
           "artist": "Hermanos Gutiérrez",
-          "listen_count": 10
-        },
-        {
-          "artist": "Mac DeMarco",
           "listen_count": 10
         },
         {
@@ -1722,6 +1681,10 @@
           "listen_count": 4
         },
         {
+          "artist": "Vince Guaraldi",
+          "listen_count": 4
+        },
+        {
           "artist": "Akusmi",
           "listen_count": 3
         },
@@ -1863,6 +1826,10 @@
         },
         {
           "artist": "Ginger Root",
+          "listen_count": 2
+        },
+        {
+          "artist": "Haruomi Hosono",
           "listen_count": 2
         },
         {
@@ -2138,10 +2105,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-          "listen_count": 1
-        },
-        {
           "artist": "Hideo Ichikawa Trio",
           "listen_count": 1
         },
@@ -2243,6 +2206,10 @@
         },
         {
           "artist": "Mabumi Yamaguchi",
+          "listen_count": 1
+        },
+        {
+          "artist": "Mac DeMarco",
           "listen_count": 1
         },
         {
@@ -2507,10 +2474,6 @@
         },
         {
           "artist": "Xavier Belin / Baptiste Poulin",
-          "listen_count": 1
-        },
-        {
-          "artist": "Yellow Magic Orchestra",
           "listen_count": 1
         },
         {
@@ -2807,13 +2770,6 @@
           "last_listened_at_utc": "2026-10-20T13:24:54Z"
         },
         {
-          "artist": "Haruomi Hosono",
-          "album": "Yours Sincerely",
-          "listen_count": 12,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-10-17T19:26:59Z"
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 12,
@@ -3038,11 +2994,11 @@
           "last_listened_at_utc": "2026-10-13T22:35:21Z"
         },
         {
-          "artist": "Mac DeMarco",
-          "album": "Seaplane Dog",
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
           "listen_count": 9,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-09-25T21:06:10Z"
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-25T02:49:06Z"
         },
         {
           "artist": "Oscar Peterson",
@@ -3262,13 +3218,6 @@
           "last_listened_at_utc": "2026-10-31T16:33:39Z"
         },
         {
-          "artist": "Duo Brothers",
-          "album": "Cream and Sugar",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-21T01:44:44Z"
-        },
-        {
           "artist": "Hank Mobley",
           "album": "Soul Station (Remastered 2013)",
           "listen_count": 6,
@@ -3470,6 +3419,13 @@
           "listen_count": 4,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-10-18T20:48:21Z"
+        },
+        {
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+          "listen_count": 4,
+          "unique_tracks": 4,
+          "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
           "artist": "Akusmi",
@@ -3771,6 +3727,13 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-28T22:18:20Z"
+        },
+        {
+          "artist": "Haruomi Hosono",
+          "album": "Yours Sincerely",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-10-17T19:26:59Z"
         },
         {
           "artist": "Hino-Kikuchi Duo",
@@ -4289,13 +4252,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-03T00:08:03Z"
-        },
-        {
-          "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-          "album": "Pacific",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-25T20:37:14Z"
         },
         {
           "artist": "Hideo Ichikawa Trio",
@@ -5012,13 +4968,6 @@
           "last_listened_at_utc": "2026-11-24T20:33:52Z"
         },
         {
-          "artist": "Yellow Magic Orchestra",
-          "album": "Solid State Survivor",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-25T20:41:21Z"
-        },
-        {
           "artist": "Yosi Horikawa",
           "album": "Spaces",
           "listen_count": 1,
@@ -5085,6 +5034,141 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1798166946,
+      "listened_at_utc": "2026-12-25T02:49:06Z",
+      "artist": "Duo Brothers",
+      "track": "Move Over",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "8455e837-0175-42fd-bc98-2afa2063c289",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798166745,
+      "listened_at_utc": "2026-12-25T02:45:45Z",
+      "artist": "Duo Brothers",
+      "track": "All In",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "57029e51-809f-4690-a461-78707f3c07c3",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798166496,
+      "listened_at_utc": "2026-12-25T02:41:36Z",
+      "artist": "Duo Brothers",
+      "track": "Not Everything Tastes Like Falafel",
+      "album": "Cream and Sugar",
+      "musicbrainz": {
+        "artist_mbids": [
+          "c41a1508-8112-413f-b8ca-494cd10a1bf7"
+        ],
+        "recording_mbid": "77aaa526-ea13-4288-ae70-1063a9ac6d9f",
+        "release_mbid": "8813ea55-d6e2-4a3a-9a81-6e004c6c23ec",
+        "release_group_mbid": "f34e137b-63e0-46b8-9293-be4c3669ecf5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798123651,
+      "listened_at_utc": "2026-12-24T14:47:31Z",
+      "artist": "Vince Guaraldi",
+      "track": "Linus And Lucy (2022 Mix)",
+      "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d",
+          "05b5488d-7141-4b21-819b-d4713abf2a98"
+        ],
+        "release_mbid": "c934ef2a-b442-3556-9a69-15003befea0a",
+        "recording_mbid": "9a419408-56b5-49df-93dc-3ed50c5766ca",
+        "release_group_mbid": "b6b1c43f-71be-4865-8472-3a55a1d9fb9b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798123453,
+      "listened_at_utc": "2026-12-24T14:44:13Z",
+      "artist": "Vince Guaraldi",
+      "track": "My Little Drum (2022 Mix)",
+      "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05b5488d-7141-4b21-819b-d4713abf2a98",
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "release_mbid": "c934ef2a-b442-3556-9a69-15003befea0a",
+        "recording_mbid": "3f371997-8be8-4558-9841-039387b37dde",
+        "release_group_mbid": "b6b1c43f-71be-4865-8472-3a55a1d9fb9b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798123309,
+      "listened_at_utc": "2026-12-24T14:41:49Z",
+      "artist": "Vince Guaraldi",
+      "track": "What Child Is This (2022 Mix)",
+      "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "05b5488d-7141-4b21-819b-d4713abf2a98",
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "release_mbid": "c934ef2a-b442-3556-9a69-15003befea0a",
+        "recording_mbid": "62f10408-c075-41d5-a4af-1e0363fef271",
+        "release_group_mbid": "b6b1c43f-71be-4865-8472-3a55a1d9fb9b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798122999,
+      "listened_at_utc": "2026-12-24T14:36:39Z",
+      "artist": "Vince Guaraldi",
+      "track": "O Tannenbaum (2022 Mix)",
+      "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "ce1b2c5d-bb96-4a4c-8471-4adf2e6e8999",
+        "release_mbid": "44d30e33-cc75-4f54-848d-6e6ad6ade3a3",
+        "release_group_mbid": "b6b1c43f-71be-4865-8472-3a55a1d9fb9b"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1797857629,
       "listened_at_utc": "2026-12-21T12:53:49Z",
@@ -40993,377 +41077,6 @@
       },
       "submission_clients": [
         "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790370370,
-      "listened_at_utc": "2026-09-25T21:06:10Z",
-      "artist": "Mac DeMarco",
-      "track": "20260123",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "0a2fa643-cc2d-47f1-b1b4-b189185465a9",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790370229,
-      "listened_at_utc": "2026-09-25T21:03:49Z",
-      "artist": "Mac DeMarco",
-      "track": "20260121",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "b3c3123b-f3d2-478b-bf72-ea853841f20f",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790370044,
-      "listened_at_utc": "2026-09-25T21:00:44Z",
-      "artist": "Mac DeMarco",
-      "track": "20260120",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "e8307d6e-d029-42c9-a579-f417c2484140",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369908,
-      "listened_at_utc": "2026-09-25T20:58:28Z",
-      "artist": "Mac DeMarco",
-      "track": "20260118",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "41a9f7e7-409e-4c43-8b1d-c227d64483de",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369785,
-      "listened_at_utc": "2026-09-25T20:56:25Z",
-      "artist": "Mac DeMarco",
-      "track": "20260112",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "a769b5c4-bc7c-4efa-a3d3-85566a92f0be",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369621,
-      "listened_at_utc": "2026-09-25T20:53:41Z",
-      "artist": "Mac DeMarco",
-      "track": "20260111",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "d0561312-f3c3-4388-b593-af806bb7c7f0",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369472,
-      "listened_at_utc": "2026-09-25T20:51:12Z",
-      "artist": "Mac DeMarco",
-      "track": "20260109 Wave Goodbye",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "3ad4451c-f66b-49ba-aa8a-94eeafcfbd12",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369278,
-      "listened_at_utc": "2026-09-25T20:47:58Z",
-      "artist": "Mac DeMarco",
-      "track": "20260107 2 Madam Crown",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "b863d31d-97da-43d3-a7a2-26fec2cc84e9",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790369133,
-      "listened_at_utc": "2026-09-25T20:45:33Z",
-      "artist": "Mac DeMarco",
-      "track": "20260106",
-      "album": "Seaplane Dog",
-      "musicbrainz": {
-        "artist_mbids": [
-          "f2492c31-54a8-4347-a1fc-f81f72873bbf"
-        ],
-        "recording_mbid": "9c55078b-ee20-4918-9fb8-fecd64268523",
-        "release_mbid": "d564eec5-5721-4c2e-8173-dc9e8536ab4b",
-        "release_group_mbid": "8e963165-2f70-40f3-980a-847610339f10"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790368881,
-      "listened_at_utc": "2026-09-25T20:41:21Z",
-      "artist": "Yellow Magic Orchestra",
-      "track": "Behind the Mask",
-      "album": "Solid State Survivor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ac5af671-1df0-4312-8b7b-e61992ecc883"
-        ],
-        "recording_mbid": "85ee28c4-5921-4e49-b2a2-b02e2d42a90a",
-        "release_mbid": "5a4cb376-47d2-4d1e-9a2e-3c161efe9578",
-        "release_group_mbid": "0b232453-8666-361f-b1db-2578fc4a9f97"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790368634,
-      "listened_at_utc": "2026-09-25T20:37:14Z",
-      "artist": "Haruomi Hosono、Shigeru Suzuki、Tatsuro Yamashita",
-      "track": "Saigono Rakuen",
-      "album": "Pacific",
-      "musicbrainz": {},
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790368465,
-      "listened_at_utc": "2026-09-25T20:34:25Z",
-      "artist": "Haruomi Hosono",
-      "track": "Anemo Wheel",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ec5fd0fc-0c83-4f6e-9b75-4118e0b0ecab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790368224,
-      "listened_at_utc": "2026-09-25T20:30:24Z",
-      "artist": "Haruomi Hosono",
-      "track": "Figlio perduto",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "c295d338-a01d-4f4c-8207-d5b344b5afcb",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790368054,
-      "listened_at_utc": "2026-09-25T20:27:34Z",
-      "artist": "Haruomi Hosono",
-      "track": "Humming \"Dream of Love\"",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d3279f69-bb8f-445b-aed0-2adc11e2e713",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367964,
-      "listened_at_utc": "2026-09-25T20:26:04Z",
-      "artist": "Haruomi Hosono",
-      "track": "To a Wild Rose",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "d04c8153-2389-48a9-a5b0-b8763268bbec",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367763,
-      "listened_at_utc": "2026-09-25T20:22:43Z",
-      "artist": "Haruomi Hosono",
-      "track": "Happy Holiday",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "ed4635a0-a12c-41b7-9034-5b0ef7aa4292",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367512,
-      "listened_at_utc": "2026-09-25T20:18:32Z",
-      "artist": "Haruomi Hosono",
-      "track": "Rojiura (Walking Vibration)",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "1471ee1e-5c73-4efa-9de5-022cd6b61674",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367389,
-      "listened_at_utc": "2026-09-25T20:16:29Z",
-      "artist": "Haruomi Hosono",
-      "track": "M for Mandala",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "2bf61904-8d73-4d1c-90af-05e24af4e1e0",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367267,
-      "listened_at_utc": "2026-09-25T20:14:27Z",
-      "artist": "Haruomi Hosono",
-      "track": "Ayurveda",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "a767c2ea-7bfa-4408-ba4f-67186d011a53",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790367155,
-      "listened_at_utc": "2026-09-25T20:12:35Z",
-      "artist": "Haruomi Hosono",
-      "track": "Sincerely",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "3d6cb878-812a-466b-85cc-48b1f5310308",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790366976,
-      "listened_at_utc": "2026-09-25T20:09:36Z",
-      "artist": "Haruomi Hosono",
-      "track": "Note of Mothership",
-      "album": "Yours Sincerely",
-      "musicbrainz": {
-        "artist_mbids": [
-          "078be324-de92-4c72-9371-65bdcf324154"
-        ],
-        "recording_mbid": "31e23c5e-a658-41f1-84fb-e6ec724044ab",
-        "release_mbid": "a9b8536a-0932-4354-9633-a6aee5809cff",
-        "release_group_mbid": "bd0bc887-4e29-4559-a607-d5d245ab328e"
-      },
-      "submission_clients": [
         "ListenBrainz lastfm importer v2"
       ]
     }
