@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-25T16:41:24Z",
+  "generated_at_utc": "2026-12-26T15:45:41Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-26T16:41:24Z",
-    "through_utc": "2026-12-25T16:41:24Z",
+    "from_utc": "2026-09-27T15:45:41Z",
+    "through_utc": "2026-12-26T15:45:41Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3795,
-    "deduplicated_listen_count": 1927,
-    "duplicates_removed": 1868,
-    "oldest_listen_utc": "2026-09-26T19:37:00Z",
-    "newest_listen_utc": "2026-12-25T02:49:06Z"
+    "raw_listen_count": 3771,
+    "deduplicated_listen_count": 1915,
+    "duplicates_removed": 1856,
+    "oldest_listen_utc": "2026-09-27T20:35:41Z",
+    "newest_listen_utc": "2026-12-26T01:48:48Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 56,
-      "unique_artists": 10,
-      "unique_albums": 11,
+      "listen_count": 69,
+      "unique_artists": 13,
+      "unique_albums": 15,
       "listens_without_album": 0,
       "artists": [
         {
@@ -42,7 +42,15 @@
           "listen_count": 12
         },
         {
-          "artist": "Anouar Brahem",
+          "artist": "Cookin Soul",
+          "listen_count": 11
+        },
+        {
+          "artist": "טונה",
+          "listen_count": 8
+        },
+        {
+          "artist": "Vince Guaraldi",
           "listen_count": 6
         },
         {
@@ -50,27 +58,31 @@
           "listen_count": 6
         },
         {
-          "artist": "Vince Guaraldi",
-          "listen_count": 4
-        },
-        {
-          "artist": "Diana Krall",
-          "listen_count": 3
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "listen_count": 3
-        },
-        {
           "artist": "Shir Frum",
           "listen_count": 3
         },
         {
-          "artist": "Mitski",
+          "artist": "Chima Anya / SoulChef",
+          "listen_count": 1
+        },
+        {
+          "artist": "Funky DL",
+          "listen_count": 1
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "listen_count": 1
+        },
+        {
+          "artist": "Mr Slipz",
           "listen_count": 1
         },
         {
           "artist": "Stan Getz",
+          "listen_count": 1
+        },
+        {
+          "artist": "The Doppelgangaz",
           "listen_count": 1
         }
       ],
@@ -83,6 +95,13 @@
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T01:13:16Z"
+        },
+        {
           "artist": "Duo Brothers",
           "album": "Cream and Sugar",
           "listen_count": 9,
@@ -90,11 +109,11 @@
           "last_listened_at_utc": "2026-12-25T02:49:06Z"
         },
         {
-          "artist": "Anouar Brahem",
-          "album": "The Astounding Eyes Of Rita",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-19T03:09:00Z"
+          "artist": "טונה",
+          "album": "ראפ מטורף",
+          "listen_count": 8,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-26T01:48:48Z"
         },
         {
           "artist": "ישי סוויסה ומיכאל סוויסה",
@@ -111,25 +130,11 @@
           "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
-          "artist": "Diana Krall",
-          "album": "The Girl in the Other Room",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-19T01:58:38Z"
-        },
-        {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
-          "listen_count": 3,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Shir Frum",
@@ -139,11 +144,39 @@
           "last_listened_at_utc": "2026-12-21T01:02:32Z"
         },
         {
-          "artist": "Mitski",
-          "album": "Laurel Hell",
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Remastered 2026)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
+          "artist": "Chima Anya / SoulChef",
+          "album": "No Pressure",
           "listen_count": 1,
           "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-19T14:45:58Z"
+          "last_listened_at_utc": "2026-12-26T01:23:10Z"
+        },
+        {
+          "artist": "Funky DL",
+          "album": "The In and Out of Love Tape",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:14:40Z"
+        },
+        {
+          "artist": "George Otsuka Quintet",
+          "album": "Physical Structure",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-20T16:49:08Z"
+        },
+        {
+          "artist": "Mr Slipz",
+          "album": "Bloom",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:18:37Z"
         },
         {
           "artist": "Stan Getz",
@@ -151,13 +184,20 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-21T12:53:49Z"
+        },
+        {
+          "artist": "The Doppelgangaz",
+          "album": "Beats for Brothels, Vol. 4",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:20:38Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 427,
-      "unique_artists": 94,
-      "unique_albums": 98,
+      "listen_count": 452,
+      "unique_artists": 100,
+      "unique_albums": 105,
       "listens_without_album": 0,
       "artists": [
         {
@@ -205,6 +245,10 @@
           "listen_count": 11
         },
         {
+          "artist": "Cookin Soul",
+          "listen_count": 11
+        },
+        {
           "artist": "Michael Bublé",
           "listen_count": 11
         },
@@ -229,6 +273,10 @@
           "listen_count": 8
         },
         {
+          "artist": "טונה",
+          "listen_count": 8
+        },
+        {
           "artist": "George Otsuka Quintet",
           "listen_count": 7
         },
@@ -249,6 +297,10 @@
           "listen_count": 6
         },
         {
+          "artist": "Vince Guaraldi",
+          "listen_count": 6
+        },
+        {
           "artist": "ישי סוויסה ומיכאל סוויסה",
           "listen_count": 6
         },
@@ -266,10 +318,6 @@
         },
         {
           "artist": "John Coltrane",
-          "listen_count": 4
-        },
-        {
-          "artist": "Vince Guaraldi",
           "listen_count": 4
         },
         {
@@ -365,6 +413,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Chima Anya / SoulChef",
+          "listen_count": 1
+        },
+        {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
           "listen_count": 1
         },
@@ -394,6 +446,10 @@
         },
         {
           "artist": "Etta Cameron / Nikolaj Hess",
+          "listen_count": 1
+        },
+        {
+          "artist": "Funky DL",
           "listen_count": 1
         },
         {
@@ -489,6 +545,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Mr Slipz",
+          "listen_count": 1
+        },
+        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "listen_count": 1
         },
@@ -514,6 +574,10 @@
         },
         {
           "artist": "Sultan Stevenson",
+          "listen_count": 1
+        },
+        {
+          "artist": "The Doppelgangaz",
           "listen_count": 1
         },
         {
@@ -602,6 +666,13 @@
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T01:13:16Z"
+        },
+        {
           "artist": "Michael Bublé",
           "album": "Christmas (Deluxe 10th Anniversary Edition)",
           "listen_count": 11,
@@ -663,6 +734,13 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "ראפ מטורף",
+          "listen_count": 8,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-26T01:48:48Z"
         },
         {
           "artist": "George Otsuka Quintet",
@@ -833,6 +911,13 @@
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Remastered 2026)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
           "album": "Surprise !",
           "listen_count": 1,
@@ -917,6 +1002,13 @@
           "last_listened_at_utc": "2026-12-06T23:48:35Z"
         },
         {
+          "artist": "Chima Anya / SoulChef",
+          "album": "No Pressure",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:23:10Z"
+        },
+        {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
           "album": "NRG 1",
           "listen_count": 1,
@@ -971,6 +1063,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T22:11:46Z"
+        },
+        {
+          "artist": "Funky DL",
+          "album": "The In and Out of Love Tape",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:14:40Z"
         },
         {
           "artist": "Gary Burton Quartet",
@@ -1134,6 +1233,13 @@
           "last_listened_at_utc": "2026-12-19T14:45:58Z"
         },
         {
+          "artist": "Mr Slipz",
+          "album": "Bloom",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:18:37Z"
+        },
+        {
           "artist": "Nikolaj Hess / Jens Skou Olsen / Christina von Bülow",
           "album": "Free Syllables (Live)",
           "listen_count": 1,
@@ -1183,6 +1289,13 @@
           "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
+          "artist": "The Doppelgangaz",
+          "album": "Beats for Brothels, Vol. 4",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:20:38Z"
+        },
+        {
           "artist": "Thomas Dutronc",
           "album": "Frenchy",
           "listen_count": 1,
@@ -1227,9 +1340,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1927,
-      "unique_artists": 319,
-      "unique_albums": 360,
+      "listen_count": 1915,
+      "unique_artists": 320,
+      "unique_albums": 361,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1249,20 +1362,16 @@
           "listen_count": 57
         },
         {
+          "artist": "טונה",
+          "listen_count": 51
+        },
+        {
           "artist": "Rejoicer",
           "listen_count": 47
         },
         {
           "artist": "Morphine",
           "listen_count": 44
-        },
-        {
-          "artist": "Ahmad Jamal Trio",
-          "listen_count": 43
-        },
-        {
-          "artist": "טונה",
-          "listen_count": 43
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -1287,6 +1396,10 @@
         {
           "artist": "Time Grove",
           "listen_count": 31
+        },
+        {
+          "artist": "Ahmad Jamal Trio",
+          "listen_count": 30
         },
         {
           "artist": "רביד פלוטניק",
@@ -1361,10 +1474,6 @@
           "listen_count": 13
         },
         {
-          "artist": "Richard & Linda Thompson",
-          "listen_count": 13
-        },
-        {
           "artist": "Roy Hargrove Quintet",
           "listen_count": 13
         },
@@ -1402,6 +1511,10 @@
         },
         {
           "artist": "Bullion",
+          "listen_count": 11
+        },
+        {
+          "artist": "Cookin Soul",
           "listen_count": 11
         },
         {
@@ -1505,10 +1618,6 @@
           "listen_count": 8
         },
         {
-          "artist": "Songs: Ohia",
-          "listen_count": 8
-        },
-        {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
         },
@@ -1586,6 +1695,10 @@
         },
         {
           "artist": "Shabaka",
+          "listen_count": 6
+        },
+        {
+          "artist": "Vince Guaraldi",
           "listen_count": 6
         },
         {
@@ -1678,10 +1791,6 @@
         },
         {
           "artist": "Tinashe",
-          "listen_count": 4
-        },
-        {
-          "artist": "Vince Guaraldi",
           "listen_count": 4
         },
         {
@@ -1793,10 +1902,6 @@
           "listen_count": 3
         },
         {
-          "artist": "Ahmad Jamal",
-          "listen_count": 2
-        },
-        {
           "artist": "Arctic Monkeys",
           "listen_count": 2
         },
@@ -1901,6 +2006,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Ahmad Jamal",
+          "listen_count": 1
+        },
+        {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
           "listen_count": 1
         },
@@ -1977,6 +2086,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Chima Anya / SoulChef",
+          "listen_count": 1
+        },
+        {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
           "listen_count": 1
         },
@@ -1998,10 +2111,6 @@
         },
         {
           "artist": "Cornelius Claudio Kreusch",
-          "listen_count": 1
-        },
-        {
-          "artist": "Crosby, Stills & Nash",
           "listen_count": 1
         },
         {
@@ -2070,6 +2179,10 @@
         },
         {
           "artist": "Fripp & Eno",
+          "listen_count": 1
+        },
+        {
+          "artist": "Funky DL",
           "listen_count": 1
         },
         {
@@ -2201,10 +2314,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Loudon Wainwright III, Iris DeMent",
-          "listen_count": 1
-        },
-        {
           "artist": "Mabumi Yamaguchi",
           "listen_count": 1
         },
@@ -2278,6 +2387,10 @@
         },
         {
           "artist": "Mitski",
+          "listen_count": 1
+        },
+        {
+          "artist": "Mr Slipz",
           "listen_count": 1
         },
         {
@@ -2402,6 +2515,10 @@
         },
         {
           "artist": "The Breathing Effect",
+          "listen_count": 1
+        },
+        {
+          "artist": "The Doppelgangaz",
           "listen_count": 1
         },
         {
@@ -2539,13 +2656,6 @@
           "last_listened_at_utc": "2026-11-04T22:07:48Z"
         },
         {
-          "artist": "Ahmad Jamal Trio",
-          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-          "listen_count": 43,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-20T20:19:21Z"
-        },
-        {
           "artist": "Parquet Courts",
           "album": "Wide Awake!",
           "listen_count": 38,
@@ -2574,6 +2684,13 @@
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
+          "artist": "Ahmad Jamal Trio",
+          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
+          "listen_count": 30,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-11-20T20:19:21Z"
+        },
+        {
           "artist": "Miles Davis",
           "album": "Kind of Blue",
           "listen_count": 28,
@@ -2600,6 +2717,13 @@
           "listen_count": 25,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-10-31T15:54:26Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "ראפ מטורף",
+          "listen_count": 24,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T01:48:48Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -2686,13 +2810,6 @@
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
         },
         {
-          "artist": "טונה",
-          "album": "ראפ מטורף",
-          "listen_count": 16,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-10-22T20:49:22Z"
-        },
-        {
           "artist": "Diana Krall",
           "album": "The Girl In The Other Room",
           "listen_count": 15,
@@ -2733,13 +2850,6 @@
           "listen_count": 13,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-17T21:56:42Z"
-        },
-        {
-          "artist": "Richard & Linda Thompson",
-          "album": "I Want To See The Bright Lights Tonight",
-          "listen_count": 13,
-          "unique_tracks": 13,
-          "last_listened_at_utc": "2026-09-26T21:06:07Z"
         },
         {
           "artist": "Roy Hargrove Quintet",
@@ -2824,6 +2934,13 @@
           "listen_count": 11,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-10-03T12:08:00Z"
+        },
+        {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T01:13:16Z"
         },
         {
           "artist": "Erykah Badu",
@@ -3062,13 +3179,6 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-04T14:30:27Z"
-        },
-        {
-          "artist": "Songs: Ohia",
-          "album": "The Magnolia Electric Co.",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-09-26T20:14:19Z"
         },
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
@@ -3855,6 +3965,13 @@
           "last_listened_at_utc": "2026-12-05T14:05:19Z"
         },
         {
+          "artist": "Vince Guaraldi",
+          "album": "A Charlie Brown Christmas (Remastered 2026)",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
           "artist": "Young Fathers",
           "album": "Heavy Heavy",
           "listen_count": 2,
@@ -3874,13 +3991,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-09-27T21:38:53Z"
-        },
-        {
-          "artist": "Ahmad Jamal",
-          "album": "Marseille",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-26T23:10:47Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -4030,6 +4140,13 @@
           "last_listened_at_utc": "2026-10-28T23:00:58Z"
         },
         {
+          "artist": "Chima Anya / SoulChef",
+          "album": "No Pressure",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:23:10Z"
+        },
+        {
           "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
           "album": "NRG 1",
           "listen_count": 1,
@@ -4070,13 +4187,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:59:45Z"
-        },
-        {
-          "artist": "Crosby, Stills & Nash",
-          "album": "Replay",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-26T21:16:03Z"
         },
         {
           "artist": "Culture Club",
@@ -4196,6 +4306,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-11-01T22:24:24Z"
+        },
+        {
+          "artist": "Funky DL",
+          "album": "The In and Out of Love Tape",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:14:40Z"
         },
         {
           "artist": "Gary Burton Quartet",
@@ -4429,13 +4546,6 @@
           "last_listened_at_utc": "2026-10-03T22:07:26Z"
         },
         {
-          "artist": "Loudon Wainwright III, Iris DeMent",
-          "album": "Bleecker Street: Greenwich Village in the 60's",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-26T21:21:33Z"
-        },
-        {
           "artist": "Mabumi Yamaguchi",
           "album": "VIENTO",
           "listen_count": 1,
@@ -4574,6 +4684,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-19T14:45:58Z"
+        },
+        {
+          "artist": "Mr Slipz",
+          "album": "Bloom",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:18:37Z"
         },
         {
           "artist": "New Fossils",
@@ -4828,6 +4945,13 @@
           "last_listened_at_utc": "2026-11-22T23:54:47Z"
         },
         {
+          "artist": "The Doppelgangaz",
+          "album": "Beats for Brothels, Vol. 4",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T01:20:38Z"
+        },
+        {
           "artist": "The Jimi Hendrix Experience",
           "album": "Axis: Bold As Love",
           "listen_count": 1,
@@ -5034,6 +5158,472 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1798249728,
+      "listened_at_utc": "2026-12-26T01:48:48Z",
+      "artist": "טונה",
+      "track": "אוזניות",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398",
+          "2178d2bb-423d-4ee8-8f64-0f8d978596da"
+        ],
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798249513,
+      "listened_at_utc": "2026-12-26T01:45:13Z",
+      "artist": "טונה",
+      "track": "אוזניות",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398",
+          "2178d2bb-423d-4ee8-8f64-0f8d978596da"
+        ],
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798249355,
+      "listened_at_utc": "2026-12-26T01:42:35Z",
+      "artist": "טונה",
+      "track": "וויו וויו",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "84d1300b-ff5f-47c3-a78b-de61a610bd3f",
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
+        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798249167,
+      "listened_at_utc": "2026-12-26T01:39:27Z",
+      "artist": "טונה",
+      "track": "תחת אש",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "1acb8c66-6d0d-44f0-8e5c-679e150be5f0",
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
+        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248977,
+      "listened_at_utc": "2026-12-26T01:36:17Z",
+      "artist": "טונה",
+      "track": "ראפ מטורף",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398",
+          "2e1a029a-5157-407c-9cab-1e0e302b3274"
+        ],
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248793,
+      "listened_at_utc": "2026-12-26T01:33:13Z",
+      "artist": "טונה",
+      "track": "ראש למעלה",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "8f6f2c37-4c40-4fe9-a1f1-44cedcd8e6f2",
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
+        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248630,
+      "listened_at_utc": "2026-12-26T01:30:30Z",
+      "artist": "טונה",
+      "track": "ציוד כבד",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "4a9e06d7-3169-46d8-ba1a-dbfcd42dafe1",
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
+        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248330,
+      "listened_at_utc": "2026-12-26T01:25:30Z",
+      "artist": "טונה",
+      "track": "אמן אמן אמן",
+      "album": "ראפ מטורף",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "f51e8a15-7cb7-4b9e-a3ee-44e37b81ec0b",
+        "release_mbid": "3467e1eb-aea9-49dc-be5a-3a38b43e1670",
+        "release_group_mbid": "acd8e959-ef99-45db-9004-e099ddbff6bf"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248190,
+      "listened_at_utc": "2026-12-26T01:23:10Z",
+      "artist": "Chima Anya / SoulChef",
+      "track": "Don't Be Afraid",
+      "album": "No Pressure",
+      "musicbrainz": {
+        "artist_mbids": [
+          "632bf207-2f64-4146-b8fd-95e043490e1d",
+          "b7302cd1-8f0d-46ce-b869-872922c4002d"
+        ]
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798248038,
+      "listened_at_utc": "2026-12-26T01:20:38Z",
+      "artist": "The Doppelgangaz",
+      "track": "Martini",
+      "album": "Beats for Brothels, Vol. 4",
+      "musicbrainz": {
+        "artist_mbids": [
+          "bb276148-faf8-417d-853e-d56086f99f00"
+        ],
+        "recording_mbid": "5c353596-4aed-4fa7-bc17-42ccd6464dcb",
+        "release_mbid": "b69ce72e-b8b0-4d93-9087-823caee6913e",
+        "release_group_mbid": "522c7071-e8b1-4a0e-b71c-13d78cdd66bb"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247917,
+      "listened_at_utc": "2026-12-26T01:18:37Z",
+      "artist": "Mr Slipz",
+      "track": "Bloom",
+      "album": "Bloom",
+      "musicbrainz": {
+        "artist_mbids": [
+          "e0a9ae5a-894b-4dd7-9d7d-7466e9933bba"
+        ],
+        "recording_mbid": "300b2292-9af7-4eff-b4b1-80df8b1c80ae",
+        "release_mbid": "83f13618-7505-4566-86dc-16d2bee404cd",
+        "release_group_mbid": "134b5f6b-dc0b-4201-a74c-13e545303d03"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247680,
+      "listened_at_utc": "2026-12-26T01:14:40Z",
+      "artist": "Funky DL",
+      "track": "Ms Carmelita",
+      "album": "The In and Out of Love Tape",
+      "musicbrainz": {
+        "artist_mbids": [
+          "aa74f3dc-c63b-463f-a7ed-bfe42e0c59c0"
+        ],
+        "recording_mbid": "7e0d48c1-790e-4e59-96fd-34f0708dfd33",
+        "release_mbid": "419ebf93-fcc4-45d0-b448-e971a851e9ac",
+        "release_group_mbid": "3959db0a-d564-4873-a17f-c88de46c150d"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247596,
+      "listened_at_utc": "2026-12-26T01:13:16Z",
+      "artist": "Cookin Soul",
+      "track": "Unhappy (outro)",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "fcb76fcf-18fb-4c7f-aa0e-6d32e53fd6ec",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247461,
+      "listened_at_utc": "2026-12-26T01:11:01Z",
+      "artist": "Cookin Soul",
+      "track": "The Holiday Agenda",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "bc764153-e34d-40eb-a3a6-e6dcf282b783",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247396,
+      "listened_at_utc": "2026-12-26T01:09:56Z",
+      "artist": "Cookin Soul",
+      "track": "HO (skit)",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "f74c3ccd-5425-4605-bbdb-b9b349eeb489",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247186,
+      "listened_at_utc": "2026-12-26T01:06:26Z",
+      "artist": "Cookin Soul",
+      "track": "XXXmas Ladies",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "9032a9ab-717b-4d9c-883c-444202383dcf",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798247104,
+      "listened_at_utc": "2026-12-26T01:05:04Z",
+      "artist": "Cookin Soul",
+      "track": "Llegó Navidad",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "e405a07e-afe3-48b1-91bc-017d06c7774c",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246934,
+      "listened_at_utc": "2026-12-26T01:02:14Z",
+      "artist": "Cookin Soul",
+      "track": "Wonderfull",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "7c410fac-fff1-4e6d-bddc-e4c73af5137c",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246867,
+      "listened_at_utc": "2026-12-26T01:01:07Z",
+      "artist": "Cookin Soul",
+      "track": "Santa's Pot Belly (skit)",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "52e3fd0d-633a-49aa-95d0-6f98eee805af",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246734,
+      "listened_at_utc": "2026-12-26T00:58:54Z",
+      "artist": "Cookin Soul",
+      "track": "MF Grinch",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "17c7ae5e-ea69-41fe-99ec-93422d8d6de8",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246606,
+      "listened_at_utc": "2026-12-26T00:56:46Z",
+      "artist": "Cookin Soul",
+      "track": "Smoke a Lil' Xmas Tree",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "be2397ea-207f-4440-b80a-7bebb04958e6",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246458,
+      "listened_at_utc": "2026-12-26T00:54:18Z",
+      "artist": "Cookin Soul",
+      "track": "Let It Snowwwww",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "09da67a2-ccb0-44e9-b035-c5f04d376e51",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798246325,
+      "listened_at_utc": "2026-12-26T00:52:05Z",
+      "artist": "Cookin Soul",
+      "track": "Naughty or Nutz",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "b3ffe1ce-3175-4535-b255-0f0ea6f2a621",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798209781,
+      "listened_at_utc": "2026-12-25T14:43:01Z",
+      "artist": "Vince Guaraldi",
+      "track": "What Child Is This (Remastered 2026)",
+      "album": "A Charlie Brown Christmas (Remastered 2026)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "release_mbid": "c934ef2a-b442-3556-9a69-15003befea0a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798209473,
+      "listened_at_utc": "2026-12-25T14:37:53Z",
+      "artist": "Vince Guaraldi",
+      "track": "O Tannenbaum (Remastered 2026)",
+      "album": "A Charlie Brown Christmas (Remastered 2026)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "release_mbid": "c934ef2a-b442-3556-9a69-15003befea0a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1798166946,
       "listened_at_utc": "2026-12-25T02:49:06Z",
@@ -40365,715 +40955,6 @@
           "60f32468-07df-408f-a3d7-622af9271da6"
         ],
         "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790465533,
-      "listened_at_utc": "2026-09-26T23:32:13Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "No Greater Love (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790465355,
-      "listened_at_utc": "2026-09-26T23:29:15Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Music, Music, Music (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790465165,
-      "listened_at_utc": "2026-09-26T23:26:05Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Moonlight In Vermont (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "04963036-4468-4e93-8842-7508ecafd800",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790465010,
-      "listened_at_utc": "2026-09-26T23:23:30Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Surrey With The Fringe On The Top (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790464797,
-      "listened_at_utc": "2026-09-26T23:19:57Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790464247,
-      "listened_at_utc": "2026-09-26T23:10:47Z",
-      "artist": "Ahmad Jamal",
-      "track": "Autumn Leaves",
-      "album": "Marseille",
-      "musicbrainz": {
-        "artist_mbids": [
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "recording_mbid": "f59b4209-a4fa-488e-9cd6-645fb23abbf3",
-        "release_mbid": "0cef2e35-f28c-4f2f-be49-865a893ff5fe",
-        "release_group_mbid": "ab18774e-691f-30b3-89c2-3695fa44d639"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790463997,
-      "listened_at_utc": "2026-09-26T23:06:37Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "What's New (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "14c54935-16f9-46ab-b57b-ad5ad4ee81cb",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790463775,
-      "listened_at_utc": "2026-09-26T23:02:55Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Wood'yn You (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "fa16734f-2e51-4679-83b7-0d5b2f1a887f",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790463286,
-      "listened_at_utc": "2026-09-26T22:54:46Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Poinciana (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "13865e51-b11e-43d2-a9e2-ce40a255d92b",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790463083,
-      "listened_at_utc": "2026-09-26T22:51:23Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "No Greater Love (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790462905,
-      "listened_at_utc": "2026-09-26T22:48:25Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Music, Music, Music (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790462715,
-      "listened_at_utc": "2026-09-26T22:45:15Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Moonlight In Vermont (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "04963036-4468-4e93-8842-7508ecafd800",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790462560,
-      "listened_at_utc": "2026-09-26T22:42:40Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Surrey With The Fringe On The Top (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790462347,
-      "listened_at_utc": "2026-09-26T22:39:07Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790457693,
-      "listened_at_utc": "2026-09-26T21:21:33Z",
-      "artist": "Loudon Wainwright III, Iris DeMent",
-      "track": "Pack up Your Sorrows",
-      "album": "Bleecker Street: Greenwich Village in the 60's",
-      "musicbrainz": {
-        "artist_mbids": [
-          "3ddc1fe4-0abb-4af0-9392-e36720386842",
-          "e06aa44d-4c98-40c6-bf1d-d54637fa0bde"
-        ],
-        "recording_mbid": "161fdc5a-3aff-4158-a7b1-cee29e85c7f3",
-        "release_mbid": "a264cd31-b560-4f27-9d2e-ea24f3ce7105",
-        "release_group_mbid": "3aae5a2f-ce1e-3716-be17-1b9182e74dc9"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790457363,
-      "listened_at_utc": "2026-09-26T21:16:03Z",
-      "artist": "Crosby, Stills & Nash",
-      "track": "To the Last Whale... / Critical Mass / Wind on the Water (Album Version)",
-      "album": "Replay",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ed944321-63d7-4275-a272-3e856d42a7bf",
-          "cfafad90-b736-4c74-8ded-f3f4d7b2c792"
-        ],
-        "release_mbid": "cd8ed990-da0d-44b6-bfd1-6b9b826fd42d"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790456767,
-      "listened_at_utc": "2026-09-26T21:06:07Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "The Calvary Cross (Live)",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "recording_mbid": "d7fc9dd1-0ea1-4ca4-9179-094af725fd48",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790456595,
-      "listened_at_utc": "2026-09-26T21:03:15Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "Together Again (Live)",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "49bcce19-05a6-491f-8c03-9a89aee026ad",
-        "release_mbid": "cbefedf1-431b-4aa8-ba4e-8df8d9e5548f",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790456399,
-      "listened_at_utc": "2026-09-26T20:59:59Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "I Want To See The Bright Lights (Live)",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790456073,
-      "listened_at_utc": "2026-09-26T20:54:33Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "The Great Valerio",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "28ee01a6-7bcf-4ebd-966d-27ba2a382da9",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790455836,
-      "listened_at_utc": "2026-09-26T20:50:36Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "The End Of The Rainbow",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "5f1dcefe-a2c3-4f20-8a11-ba5397e9e050",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790455628,
-      "listened_at_utc": "2026-09-26T20:47:08Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "The Little Beggar Girl",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "9ad8d8c4-1cc0-49f7-8a44-3c02dea58672",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790455416,
-      "listened_at_utc": "2026-09-26T20:43:36Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "Has He Got A Friend For Me",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "702b9dae-9be0-43ee-a267-481bdadeeb02",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790455244,
-      "listened_at_utc": "2026-09-26T20:40:44Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "We Sing Hallelujah",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "7567f463-2009-45b9-83a4-e30a16393799",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790454996,
-      "listened_at_utc": "2026-09-26T20:36:36Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "Down Where The Drunkards Roll",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "e0b2ef85-21bb-4201-a367-34f8c78ebf95",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790454806,
-      "listened_at_utc": "2026-09-26T20:33:26Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "I Want To See The Bright Lights Tonight",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "07fa63b0-68ed-4944-ac06-5ef20fd43c45",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790454599,
-      "listened_at_utc": "2026-09-26T20:29:59Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "Withered And Died",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "37ca22db-683f-4647-a601-c9f03fbe107d",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790454365,
-      "listened_at_utc": "2026-09-26T20:26:05Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "The Calvary Cross",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "aa90c4d3-bb53-4192-a96b-7c6cc7de1d3f",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790454159,
-      "listened_at_utc": "2026-09-26T20:22:39Z",
-      "artist": "Richard & Linda Thompson",
-      "track": "When I Get To The Border",
-      "album": "I Want To See The Bright Lights Tonight",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc60e1ff-04f2-4417-8d33-dde3aae9d8e9"
-        ],
-        "recording_mbid": "1481ca3b-54f1-4c3d-af4b-4d298c7fd68f",
-        "release_mbid": "fd8a713f-d806-3635-bff3-cdac51198fc6",
-        "release_group_mbid": "b35625b1-200d-3692-b02a-08bd4f693ef8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790453659,
-      "listened_at_utc": "2026-09-26T20:14:19Z",
-      "artist": "Songs: Ohia",
-      "track": "Hold On Magnolia",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "843a3315-53d8-4700-abec-a6fb3186b1e5",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790453290,
-      "listened_at_utc": "2026-09-26T20:08:10Z",
-      "artist": "Songs: Ohia",
-      "track": "John Henry Split My Heart",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "0f00c624-96d5-45d8-b399-0a2ff79ed3d4",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790452941,
-      "listened_at_utc": "2026-09-26T20:02:21Z",
-      "artist": "Songs: Ohia",
-      "track": "Peoria Lunch Box Blues",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "8f23c579-d825-4d5b-a376-4db96491bb43",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790452592,
-      "listened_at_utc": "2026-09-26T19:56:32Z",
-      "artist": "Songs: Ohia",
-      "track": "The Old Black Hen",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "1adcc5e2-3d39-4c23-afa3-ab2dbc300741",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790452324,
-      "listened_at_utc": "2026-09-26T19:52:04Z",
-      "artist": "Songs: Ohia",
-      "track": "Almost Was Good Enough",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "bb986582-88c0-4d6e-9289-47e90959aeea",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790452064,
-      "listened_at_utc": "2026-09-26T19:47:44Z",
-      "artist": "Songs: Ohia",
-      "track": "Just Be Simple (Album Version)",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca",
-          "2cc97fda-63f6-4ea7-9100-7ca3e51bd881"
-        ],
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "recording_mbid": "1db871f3-3549-4dc6-b746-3afb7a686af4",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790451863,
-      "listened_at_utc": "2026-09-26T19:44:23Z",
-      "artist": "Songs: Ohia",
-      "track": "I've Been Riding With the Ghost",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "65462121-728d-4837-bd25-4ab34fa07456",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790451420,
-      "listened_at_utc": "2026-09-26T19:37:00Z",
-      "artist": "Songs: Ohia",
-      "track": "Farewell Transmission",
-      "album": "The Magnolia Electric Co.",
-      "musicbrainz": {
-        "artist_mbids": [
-          "1305bd7e-27ef-4236-ae87-0a7d435234ca"
-        ],
-        "recording_mbid": "f737cf7a-ce91-4877-adae-b78e9c2be570",
-        "release_mbid": "f9479fc5-6438-42e6-b493-0f0bde23a352",
-        "release_group_mbid": "135d0421-2a60-36ca-97a1-c3f91203b74c"
       },
       "submission_clients": [
         "Roon",
