@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-26T15:45:41Z",
+  "generated_at_utc": "2026-12-27T16:21:23Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-27T15:45:41Z",
-    "through_utc": "2026-12-26T15:45:41Z",
+    "from_utc": "2026-09-28T16:21:23Z",
+    "through_utc": "2026-12-27T16:21:23Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3771,
-    "deduplicated_listen_count": 1915,
-    "duplicates_removed": 1856,
-    "oldest_listen_utc": "2026-09-27T20:35:41Z",
-    "newest_listen_utc": "2026-12-26T01:48:48Z"
+    "raw_listen_count": 3762,
+    "deduplicated_listen_count": 1912,
+    "duplicates_removed": 1850,
+    "oldest_listen_utc": "2026-09-29T12:35:41Z",
+    "newest_listen_utc": "2026-12-27T15:58:46Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 69,
-      "unique_artists": 13,
-      "unique_albums": 15,
+      "listen_count": 90,
+      "unique_artists": 22,
+      "unique_albums": 23,
       "listens_without_album": 0,
       "artists": [
         {
@@ -38,12 +38,16 @@
           "listen_count": 17
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 12
+          "artist": "Cookin Soul",
+          "listen_count": 14
         },
         {
-          "artist": "Cookin Soul",
+          "artist": "Vince Guaraldi Trio",
           "listen_count": 11
+        },
+        {
+          "artist": "Duo Brothers",
+          "listen_count": 9
         },
         {
           "artist": "טונה",
@@ -58,8 +62,16 @@
           "listen_count": 6
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 3
+        },
+        {
           "artist": "Shir Frum",
           "listen_count": 3
+        },
+        {
+          "artist": "Charles Mingus",
+          "listen_count": 1
         },
         {
           "artist": "Chima Anya / SoulChef",
@@ -74,6 +86,22 @@
           "listen_count": 1
         },
         {
+          "artist": "Jerry Weldon",
+          "listen_count": 1
+        },
+        {
+          "artist": "Jun Fukamachi",
+          "listen_count": 1
+        },
+        {
+          "artist": "Mabumi Yamaguchi",
+          "listen_count": 1
+        },
+        {
+          "artist": "Massimo Farao' Quintet",
+          "listen_count": 1
+        },
+        {
           "artist": "Mr Slipz",
           "listen_count": 1
         },
@@ -82,7 +110,15 @@
           "listen_count": 1
         },
         {
+          "artist": "Terumasa Hino Quintet",
+          "listen_count": 1
+        },
+        {
           "artist": "The Doppelgangaz",
+          "listen_count": 1
+        },
+        {
+          "artist": "Yosuke Yamashita New York Trio",
           "listen_count": 1
         }
       ],
@@ -97,9 +133,16 @@
         {
           "artist": "Cookin Soul",
           "album": "DOOM XMAS",
+          "listen_count": 14,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-27T15:58:46Z"
+        },
+        {
+          "artist": "Vince Guaraldi Trio",
+          "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
           "listen_count": 11,
           "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-26T01:13:16Z"
+          "last_listened_at_utc": "2026-12-26T23:25:23Z"
         },
         {
           "artist": "Duo Brothers",
@@ -130,11 +173,11 @@
           "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
-          "artist": "Duo Brothers",
-          "album": "Duo Brothers",
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
           "listen_count": 3,
           "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-20T01:22:02Z"
+          "last_listened_at_utc": "2026-12-26T21:23:44Z"
         },
         {
           "artist": "Shir Frum",
@@ -149,6 +192,13 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
+          "artist": "Charles Mingus",
+          "album": "Jazz Composers Workshop",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:50:16Z"
         },
         {
           "artist": "Chima Anya / SoulChef",
@@ -172,6 +222,34 @@
           "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
+          "artist": "Jerry Weldon",
+          "album": "Damon’s Day (Nuccia Live)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:04:26Z"
+        },
+        {
+          "artist": "Jun Fukamachi",
+          "album": "Evening Star",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:28:45Z"
+        },
+        {
+          "artist": "Mabumi Yamaguchi",
+          "album": "VIENTO",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:57:39Z"
+        },
+        {
+          "artist": "Massimo Farao' Quintet",
+          "album": "Lonely One -for Horace Parlan",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:53:09Z"
+        },
+        {
           "artist": "Mr Slipz",
           "album": "Bloom",
           "listen_count": 1,
@@ -186,18 +264,32 @@
           "last_listened_at_utc": "2026-12-21T12:53:49Z"
         },
         {
+          "artist": "Terumasa Hino Quintet",
+          "album": "Counter Current",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:11:32Z"
+        },
+        {
           "artist": "The Doppelgangaz",
           "album": "Beats for Brothels, Vol. 4",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-26T01:20:38Z"
+        },
+        {
+          "artist": "Yosuke Yamashita New York Trio",
+          "album": "30 Light-Years Floating",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:22:17Z"
         }
       ]
     },
     "last_30_days": {
-      "listen_count": 452,
-      "unique_artists": 100,
-      "unique_albums": 105,
+      "listen_count": 469,
+      "unique_artists": 104,
+      "unique_albums": 109,
       "listens_without_album": 0,
       "artists": [
         {
@@ -225,16 +317,20 @@
           "listen_count": 16
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 15
+        },
+        {
+          "artist": "Cookin Soul",
+          "listen_count": 14
+        },
+        {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
         },
         {
           "artist": "Takeshi Inomata",
           "listen_count": 13
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "listen_count": 12
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -245,15 +341,15 @@
           "listen_count": 11
         },
         {
-          "artist": "Cookin Soul",
-          "listen_count": 11
-        },
-        {
           "artist": "Michael Bublé",
           "listen_count": 11
         },
         {
           "artist": "Van Lupo",
+          "listen_count": 11
+        },
+        {
+          "artist": "Vince Guaraldi Trio",
           "listen_count": 11
         },
         {
@@ -313,10 +409,6 @@
           "listen_count": 5
         },
         {
-          "artist": "Buttering Trio",
-          "listen_count": 4
-        },
-        {
           "artist": "John Coltrane",
           "listen_count": 4
         },
@@ -341,11 +433,11 @@
           "listen_count": 3
         },
         {
-          "artist": "Nahokimama",
+          "artist": "Shir Frum",
           "listen_count": 3
         },
         {
-          "artist": "Shir Frum",
+          "artist": "Terumasa Hino Quintet",
           "listen_count": 3
         },
         {
@@ -357,7 +449,7 @@
           "listen_count": 2
         },
         {
-          "artist": "Terumasa Hino Quintet",
+          "artist": "Mabumi Yamaguchi",
           "listen_count": 2
         },
         {
@@ -410,6 +502,10 @@
         },
         {
           "artist": "Carmen McRae",
+          "listen_count": 1
+        },
+        {
+          "artist": "Charles Mingus",
           "listen_count": 1
         },
         {
@@ -481,11 +577,19 @@
           "listen_count": 1
         },
         {
+          "artist": "Jerry Weldon",
+          "listen_count": 1
+        },
+        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "listen_count": 1
         },
         {
           "artist": "Joan Chamorro / Pau García",
+          "listen_count": 1
+        },
+        {
+          "artist": "Jun Fukamachi",
           "listen_count": 1
         },
         {
@@ -502,10 +606,6 @@
         },
         {
           "artist": "Lisa Hilton",
-          "listen_count": 1
-        },
-        {
-          "artist": "Mabumi Yamaguchi",
           "listen_count": 1
         },
         {
@@ -530,6 +630,10 @@
         },
         {
           "artist": "Masaru Imada Quartet",
+          "listen_count": 1
+        },
+        {
+          "artist": "Massimo Farao' Quintet",
           "listen_count": 1
         },
         {
@@ -599,6 +703,10 @@
         {
           "artist": "Wes Montgomery",
           "listen_count": 1
+        },
+        {
+          "artist": "Yosuke Yamashita New York Trio",
+          "listen_count": 1
         }
       ],
       "albums": [
@@ -638,18 +746,25 @@
           "last_listened_at_utc": "2026-11-30T00:24:07Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 15,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-26T21:23:44Z"
+        },
+        {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 14,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-27T15:58:46Z"
+        },
+        {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
           "listen_count": 14,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 12,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T18:42:31Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -666,13 +781,6 @@
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
         },
         {
-          "artist": "Cookin Soul",
-          "album": "DOOM XMAS",
-          "listen_count": 11,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-26T01:13:16Z"
-        },
-        {
           "artist": "Michael Bublé",
           "album": "Christmas (Deluxe 10th Anniversary Edition)",
           "listen_count": 11,
@@ -685,6 +793,13 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
+        },
+        {
+          "artist": "Vince Guaraldi Trio",
+          "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T23:25:23Z"
         },
         {
           "artist": "Yaron Herman Trio",
@@ -806,13 +921,6 @@
           "last_listened_at_utc": "2026-12-06T23:04:14Z"
         },
         {
-          "artist": "Buttering Trio",
-          "album": "Threesome",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-11-27T13:27:49Z"
-        },
-        {
           "artist": "John Coltrane",
           "album": "Standard Coltrane",
           "listen_count": 4,
@@ -862,13 +970,6 @@
           "last_listened_at_utc": "2026-12-12T19:54:14Z"
         },
         {
-          "artist": "Nahokimama",
-          "album": "Kyōdō, Pt. 2",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-11-27T13:14:14Z"
-        },
-        {
           "artist": "Shir Frum",
           "album": "Frequent Consequences",
           "listen_count": 3,
@@ -881,6 +982,13 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-06T18:34:31Z"
+        },
+        {
+          "artist": "Terumasa Hino Quintet",
+          "album": "Counter Current",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-26T22:11:32Z"
         },
         {
           "artist": "Brothers Of My Uncle",
@@ -897,11 +1005,11 @@
           "last_listened_at_utc": "2026-12-06T20:23:00Z"
         },
         {
-          "artist": "Terumasa Hino Quintet",
-          "album": "Counter Current",
+          "artist": "Mabumi Yamaguchi",
+          "album": "VIENTO",
           "listen_count": 2,
           "unique_tracks": 2,
-          "last_listened_at_utc": "2026-12-06T20:40:14Z"
+          "last_listened_at_utc": "2026-12-26T21:57:39Z"
         },
         {
           "artist": "Tohru Aizawa Quartet",
@@ -1000,6 +1108,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:48:35Z"
+        },
+        {
+          "artist": "Charles Mingus",
+          "album": "Jazz Composers Workshop",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:50:16Z"
         },
         {
           "artist": "Chima Anya / SoulChef",
@@ -1121,6 +1236,13 @@
           "last_listened_at_utc": "2026-12-15T01:30:08Z"
         },
         {
+          "artist": "Jerry Weldon",
+          "album": "Damon’s Day (Nuccia Live)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:04:26Z"
+        },
+        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "album": "Venus Audio Grade Selection Vol.1 by Masamitsu Fukuda",
           "listen_count": 1,
@@ -1133,6 +1255,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:58:22Z"
+        },
+        {
+          "artist": "Jun Fukamachi",
+          "album": "Evening Star",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:28:45Z"
         },
         {
           "artist": "Kenny Barron Trio",
@@ -1161,13 +1290,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:23:10Z"
-        },
-        {
-          "artist": "Mabumi Yamaguchi",
-          "album": "VIENTO",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-14T00:55:41Z"
         },
         {
           "artist": "Manu Katché",
@@ -1210,6 +1332,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-17T02:54:31Z"
+        },
+        {
+          "artist": "Massimo Farao' Quintet",
+          "album": "Lonely One -for Horace Parlan",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:53:09Z"
         },
         {
           "artist": "Matthias Lindermayr",
@@ -1336,13 +1465,20 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:49:03Z"
+        },
+        {
+          "artist": "Yosuke Yamashita New York Trio",
+          "album": "30 Light-Years Floating",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:22:17Z"
         }
       ]
     },
     "last_90_days": {
-      "listen_count": 1915,
-      "unique_artists": 320,
-      "unique_albums": 361,
+      "listen_count": 1912,
+      "unique_artists": 315,
+      "unique_albums": 355,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1398,10 +1534,6 @@
           "listen_count": 31
         },
         {
-          "artist": "Ahmad Jamal Trio",
-          "listen_count": 30
-        },
-        {
           "artist": "רביד פלוטניק",
           "listen_count": 29
         },
@@ -1424,6 +1556,10 @@
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
           "listen_count": 23
+        },
+        {
+          "artist": "Ahmad Jamal Trio",
+          "listen_count": 22
         },
         {
           "artist": "Talk Talk",
@@ -1458,6 +1594,14 @@
           "listen_count": 16
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "listen_count": 15
+        },
+        {
+          "artist": "Cookin Soul",
+          "listen_count": 14
+        },
+        {
           "artist": "Haggai Cohen-Milo",
           "listen_count": 14
         },
@@ -1482,15 +1626,7 @@
           "listen_count": 13
         },
         {
-          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-          "listen_count": 13
-        },
-        {
           "artist": "Admas",
-          "listen_count": 12
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 12
         },
         {
@@ -1511,10 +1647,6 @@
         },
         {
           "artist": "Bullion",
-          "listen_count": 11
-        },
-        {
-          "artist": "Cookin Soul",
           "listen_count": 11
         },
         {
@@ -1543,6 +1675,10 @@
         },
         {
           "artist": "Van Lupo",
+          "listen_count": 11
+        },
+        {
+          "artist": "Vince Guaraldi Trio",
           "listen_count": 11
         },
         {
@@ -1578,6 +1714,10 @@
           "listen_count": 10
         },
         {
+          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
+          "listen_count": 10
+        },
+        {
           "artist": "Ballaké Sissoko & Vincent Segal",
           "listen_count": 9
         },
@@ -1602,6 +1742,10 @@
           "listen_count": 8
         },
         {
+          "artist": "Charles Mingus",
+          "listen_count": 8
+        },
+        {
           "artist": "Cymande",
           "listen_count": 8
         },
@@ -1620,14 +1764,6 @@
         {
           "artist": "Yehezkel Raz / Claudio Constantini",
           "listen_count": 8
-        },
-        {
-          "artist": "Bill Evans Trio",
-          "listen_count": 7
-        },
-        {
-          "artist": "Charles Mingus",
-          "listen_count": 7
         },
         {
           "artist": "Dan Mayo / Yehezkel Raz",
@@ -1670,6 +1806,10 @@
           "listen_count": 6
         },
         {
+          "artist": "Bill Evans Trio",
+          "listen_count": 6
+        },
+        {
           "artist": "Brad Mehldau Trio",
           "listen_count": 6
         },
@@ -1683,10 +1823,6 @@
         },
         {
           "artist": "Clairo",
-          "listen_count": 6
-        },
-        {
-          "artist": "Hank Mobley",
           "listen_count": 6
         },
         {
@@ -1878,6 +2014,10 @@
           "listen_count": 3
         },
         {
+          "artist": "Terumasa Hino Quintet",
+          "listen_count": 3
+        },
+        {
           "artist": "The Beatles",
           "listen_count": 3
         },
@@ -1966,6 +2106,10 @@
           "listen_count": 2
         },
         {
+          "artist": "Mabumi Yamaguchi",
+          "listen_count": 2
+        },
+        {
           "artist": "Mulatu Astatke",
           "listen_count": 2
         },
@@ -1990,10 +2134,6 @@
           "listen_count": 2
         },
         {
-          "artist": "Terumasa Hino Quintet",
-          "listen_count": 2
-        },
-        {
           "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
         },
@@ -2004,10 +2144,6 @@
         {
           "artist": "shame",
           "listen_count": 2
-        },
-        {
-          "artist": "Ahmad Jamal",
-          "listen_count": 1
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -2098,10 +2234,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Christian McBride",
-          "listen_count": 1
-        },
-        {
           "artist": "Chuck Redd with John Di Martino, Nicki Parrott, Lewis Nash and Jerry Weldon",
           "listen_count": 1
         },
@@ -2146,10 +2278,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Eric Dolphy",
-          "listen_count": 1
-        },
-        {
           "artist": "Erik von Spreckelsen / Marek Konarski",
           "listen_count": 1
         },
@@ -2191,10 +2319,6 @@
         },
         {
           "artist": "George Otsuka",
-          "listen_count": 1
-        },
-        {
-          "artist": "Gonzalo Rubalcaba, Ron Carter & Jack DeJohnette",
           "listen_count": 1
         },
         {
@@ -2250,6 +2374,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Jerry Weldon",
+          "listen_count": 1
+        },
+        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "listen_count": 1
         },
@@ -2258,15 +2386,15 @@
           "listen_count": 1
         },
         {
-          "artist": "Joe Henderson",
-          "listen_count": 1
-        },
-        {
           "artist": "Joey Alexander",
           "listen_count": 1
         },
         {
           "artist": "John Carroll Kirby, Mizuhara Sisters",
+          "listen_count": 1
+        },
+        {
+          "artist": "Jun Fukamachi",
           "listen_count": 1
         },
         {
@@ -2298,10 +2426,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Lee Konitz, Brad Mehldau, Charlie Haden & Paul Motian",
-          "listen_count": 1
-        },
-        {
           "artist": "Leo Sidran",
           "listen_count": 1
         },
@@ -2311,10 +2435,6 @@
         },
         {
           "artist": "Lisa Hilton",
-          "listen_count": 1
-        },
-        {
-          "artist": "Mabumi Yamaguchi",
           "listen_count": 1
         },
         {
@@ -2354,11 +2474,11 @@
           "listen_count": 1
         },
         {
-          "artist": "Matthias Lindermayr",
+          "artist": "Massimo Farao' Quintet",
           "listen_count": 1
         },
         {
-          "artist": "McCoy Tyner",
+          "artist": "Matthias Lindermayr",
           "listen_count": 1
         },
         {
@@ -2411,10 +2531,6 @@
         },
         {
           "artist": "Oliver Nelson",
-          "listen_count": 1
-        },
-        {
-          "artist": "Oscar Peterson meets Roy Hargrove and Ralph Moore with Niels‐Henning Ørsted Pedersen and Lewis Nash",
           "listen_count": 1
         },
         {
@@ -2499,10 +2615,6 @@
         },
         {
           "artist": "Terence Blanchard",
-          "listen_count": 1
-        },
-        {
-          "artist": "The Ahmad Jamal Trio",
           "listen_count": 1
         },
         {
@@ -2598,6 +2710,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Yosuke Yamashita New York Trio",
+          "listen_count": 1
+        },
+        {
           "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
           "listen_count": 1
         },
@@ -2684,13 +2800,6 @@
           "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
-          "artist": "Ahmad Jamal Trio",
-          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-          "listen_count": 30,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-20T20:19:21Z"
-        },
-        {
           "artist": "Miles Davis",
           "album": "Kind of Blue",
           "listen_count": 28,
@@ -2731,6 +2840,13 @@
           "listen_count": 23,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-02T02:26:28Z"
+        },
+        {
+          "artist": "Ahmad Jamal Trio",
+          "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
+          "listen_count": 22,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-11-20T20:19:21Z"
         },
         {
           "artist": "Diana Krall",
@@ -2817,6 +2933,20 @@
           "last_listened_at_utc": "2026-11-21T20:45:59Z"
         },
         {
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "album": "Now's The Time",
+          "listen_count": 15,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-26T21:23:44Z"
+        },
+        {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 14,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-27T15:58:46Z"
+        },
+        {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
           "listen_count": 14,
@@ -2880,13 +3010,6 @@
           "last_listened_at_utc": "2026-10-20T13:24:54Z"
         },
         {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
-          "album": "Now's The Time",
-          "listen_count": 12,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-16T18:42:31Z"
-        },
-        {
           "artist": "Rejoicer",
           "album": "This Is Reasonable",
           "listen_count": 12,
@@ -2915,13 +3038,6 @@
           "last_listened_at_utc": "2026-10-28T22:57:32Z"
         },
         {
-          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-          "album": "Compassion",
-          "listen_count": 12,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-09-29T19:43:36Z"
-        },
-        {
           "artist": "שב״ק ס׳",
           "album": "שבק ס",
           "listen_count": 12,
@@ -2934,13 +3050,6 @@
           "listen_count": 11,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-10-03T12:08:00Z"
-        },
-        {
-          "artist": "Cookin Soul",
-          "album": "DOOM XMAS",
-          "listen_count": 11,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-26T01:13:16Z"
         },
         {
           "artist": "Erykah Badu",
@@ -2997,6 +3106,13 @@
           "listen_count": 11,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-05T18:18:14Z"
+        },
+        {
+          "artist": "Vince Guaraldi Trio",
+          "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-26T23:25:23Z"
         },
         {
           "artist": "Yaron Herman Trio",
@@ -3088,6 +3204,13 @@
           "listen_count": 10,
           "unique_tracks": 10,
           "last_listened_at_utc": "2026-12-06T21:35:38Z"
+        },
+        {
+          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
+          "album": "Compassion",
+          "listen_count": 10,
+          "unique_tracks": 10,
+          "last_listened_at_utc": "2026-09-29T19:43:36Z"
         },
         {
           "artist": "Ballaké Sissoko & Vincent Segal",
@@ -3326,13 +3449,6 @@
           "listen_count": 6,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-10-31T16:33:39Z"
-        },
-        {
-          "artist": "Hank Mobley",
-          "album": "Soul Station (Remastered 2013)",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-09-27T23:08:27Z"
         },
         {
           "artist": "Michael Kiwanuka",
@@ -3713,6 +3829,13 @@
           "last_listened_at_utc": "2026-12-06T18:34:31Z"
         },
         {
+          "artist": "Terumasa Hino Quintet",
+          "album": "Counter Current",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-26T22:11:32Z"
+        },
+        {
           "artist": "The Smile",
           "album": "Wall Of Eyes",
           "listen_count": 3,
@@ -3895,6 +4018,13 @@
           "last_listened_at_utc": "2026-10-13T23:12:36Z"
         },
         {
+          "artist": "Mabumi Yamaguchi",
+          "album": "VIENTO",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-26T21:57:39Z"
+        },
+        {
           "artist": "Mulatu Astatke",
           "album": "Ethiopiques, Vol. 4 : Ethio Jazz & Musique Instrumentale (1969-1974)",
           "listen_count": 2,
@@ -3951,13 +4081,6 @@
           "last_listened_at_utc": "2026-11-21T19:44:28Z"
         },
         {
-          "artist": "Terumasa Hino Quintet",
-          "album": "Counter Current",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-12-06T20:40:14Z"
-        },
-        {
           "artist": "Tohru Aizawa Quartet",
           "album": "Tachibana",
           "listen_count": 2,
@@ -3984,13 +4107,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-24T13:38:13Z"
-        },
-        {
-          "artist": "Ahmad Jamal",
-          "album": "Ahmad's Blues",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T21:38:53Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -4070,13 +4186,6 @@
           "last_listened_at_utc": "2026-12-06T21:53:53Z"
         },
         {
-          "artist": "Bill Evans Trio",
-          "album": "Everybody Digs Bill Evans (Keepnews Collection)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T21:48:44Z"
-        },
-        {
           "artist": "Bob Dylan",
           "album": "Nashville Skyline",
           "listen_count": 1,
@@ -4133,6 +4242,13 @@
           "last_listened_at_utc": "2026-10-22T18:01:42Z"
         },
         {
+          "artist": "Charles Mingus",
+          "album": "Jazz Composers Workshop",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:50:16Z"
+        },
+        {
           "artist": "Childish Gambino",
           "album": "Bando Stone and The New World",
           "listen_count": 1,
@@ -4159,13 +4275,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-09T21:05:43Z"
-        },
-        {
-          "artist": "Christian McBride",
-          "album": "Gettin' To It",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:00:26Z"
         },
         {
           "artist": "Chuck Redd with John Di Martino, Nicki Parrott, Lewis Nash and Jerry Weldon",
@@ -4245,13 +4354,6 @@
           "last_listened_at_utc": "2026-11-15T19:55:46Z"
         },
         {
-          "artist": "Eric Dolphy",
-          "album": "Out To Lunch (96kHz/24bit)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:14:28Z"
-        },
-        {
           "artist": "Erik von Spreckelsen / Marek Konarski",
           "album": "Friendship",
           "listen_count": 1,
@@ -4327,13 +4429,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-17T02:01:56Z"
-        },
-        {
-          "artist": "Gonzalo Rubalcaba, Ron Carter & Jack DeJohnette",
-          "album": "Skyline",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:22:54Z"
         },
         {
           "artist": "Greg Abate",
@@ -4427,6 +4522,13 @@
           "last_listened_at_utc": "2026-10-03T12:22:42Z"
         },
         {
+          "artist": "Jerry Weldon",
+          "album": "Damon’s Day (Nuccia Live)",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:04:26Z"
+        },
+        {
           "artist": "Jerry Weldon, Massimo Faraò Trio",
           "album": "Venus Audio Grade Selection Vol.1 by Masamitsu Fukuda",
           "listen_count": 1,
@@ -4441,13 +4543,6 @@
           "last_listened_at_utc": "2026-12-06T23:58:22Z"
         },
         {
-          "artist": "Joe Henderson",
-          "album": "Lush Life: The Music of Billy Strayhorn",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T21:55:29Z"
-        },
-        {
           "artist": "Joey Alexander",
           "album": "A Joey Alexander Christmas",
           "listen_count": 1,
@@ -4460,6 +4555,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-03T12:20:14Z"
+        },
+        {
+          "artist": "Jun Fukamachi",
+          "album": "Evening Star",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:28:45Z"
         },
         {
           "artist": "Kendrick Scott, Reuben Rogers, Walter Smith III",
@@ -4511,13 +4613,6 @@
           "last_listened_at_utc": "2026-12-01T01:28:04Z"
         },
         {
-          "artist": "Lee Konitz, Brad Mehldau, Charlie Haden & Paul Motian",
-          "album": "Live At Birdland",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:04:07Z"
-        },
-        {
           "artist": "Leo Sidran",
           "album": "The Art of Conversation",
           "listen_count": 1,
@@ -4544,13 +4639,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-03T22:07:26Z"
-        },
-        {
-          "artist": "Mabumi Yamaguchi",
-          "album": "VIENTO",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-14T00:55:41Z"
         },
         {
           "artist": "Mac DeMarco",
@@ -4616,18 +4704,18 @@
           "last_listened_at_utc": "2026-12-17T02:54:31Z"
         },
         {
+          "artist": "Massimo Farao' Quintet",
+          "album": "Lonely One -for Horace Parlan",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T21:53:09Z"
+        },
+        {
           "artist": "Matthias Lindermayr",
           "album": "New Born",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-01T01:18:04Z"
-        },
-        {
-          "artist": "McCoy Tyner",
-          "album": "The Real McCoy (2012 Remastered)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T21:42:40Z"
         },
         {
           "artist": "Melissa Aldana / Gonzalo Rubalcaba",
@@ -4726,13 +4814,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-04T22:25:29Z"
-        },
-        {
-          "artist": "Oscar Peterson meets Roy Hargrove and Ralph Moore with Niels‐Henning Ørsted Pedersen and Lewis Nash",
-          "album": "Oscar Peterson Meets Roy Hargrove And Ralph Moore",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:29:46Z"
         },
         {
           "artist": "Patricia Barber",
@@ -4896,13 +4977,6 @@
           "last_listened_at_utc": "2026-11-11T22:23:54Z"
         },
         {
-          "artist": "The Ahmad Jamal Trio",
-          "album": "The Complete Ahmad Jamal Trio Argo Sessions 1956-62",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-27T22:34:44Z"
-        },
-        {
           "artist": "The Avalanches",
           "album": "No Bad Memories",
           "listen_count": 1,
@@ -5064,13 +5138,6 @@
           "last_listened_at_utc": "2026-11-23T00:03:54Z"
         },
         {
-          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-          "album": "Uneasy",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-28T12:46:53Z"
-        },
-        {
           "artist": "Wes Montgomery",
           "album": "Tequila (Expanded Edition)",
           "listen_count": 1,
@@ -5097,6 +5164,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-12T22:57:21Z"
+        },
+        {
+          "artist": "Yosuke Yamashita New York Trio",
+          "album": "30 Light-Years Floating",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-26T22:22:17Z"
         },
         {
           "artist": "Youssou N'Dour & Le Super Étoile de Dakar",
@@ -5158,6 +5232,450 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1798387126,
+      "listened_at_utc": "2026-12-27T15:58:46Z",
+      "artist": "Cookin Soul",
+      "track": "Santa's Pot Belly (skit)",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "52e3fd0d-633a-49aa-95d0-6f98eee805af",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1798387059,
+      "listened_at_utc": "2026-12-27T15:57:39Z",
+      "artist": "Cookin Soul",
+      "track": "MF Grinch",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "17c7ae5e-ea69-41fe-99ec-93422d8d6de8",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1798386925,
+      "listened_at_utc": "2026-12-27T15:55:25Z",
+      "artist": "Cookin Soul",
+      "track": "Smoke a Lil' Xmas Tree",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "be2397ea-207f-4440-b80a-7bebb04958e6",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "Roon"
+      ]
+    },
+    {
+      "listened_at": 1798327523,
+      "listened_at_utc": "2026-12-26T23:25:23Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Manhã de Carnaval (Take 1, Set 3)",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "e87c81c0-9ecf-4075-8a5c-226d7cf3aad1",
+        "release_mbid": "4f7e062d-4550-4d79-8358-d73abaf01c73",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798327166,
+      "listened_at_utc": "2026-12-26T23:19:26Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Samba de Orfeu (Long Version: Take 1, Set 3)",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "8073729a-201e-4684-82e6-8f1260a4d882",
+        "release_mbid": "4f7e062d-4550-4d79-8358-d73abaf01c73",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798326956,
+      "listened_at_utc": "2026-12-26T23:15:56Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Samba de Orfeu (Short Version: Take 1, Set 3)",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "57ba684d-096f-4843-a377-9a89b8e59e38",
+        "release_mbid": "4f7e062d-4550-4d79-8358-d73abaf01c73",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798326693,
+      "listened_at_utc": "2026-12-26T23:11:33Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Since I Fell For You",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "49a0a45c-7d41-4321-a969-78fc73a5568d",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798326392,
+      "listened_at_utc": "2026-12-26T23:06:32Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Alma-Ville",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "78ca8f5f-4749-4416-b315-65daf9fbd8c1",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798326073,
+      "listened_at_utc": "2026-12-26T23:01:13Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Moon River",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "3b51ab3e-6076-4dcb-918a-ac813fe9c14b",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798325883,
+      "listened_at_utc": "2026-12-26T22:58:03Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Cast Your Fate To The Wind",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "acc2235e-e6bd-46ca-8da5-9ccf2ec5c39e",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798325598,
+      "listened_at_utc": "2026-12-26T22:53:18Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Felicidade",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "release_mbid": "df430bf1-e5ab-456a-9675-d5b4dbc8c2f8",
+        "recording_mbid": "be8d8c09-a3c5-40a8-b60d-15d5974189e5"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798325304,
+      "listened_at_utc": "2026-12-26T22:48:24Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "O Nosso Amor",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "99efd7ce-bc30-423c-8430-28fb183cb4c8",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798324956,
+      "listened_at_utc": "2026-12-26T22:42:36Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Manhã de Carnaval",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "cf63b077-168d-45f2-b21c-1584e649211a",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798324617,
+      "listened_at_utc": "2026-12-26T22:36:57Z",
+      "artist": "Vince Guaraldi Trio",
+      "track": "Samba de Orfeu",
+      "album": "Jazz Impressions Of Black Orpheus (Deluxe Expanded Edition)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "744b52c8-509b-4451-abfd-a17d18d4bd1d"
+        ],
+        "recording_mbid": "f4c7ede0-6200-453f-9cef-c6322ddf9691",
+        "release_mbid": "4900051d-f04e-47b7-a03b-d5ee867ddf58",
+        "release_group_mbid": "b46c8e4b-095e-3edb-82ff-85506477c69b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798324125,
+      "listened_at_utc": "2026-12-26T22:28:45Z",
+      "artist": "Jun Fukamachi",
+      "track": "The Sea Of Dirac",
+      "album": "Evening Star",
+      "musicbrainz": {
+        "artist_mbids": [
+          "5b92cd77-e05c-4c6c-a0e2-1fd3caf032de"
+        ],
+        "recording_mbid": "09d554f9-9fff-47dd-b56c-5aff38fc285c",
+        "release_mbid": "10f8bd1a-d7f5-4336-ba83-3c3303c74a9c",
+        "release_group_mbid": "962f3750-8288-4b6a-9037-189413889881"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798323737,
+      "listened_at_utc": "2026-12-26T22:22:17Z",
+      "artist": "Yosuke Yamashita New York Trio",
+      "track": "Chattering",
+      "album": "30 Light-Years Floating",
+      "musicbrainz": {},
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798323092,
+      "listened_at_utc": "2026-12-26T22:11:32Z",
+      "artist": "Terumasa Hino Quintet",
+      "track": "J. L. L. (Ver.2)",
+      "album": "Counter Current",
+      "musicbrainz": {
+        "artist_mbids": [
+          "65c54d15-1514-4459-81dc-a7ff3e217a92"
+        ],
+        "release_mbid": "2f6c1298-b596-4cfc-895e-991dd366d83d"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798322666,
+      "listened_at_utc": "2026-12-26T22:04:26Z",
+      "artist": "Jerry Weldon",
+      "track": "One for Amos (Nuccia Live)",
+      "album": "Damon’s Day (Nuccia Live)",
+      "musicbrainz": {
+        "artist_mbids": [
+          "f92b7d26-5d02-407a-ae7d-1db62b6e55eb"
+        ]
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798322259,
+      "listened_at_utc": "2026-12-26T21:57:39Z",
+      "artist": "Mabumi Yamaguchi",
+      "track": "Viento",
+      "album": "VIENTO",
+      "musicbrainz": {
+        "artist_mbids": [
+          "52a83390-d848-4404-b45d-81a7d9a54bc9"
+        ]
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798321989,
+      "listened_at_utc": "2026-12-26T21:53:09Z",
+      "artist": "Massimo Farao' Quintet",
+      "track": "Lonely One",
+      "album": "Lonely One -for Horace Parlan",
+      "musicbrainz": {
+        "artist_mbids": [
+          "dbb67eae-6b68-4c94-8476-11fc982f6813"
+        ],
+        "release_mbid": "253b6f88-7af7-4672-87df-7d460b1e643b"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798321816,
+      "listened_at_utc": "2026-12-26T21:50:16Z",
+      "artist": "Charles Mingus",
+      "track": "Gregarian Chant",
+      "album": "Jazz Composers Workshop",
+      "musicbrainz": {
+        "artist_mbids": [
+          "f3b8e107-abe8-4743-b6a3-4a4ee995e71f"
+        ],
+        "recording_mbid": "b62a0f3b-f429-4c7b-b4cc-31dcf0cc43c3",
+        "release_mbid": "f8764f3f-3562-466c-8bfe-531f1d01bbf2",
+        "release_group_mbid": "0cf40582-dc1e-4970-a875-03a968c8e92a"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798320224,
+      "listened_at_utc": "2026-12-26T21:23:44Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Now's the Time",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "f0a7c7c3-af2a-4586-8b4b-2d666a999e27",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798319260,
+      "listened_at_utc": "2026-12-26T21:07:40Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Midnight Sugar",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "dc81fad2-9604-44cb-b2e1-ca32436856f6",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798318691,
+      "listened_at_utc": "2026-12-26T20:58:11Z",
+      "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+      "track": "Polka Dots and Moonbeams",
+      "album": "Now's The Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cf594e51-031b-453b-85cf-95bfef2ecae0",
+          "edcb6d9a-fc4a-49ac-abfe-b9721fb2a19c",
+          "d636b8cb-0b14-41ef-aaf7-71e2b9087ae5",
+          "60110097-805b-4a8c-a097-86ef56072e10"
+        ],
+        "recording_mbid": "de67256b-429a-4bad-b4ee-fddab67a44f2",
+        "release_mbid": "ec9cec8d-ab02-4805-bf51-43630a135081",
+        "release_group_mbid": "f275db9a-4145-4eb9-acc0-07283bfdedba"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1798249728,
       "listened_at_utc": "2026-12-26T01:48:48Z",
@@ -40426,535 +40944,6 @@
         "recording_mbid": "101cc5bb-cf6d-4064-8142-1058edab84bb",
         "release_mbid": "6c3346c0-c16d-4951-b943-e8fe39cfff37",
         "release_group_mbid": "f61e4b5a-c61b-4138-b562-0f3d20fbd1d2"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790600147,
-      "listened_at_utc": "2026-09-28T12:55:47Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Arch",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "05280881-5bcc-48b2-bc5c-21d1edf65fa0",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790599905,
-      "listened_at_utc": "2026-09-28T12:51:45Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Compassion",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "bd45a9db-ebba-40bc-bcbb-c84c80745b43",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790599613,
-      "listened_at_utc": "2026-09-28T12:46:53Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Children Of Flint",
-      "album": "Uneasy",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "f3fae488-33da-4a59-a710-325a33e34289",
-        "release_mbid": "d6f3d458-81af-42dd-b7ab-554faeb95999",
-        "release_group_mbid": "b72e71e8-6a11-4434-b3c9-24188e775d2e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790550507,
-      "listened_at_utc": "2026-09-27T23:08:27Z",
-      "artist": "Hank Mobley",
-      "track": "If I Should Lose You (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7",
-        "recording_mbid": "81446d80-adae-42a3-801f-749ab7668edf",
-        "release_group_mbid": "9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790549961,
-      "listened_at_utc": "2026-09-27T22:59:21Z",
-      "artist": "Hank Mobley",
-      "track": "Soul Station (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7",
-        "recording_mbid": "a62b0700-afee-4ca7-937c-eb3810819709",
-        "release_group_mbid": "9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790549668,
-      "listened_at_utc": "2026-09-27T22:54:28Z",
-      "artist": "Hank Mobley",
-      "track": "Split Feelin's (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7",
-        "recording_mbid": "44a9967e-5866-4ad3-81c1-4f724bd07667",
-        "release_group_mbid": "9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790549302,
-      "listened_at_utc": "2026-09-27T22:48:22Z",
-      "artist": "Hank Mobley",
-      "track": "Dig Dis (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7",
-        "recording_mbid": "0a4cea5a-95e4-4eda-a3a2-70f721db786f",
-        "release_group_mbid": "9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790548918,
-      "listened_at_utc": "2026-09-27T22:41:58Z",
-      "artist": "Hank Mobley",
-      "track": "This I Dig Of You (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790548578,
-      "listened_at_utc": "2026-09-27T22:36:18Z",
-      "artist": "Hank Mobley",
-      "track": "Remember (Remastered 2013)",
-      "album": "Soul Station (Remastered 2013)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "026b096e-e024-42ab-82f3-107bddae77c2"
-        ],
-        "release_mbid": "ddfd29c6-1671-4d09-88a0-52e15f7c99d7",
-        "recording_mbid": "f8a00634-3981-4db6-9332-0750de44521e",
-        "release_group_mbid": "9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790548484,
-      "listened_at_utc": "2026-09-27T22:34:44Z",
-      "artist": "The Ahmad Jamal Trio",
-      "track": "That's All",
-      "album": "The Complete Ahmad Jamal Trio Argo Sessions 1956-62",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2"
-        ],
-        "recording_mbid": "6fd7db08-d699-4f97-9e78-d7e6f2d10f03",
-        "release_mbid": "538f29b7-5259-46dd-a52d-5cfe8018cd87",
-        "release_group_mbid": "9382e84d-013d-4f64-9853-e5556e67e5df"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790548186,
-      "listened_at_utc": "2026-09-27T22:29:46Z",
-      "artist": "Oscar Peterson meets Roy Hargrove and Ralph Moore with Niels‐Henning Ørsted Pedersen and Lewis Nash",
-      "track": "Blues For Stephane",
-      "album": "Oscar Peterson Meets Roy Hargrove And Ralph Moore",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ed801bdd-f057-41c0-94fb-76cb5676cd59",
-          "8cdf780e-b909-4d25-9060-e552e95b3414",
-          "138c975d-d55e-48b8-9b4c-e47b5bbe8b9a",
-          "3a3cec56-8514-49a0-b676-c816a5f43bda",
-          "6b4804fa-9a98-4557-a327-a97dbad9ae93"
-        ],
-        "recording_mbid": "705d7c29-af59-460e-a954-24e1951e06b9",
-        "release_mbid": "19fbfc5e-04b9-4314-a720-a837a9971c29",
-        "release_group_mbid": "34529acd-8341-3919-b4ff-22926b57773a"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790547774,
-      "listened_at_utc": "2026-09-27T22:22:54Z",
-      "artist": "Gonzalo Rubalcaba, Ron Carter & Jack DeJohnette",
-      "track": "Lagrimas Negras",
-      "album": "Skyline",
-      "musicbrainz": {
-        "artist_mbids": [
-          "70053535-a3ae-4aad-a6cd-68c55085b843",
-          "57db3f59-9c58-4f68-a00e-e044666c4828",
-          "f2d13d28-6f74-4dd5-b596-8bd0b6f67615"
-        ],
-        "recording_mbid": "095b7954-00fc-4771-b53f-3d273bdacb21",
-        "release_mbid": "232479af-639c-4ebc-90b2-978e1526ae80",
-        "release_group_mbid": "f8cc0521-c2ff-473d-b69b-7258429c8743"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790547268,
-      "listened_at_utc": "2026-09-27T22:14:28Z",
-      "artist": "Eric Dolphy",
-      "track": "Hat And Beard (96kHz/24bit)",
-      "album": "Out To Lunch (96kHz/24bit)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "badda5cf-f2c5-4dc2-b3d3-07467bdf0f71"
-        ],
-        "release_mbid": "e5a151e6-91dd-4e9e-996c-5ad132fa8793"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790546647,
-      "listened_at_utc": "2026-09-27T22:04:07Z",
-      "artist": "Lee Konitz, Brad Mehldau, Charlie Haden & Paul Motian",
-      "track": "I Fall In Love Too Easily (Live)",
-      "album": "Live At Birdland",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9136db51-46ba-4208-afd6-7753fb0739aa",
-          "b7723b3f-9a35-438d-bc42-8ad8b5e027ae",
-          "1f0cdc02-c8d5-4228-8227-37ec0c289b48",
-          "9be59e25-f609-46b2-90cb-2db39b1a1910"
-        ],
-        "release_mbid": "a7a868e0-83b2-48e8-8340-571258996cc7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790546426,
-      "listened_at_utc": "2026-09-27T22:00:26Z",
-      "artist": "Christian McBride",
-      "track": "Night Train",
-      "album": "Gettin' To It",
-      "musicbrainz": {
-        "artist_mbids": [
-          "6035000d-b53b-4b01-b5a0-a7572c34e806"
-        ],
-        "recording_mbid": "7ccf319e-07f4-41e1-a0e4-fe3ef8c861f7",
-        "release_mbid": "938af92b-0cc5-4d4d-99a6-a9e15f21501c",
-        "release_group_mbid": "32c28a0c-d32d-3f58-b9e1-74f79f5b7d6d"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790546129,
-      "listened_at_utc": "2026-09-27T21:55:29Z",
-      "artist": "Joe Henderson",
-      "track": "Lush Life",
-      "album": "Lush Life: The Music of Billy Strayhorn",
-      "musicbrainz": {
-        "artist_mbids": [
-          "bcab8301-c7e5-4689-a4ad-9ee947b4ce37"
-        ],
-        "recording_mbid": "3b4868c4-617c-4bb8-8b6e-8c6300c04514",
-        "release_mbid": "1fc5b078-ab0f-450b-91a1-e70b54b27c43",
-        "release_group_mbid": "fa9cea4c-220e-3eeb-a649-f8d359b7a160"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790545724,
-      "listened_at_utc": "2026-09-27T21:48:44Z",
-      "artist": "Bill Evans Trio",
-      "track": "Peace Piece (Album Version)",
-      "album": "Everybody Digs Bill Evans (Keepnews Collection)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
-          "d0630a08-3b40-4cb4-9f48-7d525262c1f6"
-        ],
-        "release_mbid": "15843598-07ba-4551-a9d4-7cdb18cc203c",
-        "recording_mbid": "9d16ee06-fbce-4032-8d4b-0d2a59128448",
-        "release_group_mbid": "c095be0c-631e-3aca-8a25-eb7a0ea6ff40"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790545360,
-      "listened_at_utc": "2026-09-27T21:42:40Z",
-      "artist": "McCoy Tyner",
-      "track": "Blues On The Corner (2012 Remastered)",
-      "album": "The Real McCoy (2012 Remastered)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "22fe7b6f-af38-458e-87bd-8971e7a2912e"
-        ],
-        "release_mbid": "919e5eef-297a-3449-8676-bdf2d70395bd",
-        "recording_mbid": "be1eb900-c14c-4be9-a2f6-4526c1005967",
-        "release_group_mbid": "637892d3-1941-3905-9795-76564a7e4413"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790545133,
-      "listened_at_utc": "2026-09-27T21:38:53Z",
-      "artist": "Ahmad Jamal",
-      "track": "I Wish I Knew (Live At The Spotlite Club, Washington, D.C./1958)",
-      "album": "Ahmad's Blues",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2"
-        ],
-        "recording_mbid": "936b227c-9b0f-46fd-b87b-6795aa227772",
-        "release_mbid": "5b66ee46-1eb7-472f-b423-737a3c60f1dd",
-        "release_group_mbid": "cfff15f3-d28e-3834-9d90-a7bcd6ece0ea"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790544884,
-      "listened_at_utc": "2026-09-27T21:34:44Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "What's New (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "14c54935-16f9-46ab-b57b-ad5ad4ee81cb",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790544662,
-      "listened_at_utc": "2026-09-27T21:31:02Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Wood'yn You (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "fa16734f-2e51-4679-83b7-0d5b2f1a887f",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790544173,
-      "listened_at_utc": "2026-09-27T21:22:53Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Poinciana (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "13865e51-b11e-43d2-a9e2-ce40a255d92b",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790543970,
-      "listened_at_utc": "2026-09-27T21:19:30Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "No Greater Love (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790541899,
-      "listened_at_utc": "2026-09-27T20:44:59Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Music, Music, Music (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790541709,
-      "listened_at_utc": "2026-09-27T20:41:49Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Moonlight In Vermont (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837",
-        "recording_mbid": "04963036-4468-4e93-8842-7508ecafd800",
-        "release_group_mbid": "0a8e97fd-457c-30bc-938a-2fba79cb04e7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790541554,
-      "listened_at_utc": "2026-09-27T20:39:14Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "Surrey With The Fringe On The Top (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790541341,
-      "listened_at_utc": "2026-09-27T20:35:41Z",
-      "artist": "Ahmad Jamal Trio",
-      "track": "But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "album": "Ahmad Jamal At The Pershing: But Not For Me (Live At The Pershing, Chicago, 1958)",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
-          "cf816800-4e0e-4d80-9cca-50a725e93787",
-          "60f32468-07df-408f-a3d7-622af9271da6"
-        ],
-        "release_mbid": "0008f765-032b-46cd-ab69-2220edab1837"
       },
       "submission_clients": [
         "Roon",
