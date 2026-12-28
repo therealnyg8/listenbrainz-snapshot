@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-27T16:21:23Z",
+  "generated_at_utc": "2026-12-28T20:10:48Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-28T16:21:23Z",
-    "through_utc": "2026-12-27T16:21:23Z",
+    "from_utc": "2026-09-29T20:10:48Z",
+    "through_utc": "2026-12-28T20:10:48Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3762,
-    "deduplicated_listen_count": 1912,
-    "duplicates_removed": 1850,
-    "oldest_listen_utc": "2026-09-29T12:35:41Z",
-    "newest_listen_utc": "2026-12-27T15:58:46Z"
+    "raw_listen_count": 3735,
+    "deduplicated_listen_count": 1898,
+    "duplicates_removed": 1837,
+    "oldest_listen_utc": "2026-09-29T20:16:34Z",
+    "newest_listen_utc": "2026-12-27T19:00:28Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,45 +28,33 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 90,
-      "unique_artists": 22,
-      "unique_albums": 23,
+      "listen_count": 60,
+      "unique_artists": 17,
+      "unique_albums": 19,
       "listens_without_album": 0,
       "artists": [
         {
-          "artist": "רביד פלוטניק",
-          "listen_count": 17
-        },
-        {
           "artist": "Cookin Soul",
-          "listen_count": 14
+          "listen_count": 16
         },
         {
           "artist": "Vince Guaraldi Trio",
           "listen_count": 11
         },
         {
-          "artist": "Duo Brothers",
-          "listen_count": 9
-        },
-        {
           "artist": "טונה",
-          "listen_count": 8
+          "listen_count": 10
         },
         {
           "artist": "Vince Guaraldi",
           "listen_count": 6
         },
         {
-          "artist": "ישי סוויסה ומיכאל סוויסה",
-          "listen_count": 6
-        },
-        {
-          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
+          "artist": "Duo Brothers",
           "listen_count": 3
         },
         {
-          "artist": "Shir Frum",
+          "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 3
         },
         {
@@ -79,10 +67,6 @@
         },
         {
           "artist": "Funky DL",
-          "listen_count": 1
-        },
-        {
-          "artist": "George Otsuka Quintet",
           "listen_count": 1
         },
         {
@@ -106,10 +90,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Stan Getz",
-          "listen_count": 1
-        },
-        {
           "artist": "Terumasa Hino Quintet",
           "listen_count": 1
         },
@@ -124,17 +104,10 @@
       ],
       "albums": [
         {
-          "artist": "רביד פלוטניק",
-          "album": "תוך כדי תנועה",
-          "listen_count": 17,
-          "unique_tracks": 17,
-          "last_listened_at_utc": "2026-12-21T02:42:34Z"
-        },
-        {
           "artist": "Cookin Soul",
           "album": "DOOM XMAS",
-          "listen_count": 14,
-          "unique_tracks": 11,
+          "listen_count": 16,
+          "unique_tracks": 12,
           "last_listened_at_utc": "2026-12-27T15:58:46Z"
         },
         {
@@ -145,25 +118,11 @@
           "last_listened_at_utc": "2026-12-26T23:25:23Z"
         },
         {
-          "artist": "Duo Brothers",
-          "album": "Cream and Sugar",
-          "listen_count": 9,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-25T02:49:06Z"
-        },
-        {
           "artist": "טונה",
           "album": "ראפ מטורף",
           "listen_count": 8,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-26T01:48:48Z"
-        },
-        {
-          "artist": "ישי סוויסה ומיכאל סוויסה",
-          "album": "מיטת קומותיים",
-          "listen_count": 6,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-21T02:00:08Z"
         },
         {
           "artist": "Vince Guaraldi",
@@ -173,6 +132,13 @@
           "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
+          "artist": "Duo Brothers",
+          "album": "Cream and Sugar",
+          "listen_count": 3,
+          "unique_tracks": 3,
+          "last_listened_at_utc": "2026-12-25T02:49:06Z"
+        },
+        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 3,
@@ -180,18 +146,18 @@
           "last_listened_at_utc": "2026-12-26T21:23:44Z"
         },
         {
-          "artist": "Shir Frum",
-          "album": "Frequent Consequences",
-          "listen_count": 3,
-          "unique_tracks": 3,
-          "last_listened_at_utc": "2026-12-21T01:02:32Z"
-        },
-        {
           "artist": "Vince Guaraldi",
           "album": "A Charlie Brown Christmas (Remastered 2026)",
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "מזרח פרוע",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-27T19:00:28Z"
         },
         {
           "artist": "Charles Mingus",
@@ -213,13 +179,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-26T01:14:40Z"
-        },
-        {
-          "artist": "George Otsuka Quintet",
-          "album": "Physical Structure",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-20T16:49:08Z"
         },
         {
           "artist": "Jerry Weldon",
@@ -257,13 +216,6 @@
           "last_listened_at_utc": "2026-12-26T01:18:37Z"
         },
         {
-          "artist": "Stan Getz",
-          "album": "The Sound in San Francisco (Live at Keystone Korner)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-21T12:53:49Z"
-        },
-        {
           "artist": "Terumasa Hino Quintet",
           "album": "Counter Current",
           "listen_count": 1,
@@ -287,8 +239,8 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 469,
-      "unique_artists": 104,
+      "listen_count": 454,
+      "unique_artists": 103,
       "unique_albums": 109,
       "listens_without_album": 0,
       "artists": [
@@ -297,16 +249,16 @@
           "listen_count": 70
         },
         {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "listen_count": 22
-        },
-        {
           "artist": "Bob Dylan",
           "listen_count": 19
         },
         {
           "artist": "רביד פלוטניק",
           "listen_count": 17
+        },
+        {
+          "artist": "Cookin Soul",
+          "listen_count": 16
         },
         {
           "artist": "Tsuyoshi Yamamoto Trio",
@@ -319,10 +271,6 @@
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 15
-        },
-        {
-          "artist": "Cookin Soul",
-          "listen_count": 14
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -338,6 +286,10 @@
         },
         {
           "artist": "Anouar Brahem",
+          "listen_count": 11
+        },
+        {
+          "artist": "Eyal Talmudi/ Roy Chen",
           "listen_count": 11
         },
         {
@@ -357,20 +309,16 @@
           "listen_count": 11
         },
         {
+          "artist": "טונה",
+          "listen_count": 10
+        },
+        {
           "artist": "Oscar Peterson",
           "listen_count": 9
         },
         {
           "artist": "Shalosh",
           "listen_count": 9
-        },
-        {
-          "artist": "Time Grove",
-          "listen_count": 8
-        },
-        {
-          "artist": "טונה",
-          "listen_count": 8
         },
         {
           "artist": "George Otsuka Quintet",
@@ -718,13 +666,6 @@
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
         {
-          "artist": "Eyal Talmudi/ Roy Chen",
-          "album": "Saved My Eyes From Tears",
-          "listen_count": 22,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-02T01:37:10Z"
-        },
-        {
           "artist": "Bob Dylan",
           "album": "Fort Collins Stadium Radio Broadcast, Colorado, May 23rd 1976",
           "listen_count": 19,
@@ -739,6 +680,13 @@
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 16,
+          "unique_tracks": 12,
+          "last_listened_at_utc": "2026-12-27T15:58:46Z"
+        },
+        {
           "artist": "Yoni Mayraz",
           "album": "Dogs Bark Babies Cry",
           "listen_count": 16,
@@ -751,13 +699,6 @@
           "listen_count": 15,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-26T21:23:44Z"
-        },
-        {
-          "artist": "Cookin Soul",
-          "album": "DOOM XMAS",
-          "listen_count": 14,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-27T15:58:46Z"
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -779,6 +720,13 @@
           "listen_count": 11,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-19T03:09:00Z"
+        },
+        {
+          "artist": "Eyal Talmudi/ Roy Chen",
+          "album": "Saved My Eyes From Tears",
+          "listen_count": 11,
+          "unique_tracks": 11,
+          "last_listened_at_utc": "2026-12-02T01:37:10Z"
         },
         {
           "artist": "Michael Bublé",
@@ -842,13 +790,6 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
-        },
-        {
-          "artist": "Time Grove",
-          "album": "More Than One Thing",
-          "listen_count": 8,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-11-28T19:50:40Z"
         },
         {
           "artist": "טונה",
@@ -1024,6 +965,13 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-12-25T14:43:01Z"
+        },
+        {
+          "artist": "טונה",
+          "album": "מזרח פרוע",
+          "listen_count": 2,
+          "unique_tracks": 2,
+          "last_listened_at_utc": "2026-12-27T19:00:28Z"
         },
         {
           "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
@@ -1476,9 +1424,9 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1912,
-      "unique_artists": 315,
-      "unique_albums": 355,
+      "listen_count": 1898,
+      "unique_artists": 314,
+      "unique_albums": 353,
       "listens_without_album": 0,
       "artists": [
         {
@@ -1499,7 +1447,7 @@
         },
         {
           "artist": "טונה",
-          "listen_count": 51
+          "listen_count": 53
         },
         {
           "artist": "Rejoicer",
@@ -1590,16 +1538,16 @@
           "listen_count": 16
         },
         {
+          "artist": "Cookin Soul",
+          "listen_count": 16
+        },
+        {
           "artist": "Yoni Mayraz",
           "listen_count": 16
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 15
-        },
-        {
-          "artist": "Cookin Soul",
-          "listen_count": 14
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -1639,10 +1587,6 @@
         },
         {
           "artist": "Thee Sacred Souls",
-          "listen_count": 12
-        },
-        {
-          "artist": "שב״ק ס׳",
           "listen_count": 12
         },
         {
@@ -1714,7 +1658,7 @@
           "listen_count": 10
         },
         {
-          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
+          "artist": "שב״ק ס׳",
           "listen_count": 10
         },
         {
@@ -1878,20 +1822,12 @@
           "listen_count": 5
         },
         {
-          "artist": "Tord Gustavsen Trio",
-          "listen_count": 5
-        },
-        {
           "artist": "the olllam",
           "listen_count": 5
         },
         {
           "artist": "ג'יגה ג'וס",
           "listen_count": 5
-        },
-        {
-          "artist": "Cornelius",
-          "listen_count": 4
         },
         {
           "artist": "Eyal Talmudi",
@@ -2055,6 +1991,10 @@
         },
         {
           "artist": "Brothers Of My Uncle",
+          "listen_count": 2
+        },
+        {
+          "artist": "Cornelius",
           "listen_count": 2
         },
         {
@@ -2674,6 +2614,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Tord Gustavsen Trio",
+          "listen_count": 1
+        },
+        {
           "artist": "Totalement Sublime",
           "listen_count": 1
         },
@@ -2816,9 +2760,9 @@
         {
           "artist": "טונה",
           "album": "מזרח פרוע",
-          "listen_count": 26,
+          "listen_count": 28,
           "unique_tracks": 6,
-          "last_listened_at_utc": "2026-10-30T19:08:12Z"
+          "last_listened_at_utc": "2026-12-27T19:00:28Z"
         },
         {
           "artist": "Fine",
@@ -2919,6 +2863,13 @@
           "last_listened_at_utc": "2026-12-01T01:47:50Z"
         },
         {
+          "artist": "Cookin Soul",
+          "album": "DOOM XMAS",
+          "listen_count": 16,
+          "unique_tracks": 12,
+          "last_listened_at_utc": "2026-12-27T15:58:46Z"
+        },
+        {
           "artist": "Yoni Mayraz",
           "album": "Dogs Bark Babies Cry",
           "listen_count": 16,
@@ -2938,13 +2889,6 @@
           "listen_count": 15,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-26T21:23:44Z"
-        },
-        {
-          "artist": "Cookin Soul",
-          "album": "DOOM XMAS",
-          "listen_count": 14,
-          "unique_tracks": 11,
-          "last_listened_at_utc": "2026-12-27T15:58:46Z"
         },
         {
           "artist": "Haggai Cohen-Milo",
@@ -3036,13 +2980,6 @@
           "listen_count": 12,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-10-28T22:57:32Z"
-        },
-        {
-          "artist": "שב״ק ס׳",
-          "album": "שבק ס",
-          "listen_count": 12,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-10-17T19:44:12Z"
         },
         {
           "artist": "Bullion",
@@ -3206,11 +3143,11 @@
           "last_listened_at_utc": "2026-12-06T21:35:38Z"
         },
         {
-          "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-          "album": "Compassion",
+          "artist": "שב״ק ס׳",
+          "album": "שבק ס",
           "listen_count": 10,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-09-29T19:43:36Z"
+          "unique_tracks": 9,
+          "last_listened_at_utc": "2026-10-17T19:44:12Z"
         },
         {
           "artist": "Ballaké Sissoko & Vincent Segal",
@@ -3540,13 +3477,6 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-09-29T20:47:09Z"
-        },
-        {
-          "artist": "Tord Gustavsen Trio",
-          "album": "The Ground",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-09-29T20:16:34Z"
         },
         {
           "artist": "the olllam",
@@ -3911,13 +3841,6 @@
           "listen_count": 2,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-10-03T16:28:43Z"
-        },
-        {
-          "artist": "Cornelius",
-          "album": "REFRACTIONS",
-          "listen_count": 2,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-29T12:36:48Z"
         },
         {
           "artist": "Dan Mayo & Yehezkel Raz",
@@ -5096,6 +5019,13 @@
           "last_listened_at_utc": "2026-12-06T23:35:43Z"
         },
         {
+          "artist": "Tord Gustavsen Trio",
+          "album": "The Ground",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-09-29T20:16:34Z"
+        },
+        {
           "artist": "Totalement Sublime",
           "album": "Parhélie",
           "listen_count": 1,
@@ -5233,6 +5163,46 @@
   },
   "recent_listens": [
     {
+      "listened_at": 1798398028,
+      "listened_at_utc": "2026-12-27T19:00:28Z",
+      "artist": "טונה",
+      "track": "שובו של מרדכי",
+      "album": "מזרח פרוע",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398",
+          "efb391b6-85a5-45d8-a11a-980aeefeb1ce",
+          "01a0e070-c304-49ff-b1c6-62ba3d11e592"
+        ],
+        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
+        "recording_mbid": "4b4caac8-b65d-4fe5-8035-23bb3a542a76",
+        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798397758,
+      "listened_at_utc": "2026-12-27T18:55:58Z",
+      "artist": "טונה",
+      "track": "כל הכוכבים",
+      "album": "מזרח פרוע",
+      "musicbrainz": {
+        "artist_mbids": [
+          "662de377-4958-4b47-a0af-47d80c708398"
+        ],
+        "recording_mbid": "83e76432-8835-4d62-b0b9-121e2cee01be",
+        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
+        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
       "listened_at": 1798387126,
       "listened_at_utc": "2026-12-27T15:58:46Z",
       "artist": "Cookin Soul",
@@ -5247,7 +5217,8 @@
         "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5265,7 +5236,8 @@
         "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -5283,7 +5255,44 @@
         "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
       },
       "submission_clients": [
-        "Roon"
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798386798,
+      "listened_at_utc": "2026-12-27T15:53:18Z",
+      "artist": "Cookin Soul",
+      "track": "Let it Snowwwww",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "09da67a2-ccb0-44e9-b035-c5f04d376e51",
+        "release_mbid": "dcbcf045-b339-455b-994c-be9cb01ee8c8",
+        "release_group_mbid": "2b47f95d-333a-4fa4-b1a3-41b424285b54"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798386650,
+      "listened_at_utc": "2026-12-27T15:50:50Z",
+      "artist": "Cookin Soul",
+      "track": "Naughty or Nutz",
+      "album": "DOOM XMAS",
+      "musicbrainz": {
+        "artist_mbids": [
+          "cb15675b-24a4-4092-8554-61f03b6017d8"
+        ],
+        "recording_mbid": "a841fede-135f-4aa2-9dd8-a736caee18c7",
+        "release_mbid": "b15496b8-bffd-46a9-af27-9cff5d7dedd5",
+        "release_group_mbid": "cbe635fc-ab94-47a1-8d2c-2630a5c13495"
+      },
+      "submission_clients": [
+        "ListenBrainz lastfm importer v2"
       ]
     },
     {
@@ -40582,368 +40591,6 @@
         "recording_mbid": "386b05d6-1cc7-4b7e-bbaa-8f06103296d8",
         "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
         "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790712290,
-      "listened_at_utc": "2026-09-29T20:04:50Z",
-      "artist": "Tord Gustavsen Trio",
-      "track": "Curtains Aside",
-      "album": "The Ground",
-      "musicbrainz": {
-        "artist_mbids": [
-          "02811c5c-3cfc-4354-a116-8a254581ef6e"
-        ],
-        "recording_mbid": "8d131019-b7ec-47eb-b85a-80d457ba1557",
-        "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
-        "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790711993,
-      "listened_at_utc": "2026-09-29T19:59:53Z",
-      "artist": "Tord Gustavsen Trio",
-      "track": "Twins",
-      "album": "The Ground",
-      "musicbrainz": {
-        "artist_mbids": [
-          "02811c5c-3cfc-4354-a116-8a254581ef6e"
-        ],
-        "recording_mbid": "82c34fc0-6439-49c0-99fc-179b4a3b5ed7",
-        "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
-        "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790711735,
-      "listened_at_utc": "2026-09-29T19:55:35Z",
-      "artist": "Tord Gustavsen Trio",
-      "track": "Being There",
-      "album": "The Ground",
-      "musicbrainz": {
-        "artist_mbids": [
-          "02811c5c-3cfc-4354-a116-8a254581ef6e"
-        ],
-        "recording_mbid": "1e2351ba-239f-4ad2-a64d-3e571ef1a2c5",
-        "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
-        "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790711402,
-      "listened_at_utc": "2026-09-29T19:50:02Z",
-      "artist": "Tord Gustavsen Trio",
-      "track": "Tears Transforming",
-      "album": "The Ground",
-      "musicbrainz": {
-        "artist_mbids": [
-          "02811c5c-3cfc-4354-a116-8a254581ef6e"
-        ],
-        "recording_mbid": "24eeab83-33f0-4769-bbd9-092bf643c457",
-        "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
-        "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790711016,
-      "listened_at_utc": "2026-09-29T19:43:36Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Ghostrumental",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "1ee29cdd-7d38-4df0-84a8-bf40dc91aa97",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790710672,
-      "listened_at_utc": "2026-09-29T19:37:52Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Where I Am",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "d3bb8421-3d81-4ba1-a6c4-b68b1a647c31",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790710519,
-      "listened_at_utc": "2026-09-29T19:35:19Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Nonaah",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "571c1c6a-9697-45ff-b43f-cda77a135a31",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790710129,
-      "listened_at_utc": "2026-09-29T19:28:49Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Panegyric",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "ecea8e27-7b7d-4162-ab71-7384d6462ebd",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790709710,
-      "listened_at_utc": "2026-09-29T19:21:50Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Tempest",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "823bd7ab-09e6-4dcf-b169-9dde2b4f9a78",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790709487,
-      "listened_at_utc": "2026-09-29T19:18:07Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Prelude: Orison",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "1784c23e-f990-4d64-8da8-7c56b7f8b11f",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790709210,
-      "listened_at_utc": "2026-09-29T19:13:30Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Maelstrom",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "34cc3051-2a12-45d2-a167-6668c8350ff7",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790708737,
-      "listened_at_utc": "2026-09-29T19:05:37Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Overjoyed",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "f8238c5c-9f1c-4fe1-a0ff-50fbd9c92011",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790708363,
-      "listened_at_utc": "2026-09-29T18:59:23Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Arch",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "05280881-5bcc-48b2-bc5c-21d1edf65fa0",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790708073,
-      "listened_at_utc": "2026-09-29T18:54:33Z",
-      "artist": "Vijay Iyer, Linda May Han Oh, Tyshawn Sorey",
-      "track": "Compassion",
-      "album": "Compassion",
-      "musicbrainz": {
-        "artist_mbids": [
-          "ba2ff5ad-b5a4-499b-aac1-b31fd093112b",
-          "9960b51b-f542-419a-b77f-418432a71f96",
-          "25bb66e5-5010-44de-ac1f-7c431e124eeb"
-        ],
-        "recording_mbid": "bd45a9db-ebba-40bc-bcbb-c84c80745b43",
-        "release_mbid": "91c121a9-944a-4bd0-8084-b4b55ec1da88",
-        "release_group_mbid": "dd41ca0b-2ecf-432c-8867-62e50e2bcf34"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790685829,
-      "listened_at_utc": "2026-09-29T12:43:49Z",
-      "artist": "שב״ק ס׳",
-      "track": "המדינה בלהבות",
-      "album": "שבק ס",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5efcb54f-be7f-4596-999c-a5eeb7e6dded"
-        ],
-        "recording_mbid": "62bd74a8-5d77-4df1-8f6c-667cfbd81ca4",
-        "release_mbid": "e0b8327e-9f81-44c8-a999-f03b08602068",
-        "release_group_mbid": "0171d054-a947-43c4-90fe-f09430c421d5"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790685614,
-      "listened_at_utc": "2026-09-29T12:40:14Z",
-      "artist": "שב״ק ס׳",
-      "track": "אימפריה",
-      "album": "שבק ס",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5efcb54f-be7f-4596-999c-a5eeb7e6dded"
-        ],
-        "recording_mbid": "56b71408-1065-4865-9038-2bf40a2e0045",
-        "release_mbid": "e0b8327e-9f81-44c8-a999-f03b08602068",
-        "release_group_mbid": "0171d054-a947-43c4-90fe-f09430c421d5"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790685408,
-      "listened_at_utc": "2026-09-29T12:36:48Z",
-      "artist": "Cornelius",
-      "track": "Refractions",
-      "album": "REFRACTIONS",
-      "musicbrainz": {
-        "artist_mbids": [
-          "df765d93-621c-437f-99fe-fda9e135f89a"
-        ],
-        "recording_mbid": "101cc5bb-cf6d-4064-8142-1058edab84bb",
-        "release_mbid": "6c3346c0-c16d-4951-b943-e8fe39cfff37",
-        "release_group_mbid": "f61e4b5a-c61b-4138-b562-0f3d20fbd1d2"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790685341,
-      "listened_at_utc": "2026-09-29T12:35:41Z",
-      "artist": "Cornelius",
-      "track": "Refractions",
-      "album": "REFRACTIONS",
-      "musicbrainz": {
-        "artist_mbids": [
-          "df765d93-621c-437f-99fe-fda9e135f89a"
-        ],
-        "recording_mbid": "101cc5bb-cf6d-4064-8142-1058edab84bb",
-        "release_mbid": "6c3346c0-c16d-4951-b943-e8fe39cfff37",
-        "release_group_mbid": "f61e4b5a-c61b-4138-b562-0f3d20fbd1d2"
       },
       "submission_clients": [
         "Roon",
