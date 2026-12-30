@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-28T20:10:48Z",
+  "generated_at_utc": "2026-12-30T20:30:40Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-09-29T20:10:48Z",
-    "through_utc": "2026-12-28T20:10:48Z",
+    "from_utc": "2026-10-01T20:30:40Z",
+    "through_utc": "2026-12-30T20:30:40Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3735,
-    "deduplicated_listen_count": 1898,
-    "duplicates_removed": 1837,
-    "oldest_listen_utc": "2026-09-29T20:16:34Z",
-    "newest_listen_utc": "2026-12-27T19:00:28Z"
+    "raw_listen_count": 3675,
+    "deduplicated_listen_count": 1868,
+    "duplicates_removed": 1807,
+    "oldest_listen_utc": "2026-10-02T12:33:49Z",
+    "newest_listen_utc": "2026-12-30T02:22:14Z"
   },
   "counting_notes": [
     "Counts represent track listens, not completed album plays.",
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 60,
-      "unique_artists": 17,
-      "unique_albums": 19,
+      "listen_count": 68,
+      "unique_artists": 19,
+      "unique_albums": 21,
       "listens_without_album": 0,
       "artists": [
         {
@@ -44,6 +44,10 @@
         {
           "artist": "טונה",
           "listen_count": 10
+        },
+        {
+          "artist": "Amir Bresler",
+          "listen_count": 7
         },
         {
           "artist": "Vince Guaraldi",
@@ -90,6 +94,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Shogo Seifert \\| Rauke",
+          "listen_count": 1
+        },
+        {
           "artist": "Terumasa Hino Quintet",
           "listen_count": 1
         },
@@ -123,6 +131,13 @@
           "listen_count": 8,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-26T01:48:48Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-30T02:16:46Z"
         },
         {
           "artist": "Vince Guaraldi",
@@ -216,6 +231,13 @@
           "last_listened_at_utc": "2026-12-26T01:18:37Z"
         },
         {
+          "artist": "Shogo Seifert \\| Rauke",
+          "album": "Causes of Imagination | Jazz Thing Next Generation, Vol. 107",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-30T02:22:14Z"
+        },
+        {
           "artist": "Terumasa Hino Quintet",
           "album": "Counter Current",
           "listen_count": 1,
@@ -239,14 +261,14 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 454,
-      "unique_artists": 103,
-      "unique_albums": 109,
+      "listen_count": 429,
+      "unique_artists": 101,
+      "unique_albums": 107,
       "listens_without_album": 0,
       "artists": [
         {
           "artist": "Duo Brothers",
-          "listen_count": 70
+          "listen_count": 57
         },
         {
           "artist": "Bob Dylan",
@@ -265,16 +287,12 @@
           "listen_count": 16
         },
         {
-          "artist": "Yoni Mayraz",
-          "listen_count": 16
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 15
         },
         {
           "artist": "Haggai Cohen-Milo",
-          "listen_count": 14
+          "listen_count": 13
         },
         {
           "artist": "Takeshi Inomata",
@@ -319,6 +337,10 @@
         {
           "artist": "Shalosh",
           "listen_count": 9
+        },
+        {
+          "artist": "Amir Bresler",
+          "listen_count": 8
         },
         {
           "artist": "George Otsuka Quintet",
@@ -389,10 +411,6 @@
           "listen_count": 3
         },
         {
-          "artist": "Brothers Of My Uncle",
-          "listen_count": 2
-        },
-        {
           "artist": "Hino-Kikuchi Duo",
           "listen_count": 2
         },
@@ -413,10 +431,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Amir Bresler",
-          "listen_count": 1
-        },
-        {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
           "listen_count": 1
         },
@@ -434,6 +448,10 @@
         },
         {
           "artist": "Bertrand Renaudin",
+          "listen_count": 1
+        },
+        {
+          "artist": "Brothers Of My Uncle",
           "listen_count": 1
         },
         {
@@ -458,10 +476,6 @@
         },
         {
           "artist": "Chima Anya / SoulChef",
-          "listen_count": 1
-        },
-        {
-          "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
           "listen_count": 1
         },
         {
@@ -502,10 +516,6 @@
         },
         {
           "artist": "George Otsuka",
-          "listen_count": 1
-        },
-        {
-          "artist": "Greg Surmacz",
           "listen_count": 1
         },
         {
@@ -617,6 +627,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Shogo Seifert \\| Rauke",
+          "listen_count": 1
+        },
+        {
           "artist": "Stan Getz",
           "listen_count": 1
         },
@@ -661,7 +675,7 @@
         {
           "artist": "Duo Brothers",
           "album": "Duo Brothers",
-          "listen_count": 61,
+          "listen_count": 48,
           "unique_tracks": 13,
           "last_listened_at_utc": "2026-12-20T01:22:02Z"
         },
@@ -687,13 +701,6 @@
           "last_listened_at_utc": "2026-12-27T15:58:46Z"
         },
         {
-          "artist": "Yoni Mayraz",
-          "album": "Dogs Bark Babies Cry",
-          "listen_count": 16,
-          "unique_tracks": 16,
-          "last_listened_at_utc": "2026-11-30T00:24:07Z"
-        },
-        {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "album": "Now's The Time",
           "listen_count": 15,
@@ -703,7 +710,7 @@
         {
           "artist": "Haggai Cohen-Milo",
           "album": "Penguin",
-          "listen_count": 14,
+          "listen_count": 13,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-01T20:52:01Z"
         },
@@ -790,6 +797,13 @@
           "listen_count": 9,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 8,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-30T02:16:46Z"
         },
         {
           "artist": "טונה",
@@ -932,13 +946,6 @@
           "last_listened_at_utc": "2026-12-26T22:11:32Z"
         },
         {
-          "artist": "Brothers Of My Uncle",
-          "album": "Saucy Experiments",
-          "listen_count": 2,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-12-02T00:02:59Z"
-        },
-        {
           "artist": "Hino-Kikuchi Duo",
           "album": "Edges",
           "listen_count": 2,
@@ -988,13 +995,6 @@
           "last_listened_at_utc": "2026-12-02T00:05:10Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:47:50Z"
-        },
-        {
           "artist": "Andrea Motis & Joan Chamorro Quintet featuring Scott Hamilton",
           "album": "Live At Jamboree, Barcelona",
           "listen_count": 1,
@@ -1028,6 +1028,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T21:53:53Z"
+        },
+        {
+          "artist": "Brothers Of My Uncle",
+          "album": "Saucy Experiments",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-02T00:02:59Z"
         },
         {
           "artist": "Bruce Katz Band",
@@ -1070,13 +1077,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-26T01:23:10Z"
-        },
-        {
-          "artist": "Chiminyo feat. Amané Suganami, Yelfris Valdés & Luke Wynter",
-          "album": "NRG 1",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-30T00:25:47Z"
         },
         {
           "artist": "Christian Kögel \\| Kalle Kalima, Paul Kleber, Hans Otto",
@@ -1147,13 +1147,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-17T02:01:56Z"
-        },
-        {
-          "artist": "Greg Surmacz",
-          "album": "Building Beyond The Sky",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-11-30T00:29:25Z"
         },
         {
           "artist": "Haggai Cohen-Milo, Ziv Ravitz & Jeremy Hababou",
@@ -1345,6 +1338,13 @@
           "last_listened_at_utc": "2026-12-12T13:12:51Z"
         },
         {
+          "artist": "Shogo Seifert \\| Rauke",
+          "album": "Causes of Imagination | Jazz Thing Next Generation, Vol. 107",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-12-30T02:22:14Z"
+        },
+        {
           "artist": "Stan Getz",
           "album": "The Sound in San Francisco (Live at Keystone Korner)",
           "listen_count": 1,
@@ -1424,11 +1424,15 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1898,
-      "unique_artists": 314,
-      "unique_albums": 353,
+      "listen_count": 1868,
+      "unique_artists": 310,
+      "unique_albums": 349,
       "listens_without_album": 0,
       "artists": [
+        {
+          "artist": "Amir Bresler",
+          "listen_count": 71
+        },
         {
           "artist": "Duo Brothers",
           "listen_count": 70
@@ -1438,16 +1442,12 @@
           "listen_count": 68
         },
         {
-          "artist": "Amir Bresler",
-          "listen_count": 64
-        },
-        {
           "artist": "Anouar Brahem",
           "listen_count": 57
         },
         {
           "artist": "טונה",
-          "listen_count": 53
+          "listen_count": 50
         },
         {
           "artist": "Rejoicer",
@@ -1558,10 +1558,6 @@
           "listen_count": 14
         },
         {
-          "artist": "青葉市子",
-          "listen_count": 14
-        },
-        {
           "artist": "Cortex",
           "listen_count": 13
         },
@@ -1639,10 +1635,6 @@
         },
         {
           "artist": "Funkadelic",
-          "listen_count": 10
-        },
-        {
-          "artist": "Hermanos Gutiérrez",
           "listen_count": 10
         },
         {
@@ -1818,10 +1810,6 @@
           "listen_count": 5
         },
         {
-          "artist": "The Fred Hersch Trio",
-          "listen_count": 5
-        },
-        {
           "artist": "the olllam",
           "listen_count": 5
         },
@@ -1875,10 +1863,6 @@
         },
         {
           "artist": "Arne Domnérus",
-          "listen_count": 3
-        },
-        {
-          "artist": "Avishai Cohen Trio",
           "listen_count": 3
         },
         {
@@ -1994,10 +1978,6 @@
           "listen_count": 2
         },
         {
-          "artist": "Cornelius",
-          "listen_count": 2
-        },
-        {
           "artist": "Dan Mayo & Yehezkel Raz",
           "listen_count": 2
         },
@@ -2054,10 +2034,6 @@
           "listen_count": 2
         },
         {
-          "artist": "Pearl & The Oysters",
-          "listen_count": 2
-        },
-        {
           "artist": "Peter Somuah",
           "listen_count": 2
         },
@@ -2111,6 +2087,10 @@
         },
         {
           "artist": "Avishai Cohen & Gothenburg Symphony Orchestra",
+          "listen_count": 1
+        },
+        {
+          "artist": "Avishai Cohen Trio",
           "listen_count": 1
         },
         {
@@ -2179,6 +2159,10 @@
         },
         {
           "artist": "Clark Terry • Freddie Hubbard • Dizzy Gillespie plus Oscar Peterson",
+          "listen_count": 1
+        },
+        {
+          "artist": "Cornelius",
           "listen_count": 1
         },
         {
@@ -2478,6 +2462,10 @@
           "listen_count": 1
         },
         {
+          "artist": "Pearl & The Oysters",
+          "listen_count": 1
+        },
+        {
           "artist": "Project Gemini",
           "listen_count": 1
         },
@@ -2518,7 +2506,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Smerz",
+          "artist": "Shogo Seifert \\| Rauke",
           "listen_count": 1
         },
         {
@@ -2611,10 +2599,6 @@
         },
         {
           "artist": "Tony Bennett and Bill Evans",
-          "listen_count": 1
-        },
-        {
-          "artist": "Tord Gustavsen Trio",
           "listen_count": 1
         },
         {
@@ -2758,13 +2742,6 @@
           "last_listened_at_utc": "2026-11-22T13:46:08Z"
         },
         {
-          "artist": "טונה",
-          "album": "מזרח פרוע",
-          "listen_count": 28,
-          "unique_tracks": 6,
-          "last_listened_at_utc": "2026-12-27T19:00:28Z"
-        },
-        {
           "artist": "Fine",
           "album": "Jazz dreams",
           "listen_count": 25,
@@ -2773,10 +2750,24 @@
         },
         {
           "artist": "טונה",
+          "album": "מזרח פרוע",
+          "listen_count": 25,
+          "unique_tracks": 6,
+          "last_listened_at_utc": "2026-12-27T19:00:28Z"
+        },
+        {
+          "artist": "טונה",
           "album": "ראפ מטורף",
           "listen_count": 24,
           "unique_tracks": 11,
           "last_listened_at_utc": "2026-12-26T01:48:48Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 23,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-30T02:16:46Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -2856,13 +2847,6 @@
           "last_listened_at_utc": "2026-12-21T02:42:34Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 16,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-01T01:47:50Z"
-        },
-        {
           "artist": "Cookin Soul",
           "album": "DOOM XMAS",
           "listen_count": 16,
@@ -2903,13 +2887,6 @@
           "listen_count": 14,
           "unique_tracks": 9,
           "last_listened_at_utc": "2026-10-27T19:50:08Z"
-        },
-        {
-          "artist": "青葉市子",
-          "album": "Windswept Adan",
-          "listen_count": 14,
-          "unique_tracks": 14,
-          "last_listened_at_utc": "2026-09-29T22:48:47Z"
         },
         {
           "artist": "Cortex",
@@ -3092,13 +3069,6 @@
           "listen_count": 10,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-10-31T18:11:35Z"
-        },
-        {
-          "artist": "Hermanos Gutiérrez",
-          "album": "Los Ojos Del Cóndor",
-          "listen_count": 10,
-          "unique_tracks": 10,
-          "last_listened_at_utc": "2026-09-30T22:18:29Z"
         },
         {
           "artist": "Nils Frahm",
@@ -3472,13 +3442,6 @@
           "last_listened_at_utc": "2026-10-30T19:33:36Z"
         },
         {
-          "artist": "The Fred Hersch Trio",
-          "album": "Sunday Night at the Vanguard",
-          "listen_count": 5,
-          "unique_tracks": 5,
-          "last_listened_at_utc": "2026-09-29T20:47:09Z"
-        },
-        {
           "artist": "the olllam",
           "album": "elllegy",
           "listen_count": 5,
@@ -3603,13 +3566,6 @@
           "listen_count": 3,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-11T19:09:24Z"
-        },
-        {
-          "artist": "Avishai Cohen Trio",
-          "album": "Gently Disturbed",
-          "listen_count": 3,
-          "unique_tracks": 2,
-          "last_listened_at_utc": "2026-10-22T00:15:20Z"
         },
         {
           "artist": "Bill Evans Trio with Scott LaFaro, Paul Motian",
@@ -3836,13 +3792,6 @@
           "last_listened_at_utc": "2026-12-02T00:02:59Z"
         },
         {
-          "artist": "Cornelius",
-          "album": "Hosono House Revisited",
-          "listen_count": 2,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-10-03T16:28:43Z"
-        },
-        {
           "artist": "Dan Mayo & Yehezkel Raz",
           "album": "Session 1",
           "listen_count": 2,
@@ -3953,13 +3902,6 @@
           "listen_count": 2,
           "unique_tracks": 2,
           "last_listened_at_utc": "2026-10-23T21:47:59Z"
-        },
-        {
-          "artist": "Pearl & The Oysters",
-          "album": "Hosono House Revisited",
-          "listen_count": 2,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-10-03T12:10:39Z"
         },
         {
           "artist": "Peter Somuah",
@@ -4079,6 +4021,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-02T02:40:26Z"
+        },
+        {
+          "artist": "Avishai Cohen Trio",
+          "album": "Gently Disturbed",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-10-22T00:15:20Z"
         },
         {
           "artist": "Bacao Rhythm & Steel Band",
@@ -4212,6 +4161,13 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T23:43:05Z"
+        },
+        {
+          "artist": "Cornelius",
+          "album": "Hosono House Revisited",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-10-03T16:28:43Z"
         },
         {
           "artist": "Cornelius Claudio Kreusch",
@@ -4746,6 +4702,13 @@
           "last_listened_at_utc": "2026-11-11T22:18:30Z"
         },
         {
+          "artist": "Pearl & The Oysters",
+          "album": "Hosono House Revisited",
+          "listen_count": 1,
+          "unique_tracks": 1,
+          "last_listened_at_utc": "2026-10-03T12:10:39Z"
+        },
+        {
           "artist": "Project Gemini",
           "album": "The Children Of Scorpio",
           "listen_count": 1,
@@ -4816,11 +4779,11 @@
           "last_listened_at_utc": "2026-10-03T16:23:44Z"
         },
         {
-          "artist": "Smerz",
-          "album": "Big city life EDITS",
+          "artist": "Shogo Seifert \\| Rauke",
+          "album": "Causes of Imagination | Jazz Thing Next Generation, Vol. 107",
           "listen_count": 1,
           "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-29T22:54:57Z"
+          "last_listened_at_utc": "2026-12-30T02:22:14Z"
         },
         {
           "artist": "Sokratis Sinopoulos Quartet",
@@ -5019,13 +4982,6 @@
           "last_listened_at_utc": "2026-12-06T23:35:43Z"
         },
         {
-          "artist": "Tord Gustavsen Trio",
-          "album": "The Ground",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-09-29T20:16:34Z"
-        },
-        {
           "artist": "Totalement Sublime",
           "album": "Parhélie",
           "listen_count": 1,
@@ -5162,6 +5118,158 @@
     }
   },
   "recent_listens": [
+    {
+      "listened_at": 1798597334,
+      "listened_at_utc": "2026-12-30T02:22:14Z",
+      "artist": "Shogo Seifert \\| Rauke",
+      "track": "W (Hole)",
+      "album": "Causes of Imagination | Jazz Thing Next Generation, Vol. 107",
+      "musicbrainz": {
+        "artist_mbids": [
+          "d01e3fdf-56b8-435c-9308-5c1ada17b89b"
+        ],
+        "recording_mbid": "4104e5b4-fdaf-4faf-913d-b20daad3c256",
+        "release_mbid": "f0ad87d5-ca43-42f7-82e3-ed767c34beda",
+        "release_group_mbid": "e4809006-a282-4a7f-851a-5446f117da88"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798597006,
+      "listened_at_utc": "2026-12-30T02:16:46Z",
+      "artist": "Amir Bresler",
+      "track": "A Fortune Road",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "1802b7d4-6fb3-47d1-8bb4-1d9bc553a158",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798596620,
+      "listened_at_utc": "2026-12-30T02:10:20Z",
+      "artist": "Amir Bresler",
+      "track": "Granny's Chair",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "218f29f5-a7f5-4663-ba27-d647db2ce237",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798596411,
+      "listened_at_utc": "2026-12-30T02:06:51Z",
+      "artist": "Amir Bresler",
+      "track": "Promise To Keep",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "b5932bca-dafd-42c8-b4cc-3a5a4f9563b8",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798596108,
+      "listened_at_utc": "2026-12-30T02:01:48Z",
+      "artist": "Amir Bresler",
+      "track": "Wéwé",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "3f498127-5e8d-4de1-9c2a-72a0aaa2cfc1",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798595880,
+      "listened_at_utc": "2026-12-30T01:58:00Z",
+      "artist": "Amir Bresler",
+      "track": "Pick One",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "8ed1af26-fe49-405d-8340-dc032980305d",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798595688,
+      "listened_at_utc": "2026-12-30T01:54:48Z",
+      "artist": "Amir Bresler",
+      "track": "Line Down",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "31825fc4-23e4-4031-8e5c-a1bb0a65b603",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
+    {
+      "listened_at": 1798595421,
+      "listened_at_utc": "2026-12-30T01:50:21Z",
+      "artist": "Amir Bresler",
+      "track": "Song For Leon",
+      "album": "Tide & Time",
+      "musicbrainz": {
+        "artist_mbids": [
+          "549f72d7-4f0a-467f-b282-218fd39dd81b"
+        ],
+        "recording_mbid": "bc6790e6-2ecc-43e6-ac83-caf4cecd6fd3",
+        "release_mbid": "c1f18f6f-8fc3-4c89-b943-ea460eff864a",
+        "release_group_mbid": "14a40f06-0c4f-45d9-a6ee-56a7bf7d2497"
+      },
+      "submission_clients": [
+        "Roon",
+        "ListenBrainz lastfm importer v2"
+      ]
+    },
     {
       "listened_at": 1798398028,
       "listened_at_utc": "2026-12-27T19:00:28Z",
@@ -39874,723 +39982,6 @@
         "recording_mbid": "6a86dabd-e4de-43dc-bb07-66f878f2dace",
         "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
         "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790807134,
-      "listened_at_utc": "2026-09-30T22:25:34Z",
-      "artist": "Pearl & The Oysters",
-      "track": "Koi Wa Momoiro",
-      "album": "Hosono House Revisited",
-      "musicbrainz": {
-        "artist_mbids": [
-          "5cecd808-74ea-468c-97d3-cef0fa2f4910"
-        ],
-        "recording_mbid": "7c5488e9-f863-42f2-a5a2-6decd13de230",
-        "release_mbid": "6c4c1322-9150-4071-8a93-de22ae0a5949",
-        "release_group_mbid": "3253a680-8d55-40b0-8d47-2be50ac5d9cf"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790806856,
-      "listened_at_utc": "2026-09-30T22:20:56Z",
-      "artist": "Cornelius",
-      "track": "Bara To Yaju",
-      "album": "Hosono House Revisited",
-      "musicbrainz": {
-        "artist_mbids": [
-          "df765d93-621c-437f-99fe-fda9e135f89a"
-        ],
-        "recording_mbid": "aa2ca63c-7aa3-4acd-85a4-73994570894e",
-        "release_mbid": "6c4c1322-9150-4071-8a93-de22ae0a5949",
-        "release_group_mbid": "3253a680-8d55-40b0-8d47-2be50ac5d9cf"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790806709,
-      "listened_at_utc": "2026-09-30T22:18:29Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Dios De La Paz",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "8daac329-3604-47ff-abae-e999a91f6ba5",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790806498,
-      "listened_at_utc": "2026-09-30T22:14:58Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Los Andes",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "892d7e47-780c-4cd8-a973-3918923c1dfd",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790806307,
-      "listened_at_utc": "2026-09-30T22:11:47Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Waway",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "c3176563-4e1f-4af6-bea1-021e5dcc579a",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790806080,
-      "listened_at_utc": "2026-09-30T22:08:00Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Tren Macho",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "b96a644c-00e0-45b5-a98b-ad56895529d3",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790805881,
-      "listened_at_utc": "2026-09-30T22:04:41Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "La Danza Del Viento",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "df24122a-1ced-48b5-9f72-05d60cc804b5",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790805733,
-      "listened_at_utc": "2026-09-30T22:02:13Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Yanantin",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "987e86bb-aec3-4b40-a9b5-cb4aac862fc8",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790805558,
-      "listened_at_utc": "2026-09-30T21:59:18Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Ciudad Inca",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "3efc3197-367d-4a2e-8a27-2df2d54fef94",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790805363,
-      "listened_at_utc": "2026-09-30T21:56:03Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Alma Mia",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "f7c6fe72-cb31-4c33-8751-912bf4b28e79",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790805151,
-      "listened_at_utc": "2026-09-30T21:52:31Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Los Ojos Del Cóndor",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "7789d83c-ba18-4a0f-b0d2-c810c0699b90",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790804956,
-      "listened_at_utc": "2026-09-30T21:49:16Z",
-      "artist": "Hermanos Gutiérrez",
-      "track": "Canto Andino",
-      "album": "Los Ojos Del Cóndor",
-      "musicbrainz": {
-        "artist_mbids": [
-          "82b922a4-410d-4b89-ac2e-c0d1f00136cd"
-        ],
-        "recording_mbid": "75e6ff0d-e466-4cb6-ab3f-7476add26f45",
-        "release_mbid": "1ddf7af2-067d-4913-8397-3d14592e4b1e",
-        "release_group_mbid": "5df27fb0-451d-4ef8-b3cc-a1af82c33e90"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790772233,
-      "listened_at_utc": "2026-09-30T12:43:53Z",
-      "artist": "טונה",
-      "track": "יודעת לסובב",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "ccd8a710-6f36-4e50-addd-5f64d63bbb27",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790772030,
-      "listened_at_utc": "2026-09-30T12:40:30Z",
-      "artist": "טונה",
-      "track": "שובו של מרדכי",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398",
-          "efb391b6-85a5-45d8-a11a-980aeefeb1ce",
-          "01a0e070-c304-49ff-b1c6-62ba3d11e592"
-        ],
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "recording_mbid": "4b4caac8-b65d-4fe5-8035-23bb3a542a76",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790771748,
-      "listened_at_utc": "2026-09-30T12:35:48Z",
-      "artist": "טונה",
-      "track": "כל הכוכבים",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "83e76432-8835-4d62-b0b9-121e2cee01be",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790722888,
-      "listened_at_utc": "2026-09-29T23:01:28Z",
-      "artist": "Avishai Cohen Trio",
-      "track": "Chutzpan",
-      "album": "Gently Disturbed",
-      "musicbrainz": {
-        "artist_mbids": [
-          "05da8a7c-676d-4d8a-a514-e25ee526a98f"
-        ],
-        "recording_mbid": "6f37f1be-bb46-47f3-81ec-8583a0ac6259",
-        "release_mbid": "c4f4d960-cb05-493f-bb79-8cde4a6f6852",
-        "release_group_mbid": "0c622136-257d-411f-ab9e-314541108f98"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790722713,
-      "listened_at_utc": "2026-09-29T22:58:33Z",
-      "artist": "Avishai Cohen Trio",
-      "track": "Seattle",
-      "album": "Gently Disturbed",
-      "musicbrainz": {
-        "artist_mbids": [
-          "05da8a7c-676d-4d8a-a514-e25ee526a98f"
-        ],
-        "recording_mbid": "5732b66a-1ffb-4a82-8f81-6bbf4562a773",
-        "release_mbid": "49fb9e66-158c-4e1e-915c-c9c7f3eb966b",
-        "release_group_mbid": "68001e0a-a670-4973-b77e-6e95df7eb9a7"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790722497,
-      "listened_at_utc": "2026-09-29T22:54:57Z",
-      "artist": "Smerz",
-      "track": "You got time and I got money (VVTZJ EDIT)",
-      "album": "Big city life EDITS",
-      "musicbrainz": {
-        "artist_mbids": [
-          "4b913922-5cc8-4d9a-bbd8-19d7f9fa0cd5",
-          "d786f59b-1836-4ddb-8393-ab753edbe984"
-        ],
-        "release_mbid": "82f8019b-52fc-47f0-a3a1-1d9531921c39",
-        "recording_mbid": "d8fb012a-f86a-4cb6-9c2a-2f8067076b1b",
-        "release_group_mbid": "e030d5d6-da5d-4802-88c7-5425921cfaa8"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790722127,
-      "listened_at_utc": "2026-09-29T22:48:47Z",
-      "artist": "青葉市子",
-      "track": "Adan no Shima no Tanjyosai",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "release_mbid": "49b46f8d-9f79-43e3-aed7-4e01c5c11878"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790721903,
-      "listened_at_utc": "2026-09-29T22:45:03Z",
-      "artist": "青葉市子",
-      "track": "ohayashi",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "a5201cb7-7aa2-4dd8-9027-66f40059b7e7",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790721617,
-      "listened_at_utc": "2026-09-29T22:40:17Z",
-      "artist": "青葉市子",
-      "track": "Dawn in the Adan",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "58a216a0-d2a0-45cd-8dd0-a6f864caf64a",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790721438,
-      "listened_at_utc": "2026-09-29T22:37:18Z",
-      "artist": "青葉市子",
-      "track": "Hagupit",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "a3866bde-5460-4ab7-9e4f-04b5b4b5b6eb",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790721210,
-      "listened_at_utc": "2026-09-29T22:33:30Z",
-      "artist": "青葉市子",
-      "track": "Red Silence",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "release_mbid": "49b46f8d-9f79-43e3-aed7-4e01c5c11878"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790721098,
-      "listened_at_utc": "2026-09-29T22:31:38Z",
-      "artist": "青葉市子",
-      "track": "chinuhaji",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "1e8e5d44-c4ba-44e8-9c11-6a06836a286a",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720861,
-      "listened_at_utc": "2026-09-29T22:27:41Z",
-      "artist": "青葉市子",
-      "track": "Sagu Palm's Song",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "66837d4f-95b9-4a54-b358-dda9c9b8007e",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720773,
-      "listened_at_utc": "2026-09-29T22:26:13Z",
-      "artist": "青葉市子",
-      "track": "Kirinakijima",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "release_mbid": "49b46f8d-9f79-43e3-aed7-4e01c5c11878"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720601,
-      "listened_at_utc": "2026-09-29T22:23:21Z",
-      "artist": "青葉市子",
-      "track": "Parfum d'étoiles",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "44d560bf-2026-43dd-b09d-7960b81253a3",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720404,
-      "listened_at_utc": "2026-09-29T22:20:04Z",
-      "artist": "青葉市子",
-      "track": "Easter Lily",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "fe68b05e-4c12-469f-ad71-28221d2205b7",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720286,
-      "listened_at_utc": "2026-09-29T22:18:06Z",
-      "artist": "青葉市子",
-      "track": "Horo",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "release_mbid": "49b46f8d-9f79-43e3-aed7-4e01c5c11878"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790720016,
-      "listened_at_utc": "2026-09-29T22:13:36Z",
-      "artist": "青葉市子",
-      "track": "Porcelain",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "23890b95-6535-426c-a617-bc41788fd7e6",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790719788,
-      "listened_at_utc": "2026-09-29T22:09:48Z",
-      "artist": "青葉市子",
-      "track": "Pilgrimage",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "63b1fcaf-eab0-4b18-8b01-f5b4d56d7271",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790719493,
-      "listened_at_utc": "2026-09-29T22:04:53Z",
-      "artist": "青葉市子",
-      "track": "Prologue",
-      "album": "Windswept Adan",
-      "musicbrainz": {
-        "artist_mbids": [
-          "fc3ae4dd-dcc5-4f99-a865-6bc1a5c9b705"
-        ],
-        "recording_mbid": "51a2b063-abb0-43a9-ae63-4c8664b08a6b",
-        "release_mbid": "24393b25-c9bd-42a7-b7fa-dd81f9b2074c",
-        "release_group_mbid": "21869386-169d-4f43-ae44-972e49f89ed1"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790714829,
-      "listened_at_utc": "2026-09-29T20:47:09Z",
-      "artist": "The Fred Hersch Trio",
-      "track": "Blackwing Palomino",
-      "album": "Sunday Night at the Vanguard",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b98a0736-05b4-47f6-8add-efcc89f6f1c8"
-        ],
-        "recording_mbid": "1071a96a-bdc6-4d6d-bf68-2355a8f9e561",
-        "release_mbid": "a6f88797-a026-4b2f-90f3-707e2827e146",
-        "release_group_mbid": "eb0450be-e288-42b0-9a6b-3269c452b59b"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790714517,
-      "listened_at_utc": "2026-09-29T20:41:57Z",
-      "artist": "The Fred Hersch Trio",
-      "track": "Calligram",
-      "album": "Sunday Night at the Vanguard",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b98a0736-05b4-47f6-8add-efcc89f6f1c8"
-        ],
-        "recording_mbid": "b94f32c0-6d2d-4e59-a72a-0fc07dbd0023",
-        "release_mbid": "a6f88797-a026-4b2f-90f3-707e2827e146",
-        "release_group_mbid": "eb0450be-e288-42b0-9a6b-3269c452b59b"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790714203,
-      "listened_at_utc": "2026-09-29T20:36:43Z",
-      "artist": "The Fred Hersch Trio",
-      "track": "The Optimum Thing",
-      "album": "Sunday Night at the Vanguard",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b98a0736-05b4-47f6-8add-efcc89f6f1c8"
-        ],
-        "recording_mbid": "71e320fb-6c20-4862-8a6e-a2d058735af1",
-        "release_mbid": "a6f88797-a026-4b2f-90f3-707e2827e146",
-        "release_group_mbid": "eb0450be-e288-42b0-9a6b-3269c452b59b"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790713685,
-      "listened_at_utc": "2026-09-29T20:28:05Z",
-      "artist": "The Fred Hersch Trio",
-      "track": "Serpentine",
-      "album": "Sunday Night at the Vanguard",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b98a0736-05b4-47f6-8add-efcc89f6f1c8"
-        ],
-        "recording_mbid": "84ac15c1-8c28-4604-8185-e7bafe86f816",
-        "release_mbid": "a6f88797-a026-4b2f-90f3-707e2827e146",
-        "release_group_mbid": "eb0450be-e288-42b0-9a6b-3269c452b59b"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790713236,
-      "listened_at_utc": "2026-09-29T20:20:36Z",
-      "artist": "The Fred Hersch Trio",
-      "track": "A Cockeyed Optimist",
-      "album": "Sunday Night at the Vanguard",
-      "musicbrainz": {
-        "artist_mbids": [
-          "b98a0736-05b4-47f6-8add-efcc89f6f1c8"
-        ],
-        "recording_mbid": "1ac998a3-dae1-4d59-bc0b-2c42a0633c63",
-        "release_mbid": "a6f88797-a026-4b2f-90f3-707e2827e146",
-        "release_group_mbid": "eb0450be-e288-42b0-9a6b-3269c452b59b"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790712994,
-      "listened_at_utc": "2026-09-29T20:16:34Z",
-      "artist": "Tord Gustavsen Trio",
-      "track": "Colours Of Mercy",
-      "album": "The Ground",
-      "musicbrainz": {
-        "artist_mbids": [
-          "02811c5c-3cfc-4354-a116-8a254581ef6e"
-        ],
-        "recording_mbid": "386b05d6-1cc7-4b7e-bbaa-8f06103296d8",
-        "release_mbid": "3093d151-57f4-4e84-b244-eb9203634044",
-        "release_group_mbid": "058e1d29-0926-3be4-a4ac-f05681446231"
       },
       "submission_clients": [
         "Roon",
