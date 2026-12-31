@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "user": "therealnyg8",
-  "generated_at_utc": "2026-12-30T20:30:40Z",
+  "generated_at_utc": "2026-12-31T17:21:32Z",
   "source": {
     "profile_url": "https://listenbrainz.org/user/therealnyg8/",
     "api_url": "https://api.listenbrainz.org/1/user/therealnyg8/listens"
   },
   "coverage": {
     "requested_days": 90,
-    "from_utc": "2026-10-01T20:30:40Z",
-    "through_utc": "2026-12-30T20:30:40Z",
+    "from_utc": "2026-10-02T17:21:32Z",
+    "through_utc": "2026-12-31T17:21:32Z",
     "complete": true,
     "pages_fetched": 4,
     "max_pages": 10,
-    "raw_listen_count": 3675,
-    "deduplicated_listen_count": 1868,
-    "duplicates_removed": 1807,
-    "oldest_listen_utc": "2026-10-02T12:33:49Z",
+    "raw_listen_count": 3667,
+    "deduplicated_listen_count": 1864,
+    "duplicates_removed": 1803,
+    "oldest_listen_utc": "2026-10-02T18:19:40Z",
     "newest_listen_utc": "2026-12-30T02:22:14Z"
   },
   "counting_notes": [
@@ -28,9 +28,9 @@
   ],
   "aggregates": {
     "last_7_days": {
-      "listen_count": 68,
+      "listen_count": 64,
       "unique_artists": 19,
-      "unique_albums": 21,
+      "unique_albums": 20,
       "listens_without_album": 0,
       "artists": [
         {
@@ -50,16 +50,16 @@
           "listen_count": 7
         },
         {
-          "artist": "Vince Guaraldi",
-          "listen_count": 6
-        },
-        {
           "artist": "Duo Brothers",
           "listen_count": 3
         },
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 3
+        },
+        {
+          "artist": "Vince Guaraldi",
+          "listen_count": 2
         },
         {
           "artist": "Charles Mingus",
@@ -138,13 +138,6 @@
           "listen_count": 7,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-30T02:16:46Z"
-        },
-        {
-          "artist": "Vince Guaraldi",
-          "album": "A Charlie Brown Christmas (Super Deluxe Edition)",
-          "listen_count": 4,
-          "unique_tracks": 4,
-          "last_listened_at_utc": "2026-12-24T14:47:31Z"
         },
         {
           "artist": "Duo Brothers",
@@ -261,9 +254,9 @@
       ]
     },
     "last_30_days": {
-      "listen_count": 429,
-      "unique_artists": 101,
-      "unique_albums": 107,
+      "listen_count": 408,
+      "unique_artists": 89,
+      "unique_albums": 95,
       "listens_without_album": 0,
       "artists": [
         {
@@ -289,10 +282,6 @@
         {
           "artist": "Isao Suzuki & Sunao Wada with The Tsuyoshi Yamamoto Trio, George Otsuka Quintet +2",
           "listen_count": 15
-        },
-        {
-          "artist": "Haggai Cohen-Milo",
-          "listen_count": 13
         },
         {
           "artist": "Takeshi Inomata",
@@ -340,7 +329,7 @@
         },
         {
           "artist": "Amir Bresler",
-          "listen_count": 8
+          "listen_count": 7
         },
         {
           "artist": "George Otsuka Quintet",
@@ -372,6 +361,10 @@
         },
         {
           "artist": "Dudu Tassa & Jonny Greenwood",
+          "listen_count": 5
+        },
+        {
+          "artist": "Haggai Cohen-Milo",
           "listen_count": 5
         },
         {
@@ -421,10 +414,6 @@
         {
           "artist": "Tohru Aizawa Quartet",
           "listen_count": 2
-        },
-        {
-          "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
-          "listen_count": 1
         },
         {
           "artist": "Alina Bzhezhinska & HipHarpCollective",
@@ -487,19 +476,7 @@
           "listen_count": 1
         },
         {
-          "artist": "Cornelius Claudio Kreusch",
-          "listen_count": 1
-        },
-        {
-          "artist": "David Enhco",
-          "listen_count": 1
-        },
-        {
           "artist": "Dino Saluzzi",
-          "listen_count": 1
-        },
-        {
-          "artist": "Erik von Spreckelsen / Marek Konarski",
           "listen_count": 1
         },
         {
@@ -516,10 +493,6 @@
         },
         {
           "artist": "George Otsuka",
-          "listen_count": 1
-        },
-        {
-          "artist": "Haggai Cohen-Milo, Ziv Ravitz & Jeremy Hababou",
           "listen_count": 1
         },
         {
@@ -559,10 +532,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Laurent Coulondre",
-          "listen_count": 1
-        },
-        {
           "artist": "Lisa Hilton",
           "listen_count": 1
         },
@@ -579,23 +548,11 @@
           "listen_count": 1
         },
         {
-          "artist": "María Grand",
-          "listen_count": 1
-        },
-        {
-          "artist": "Masako Ohta, Matthias Lindermayr",
-          "listen_count": 1
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "listen_count": 1
         },
         {
           "artist": "Massimo Farao' Quintet",
-          "listen_count": 1
-        },
-        {
-          "artist": "Matthias Lindermayr",
           "listen_count": 1
         },
         {
@@ -619,10 +576,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Peter Somuah",
-          "listen_count": 1
-        },
-        {
           "artist": "Return to Forever featuring Chick Corea",
           "listen_count": 1
         },
@@ -639,10 +592,6 @@
           "listen_count": 1
         },
         {
-          "artist": "Sultan Stevenson",
-          "listen_count": 1
-        },
-        {
           "artist": "The Doppelgangaz",
           "listen_count": 1
         },
@@ -656,10 +605,6 @@
         },
         {
           "artist": "Trio Tapestry",
-          "listen_count": 1
-        },
-        {
-          "artist": "Tuomo & Markus/Verneri Pohjola",
           "listen_count": 1
         },
         {
@@ -706,13 +651,6 @@
           "listen_count": 15,
           "unique_tracks": 3,
           "last_listened_at_utc": "2026-12-26T21:23:44Z"
-        },
-        {
-          "artist": "Haggai Cohen-Milo",
-          "album": "Penguin",
-          "listen_count": 13,
-          "unique_tracks": 9,
-          "last_listened_at_utc": "2026-12-01T20:52:01Z"
         },
         {
           "artist": "Omer Klein, Haggai Cohen-Milo, Amir Bresler & Omer Klein Trio",
@@ -799,18 +737,18 @@
           "last_listened_at_utc": "2026-12-09T20:57:35Z"
         },
         {
-          "artist": "Amir Bresler",
-          "album": "Tide & Time",
-          "listen_count": 8,
-          "unique_tracks": 7,
-          "last_listened_at_utc": "2026-12-30T02:16:46Z"
-        },
-        {
           "artist": "טונה",
           "album": "ראפ מטורף",
           "listen_count": 8,
           "unique_tracks": 7,
           "last_listened_at_utc": "2026-12-26T01:48:48Z"
+        },
+        {
+          "artist": "Amir Bresler",
+          "album": "Tide & Time",
+          "listen_count": 7,
+          "unique_tracks": 7,
+          "last_listened_at_utc": "2026-12-30T02:16:46Z"
         },
         {
           "artist": "George Otsuka Quintet",
@@ -860,6 +798,13 @@
           "listen_count": 5,
           "unique_tracks": 5,
           "last_listened_at_utc": "2026-12-10T02:15:13Z"
+        },
+        {
+          "artist": "Haggai Cohen-Milo",
+          "album": "Penguin",
+          "listen_count": 5,
+          "unique_tracks": 5,
+          "last_listened_at_utc": "2026-12-01T20:52:01Z"
         },
         {
           "artist": "Sunao Wada Quintet + 1",
@@ -981,13 +926,6 @@
           "last_listened_at_utc": "2026-12-27T19:00:28Z"
         },
         {
-          "artist": "Airelle Besson, Jonas Burgwinkel & Sebastian Sternal",
-          "album": "Surprise !",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:54:45Z"
-        },
-        {
           "artist": "Alina Bzhezhinska & HipHarpCollective",
           "album": "Reflections",
           "listen_count": 1,
@@ -1093,32 +1031,11 @@
           "last_listened_at_utc": "2026-12-06T23:43:05Z"
         },
         {
-          "artist": "Cornelius Claudio Kreusch",
-          "album": "1994",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:59:45Z"
-        },
-        {
-          "artist": "David Enhco",
-          "album": "Horizons (feat. Roberto Negro, Florent Nisse & Gautier Garrigue)",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:37:38Z"
-        },
-        {
           "artist": "Dino Saluzzi",
           "album": "Cité De La Musique",
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-05T19:03:21Z"
-        },
-        {
-          "artist": "Erik von Spreckelsen / Marek Konarski",
-          "album": "Friendship",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:06:46Z"
         },
         {
           "artist": "Etta Cameron / Nikolaj Hess",
@@ -1147,13 +1064,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-17T02:01:56Z"
-        },
-        {
-          "artist": "Haggai Cohen-Milo, Ziv Ravitz & Jeremy Hababou",
-          "album": "Run Away",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:11:30Z"
         },
         {
           "artist": "Hank Jones / The Great Jazz Trio",
@@ -1219,13 +1129,6 @@
           "last_listened_at_utc": "2026-12-06T21:58:23Z"
         },
         {
-          "artist": "Laurent Coulondre",
-          "album": "Meva Festa",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:28:04Z"
-        },
-        {
           "artist": "Lisa Hilton",
           "album": "Naturally",
           "listen_count": 1,
@@ -1254,20 +1157,6 @@
           "last_listened_at_utc": "2026-12-11T18:43:28Z"
         },
         {
-          "artist": "María Grand",
-          "album": "Both Sides",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T02:03:16Z"
-        },
-        {
-          "artist": "Masako Ohta, Matthias Lindermayr",
-          "album": "MMMMH",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:52:20Z"
-        },
-        {
           "artist": "Masaru Imada Quartet",
           "album": "Now!!",
           "listen_count": 1,
@@ -1280,13 +1169,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-26T21:53:09Z"
-        },
-        {
-          "artist": "Matthias Lindermayr",
-          "album": "New Born",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:18:04Z"
         },
         {
           "artist": "Mengamo Trio",
@@ -1324,13 +1206,6 @@
           "last_listened_at_utc": "2026-12-02T02:37:38Z"
         },
         {
-          "artist": "Peter Somuah",
-          "album": "Outer Space",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:22:26Z"
-        },
-        {
           "artist": "Return to Forever featuring Chick Corea",
           "album": "Return To The Seventh Galaxy",
           "listen_count": 1,
@@ -1357,13 +1232,6 @@
           "listen_count": 1,
           "unique_tracks": 1,
           "last_listened_at_utc": "2026-12-06T22:03:29Z"
-        },
-        {
-          "artist": "Sultan Stevenson",
-          "album": "Faithful One",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:33:01Z"
         },
         {
           "artist": "The Doppelgangaz",
@@ -1401,13 +1269,6 @@
           "last_listened_at_utc": "2026-12-06T23:54:38Z"
         },
         {
-          "artist": "Tuomo & Markus/Verneri Pohjola",
-          "album": "Music for Roads",
-          "listen_count": 1,
-          "unique_tracks": 1,
-          "last_listened_at_utc": "2026-12-01T01:40:09Z"
-        },
-        {
           "artist": "Wes Montgomery",
           "album": "Tequila (Expanded Edition)",
           "listen_count": 1,
@@ -1424,7 +1285,7 @@
       ]
     },
     "last_90_days": {
-      "listen_count": 1868,
+      "listen_count": 1864,
       "unique_artists": 310,
       "unique_albums": 349,
       "listens_without_album": 0,
@@ -1447,7 +1308,7 @@
         },
         {
           "artist": "טונה",
-          "listen_count": 50
+          "listen_count": 49
         },
         {
           "artist": "Rejoicer",
@@ -1586,10 +1447,6 @@
           "listen_count": 12
         },
         {
-          "artist": "Bullion",
-          "listen_count": 11
-        },
-        {
           "artist": "Erykah Badu",
           "listen_count": 11
         },
@@ -1675,6 +1532,10 @@
         },
         {
           "artist": "Arooj Aftab",
+          "listen_count": 8
+        },
+        {
+          "artist": "Bullion",
           "listen_count": 8
         },
         {
@@ -2751,7 +2612,7 @@
         {
           "artist": "טונה",
           "album": "מזרח פרוע",
-          "listen_count": 25,
+          "listen_count": 24,
           "unique_tracks": 6,
           "last_listened_at_utc": "2026-12-27T19:00:28Z"
         },
@@ -2957,13 +2818,6 @@
           "listen_count": 12,
           "unique_tracks": 12,
           "last_listened_at_utc": "2026-10-28T22:57:32Z"
-        },
-        {
-          "artist": "Bullion",
-          "album": "Nearly",
-          "listen_count": 11,
-          "unique_tracks": 8,
-          "last_listened_at_utc": "2026-10-03T12:08:00Z"
         },
         {
           "artist": "Erykah Badu",
@@ -3174,6 +3028,13 @@
           "listen_count": 8,
           "unique_tracks": 8,
           "last_listened_at_utc": "2026-11-03T18:58:23Z"
+        },
+        {
+          "artist": "Bullion",
+          "album": "Nearly",
+          "listen_count": 8,
+          "unique_tracks": 8,
+          "last_listened_at_utc": "2026-10-03T12:08:00Z"
         },
         {
           "artist": "Cymande",
@@ -39907,81 +39768,6 @@
         "recording_mbid": "a8f2899e-007c-4364-8393-98ca4feaa05b",
         "release_mbid": "7ebabd10-6943-494b-bbb9-8c38d164f342",
         "release_group_mbid": "08de636b-81ac-4928-9d9b-4f6ac0628ce3"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790944921,
-      "listened_at_utc": "2026-10-02T12:42:01Z",
-      "artist": "Bullion",
-      "track": "Francis Ford",
-      "album": "Nearly",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9b2a1ef4-0e6b-4ddd-99fc-cdf223dccb08",
-          "91c842a9-a82c-44c0-a332-f1827a59c753"
-        ],
-        "release_mbid": "29aa6af3-7546-478d-a82c-839c95d0caaf"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790944733,
-      "listened_at_utc": "2026-10-02T12:38:53Z",
-      "artist": "Bullion",
-      "track": "Roo",
-      "album": "Nearly",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9b2a1ef4-0e6b-4ddd-99fc-cdf223dccb08"
-        ],
-        "recording_mbid": "a82f829c-499b-4b5a-8a1d-9f3559926227",
-        "release_mbid": "29aa6af3-7546-478d-a82c-839c95d0caaf",
-        "release_group_mbid": "cc79b7e4-944a-43d5-bb7c-7994a182fb1a"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790944550,
-      "listened_at_utc": "2026-10-02T12:35:50Z",
-      "artist": "Bullion",
-      "track": "Very Few Inspirations",
-      "album": "Nearly",
-      "musicbrainz": {
-        "artist_mbids": [
-          "9b2a1ef4-0e6b-4ddd-99fc-cdf223dccb08"
-        ],
-        "recording_mbid": "1bbd4cdb-bf78-464d-ad7d-474061754bbd",
-        "release_mbid": "29aa6af3-7546-478d-a82c-839c95d0caaf",
-        "release_group_mbid": "cc79b7e4-944a-43d5-bb7c-7994a182fb1a"
-      },
-      "submission_clients": [
-        "Roon",
-        "ListenBrainz lastfm importer v2"
-      ]
-    },
-    {
-      "listened_at": 1790944429,
-      "listened_at_utc": "2026-10-02T12:33:49Z",
-      "artist": "טונה",
-      "track": "היי בייב",
-      "album": "מזרח פרוע",
-      "musicbrainz": {
-        "artist_mbids": [
-          "662de377-4958-4b47-a0af-47d80c708398"
-        ],
-        "recording_mbid": "6a86dabd-e4de-43dc-bb07-66f878f2dace",
-        "release_mbid": "622de01d-113f-4f5c-b326-d5a0edb3b937",
-        "release_group_mbid": "cd167864-8854-4632-85ce-dfa497d01072"
       },
       "submission_clients": [
         "Roon",
